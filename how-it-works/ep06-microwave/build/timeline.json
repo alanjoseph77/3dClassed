@@ -1,0 +1,342 @@
+{
+ "duration": 289.927,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "You put a plate of leftovers in the microwave. Two minutes later, the edges are bubbling hot.",
+   "start": 0.6,
+   "end": 6.488
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "And the middle? Still cold.",
+   "start": 6.838,
+   "end": 8.737
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "The plate barely warmed up. The air inside the box isn't hot. But the food is. So what is actually heating it?",
+   "start": 9.087,
+   "end": 16.767
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "The answer is: the food is heating itself. Let's look inside.",
+   "start": 17.117,
+   "end": 21.021
+  },
+  {
+   "i": 4,
+   "sec": "wave",
+   "text": "Step one. The wave.",
+   "start": 23.421,
+   "end": 24.85
+  },
+  {
+   "i": 5,
+   "sec": "wave",
+   "text": "In the side of every microwave oven, there's a part called a magnetron. It turns electricity into radio waves.",
+   "start": 25.2,
+   "end": 33.221
+  },
+  {
+   "i": 6,
+   "sec": "wave",
+   "text": "The same family of waves as your Wi-Fi and mobile phone, just much stronger. They wiggle about two and a half billion times a second.",
+   "start": 33.571,
+   "end": 42.659
+  },
+  {
+   "i": 7,
+   "sec": "wave",
+   "text": "Each wave is about twelve centimetres long, from peak to peak. Remember that number. It comes back.",
+   "start": 43.009,
+   "end": 49.303
+  },
+  {
+   "i": 8,
+   "sec": "wave",
+   "text": "A metal tube guides the waves into the box, and the metal walls bounce them around, so they hit the food from every side.",
+   "start": 49.653,
+   "end": 57.653
+  },
+  {
+   "i": 9,
+   "sec": "water",
+   "text": "Step two. The water dance.",
+   "start": 58.553,
+   "end": 60.238
+  },
+  {
+   "i": 10,
+   "sec": "water",
+   "text": "Food is full of water. And a water molecule is a bit lopsided. One end is slightly positive, the other slightly negative. Like a tiny magnet for electric fields.",
+   "start": 60.588,
+   "end": 72.343
+  },
+  {
+   "i": 11,
+   "sec": "water",
+   "text": "When the wave's electric field points one way, the molecules try to turn and line up with it. Then the field flips. And they try to turn the other way.",
+   "start": 72.693,
+   "end": 82.421
+  },
+  {
+   "i": 12,
+   "sec": "water",
+   "text": "Two and a half billion times a second, they twist back and forth, bumping and rubbing against their neighbours.",
+   "start": 82.771,
+   "end": 89.299
+  },
+  {
+   "i": 13,
+   "sec": "water",
+   "text": "All that jostling is heat. The food heats up from the inside of its own molecules. Fats and sugars join in too.",
+   "start": 89.649,
+   "end": 97.67
+  },
+  {
+   "i": 14,
+   "sec": "water",
+   "text": "The plate is mostly glass or ceramic, with almost no water that can move. So the waves pass right through it. It only gets warm from the hot food sitting on it.",
+   "start": 98.02,
+   "end": 108.836
+  },
+  {
+   "i": 15,
+   "sec": "cold",
+   "text": "Step three. The cold middle.",
+   "start": 109.736,
+   "end": 111.485
+  },
+  {
+   "i": 16,
+   "sec": "cold",
+   "text": "Microwaves don't reach all the way through. In most food, they only soak in a centimetre or two before they're used up.",
+   "start": 111.835,
+   "end": 119.622
+  },
+  {
+   "i": 17,
+   "sec": "cold",
+   "text": "The outside gets the heat. The middle has to wait, for that heat to slowly spread inward, like an ordinary oven.",
+   "start": 119.972,
+   "end": 127.311
+  },
+  {
+   "i": 18,
+   "sec": "cold",
+   "text": "That's why instructions say, stir halfway, and let it stand for a minute. Standing time isn't a suggestion. It's the cooking.",
+   "start": 127.661,
+   "end": 135.682
+  },
+  {
+   "i": 19,
+   "sec": "cold",
+   "text": "And frozen food is even harder. In ice, the water molecules are locked in place. They can't spin. So ice barely heats at all, while any bit that melts heats very fast.",
+   "start": 136.032,
+   "end": 147.851
+  },
+  {
+   "i": 20,
+   "sec": "cold",
+   "text": "That's why defrost mode switches the power on and off. It gives the heat time to spread, before the melted bits start cooking.",
+   "start": 148.201,
+   "end": 156.222
+  },
+  {
+   "i": 21,
+   "sec": "cold",
+   "text": "Quick question for the comments: what's the worst thing you've ever had come out of a microwave cold in the middle?",
+   "start": 156.572,
+   "end": 163.143
+  },
+  {
+   "i": 22,
+   "sec": "spots",
+   "text": "Step four. Hot spots, and the turntable.",
+   "start": 164.043,
+   "end": 166.837
+  },
+  {
+   "i": 23,
+   "sec": "spots",
+   "text": "Remember those twelve centimetre waves? When they bounce around a metal box, they overlap. In some places they add up. In others, they cancel out.",
+   "start": 167.187,
+   "end": 177.107
+  },
+  {
+   "i": 24,
+   "sec": "spots",
+   "text": "So the oven has a fixed pattern of hot spots and cold spots, a few centimetres apart. You can even see it, if you heat a plate of melted cheese with the turntable removed.",
+   "start": 177.457,
+   "end": 188.977
+  },
+  {
+   "i": 25,
+   "sec": "spots",
+   "text": "The turntable carries the food through the hot spots, round and round, so it all gets a fair share.",
+   "start": 189.327,
+   "end": 195.642
+  },
+  {
+   "i": 26,
+   "sec": "safe",
+   "text": "Step five. Why the waves stay inside.",
+   "start": 196.542,
+   "end": 199.123
+  },
+  {
+   "i": 27,
+   "sec": "safe",
+   "text": "Look at the door. There's a metal mesh with lots of small holes.",
+   "start": 199.473,
+   "end": 203.441
+  },
+  {
+   "i": 28,
+   "sec": "safe",
+   "text": "Light waves are tiny, so they pass through the holes, and you can see your food.",
+   "start": 203.791,
+   "end": 208.591
+  },
+  {
+   "i": 29,
+   "sec": "safe",
+   "text": "But the microwaves are twelve centimetres long. They're far too big to squeeze through holes a few millimetres wide. To them, the mesh is a solid metal wall.",
+   "start": 208.941,
+   "end": 219.629
+  },
+  {
+   "i": 30,
+   "sec": "safe",
+   "text": "And the oven switches off the instant the door opens. Microwaves also don't make food radioactive. When the power stops, they're gone, like turning off a torch.",
+   "start": 219.979,
+   "end": 231.094
+  },
+  {
+   "i": 31,
+   "sec": "safe",
+   "text": "One more: metal. Smooth, thick metal mostly reflects the waves. But thin edges and sharp points, like a fork or foil, can pile up charge until it jumps through the air. That's the sparks.",
+   "start": 231.444,
+   "end": 244.543
+  },
+  {
+   "i": 32,
+   "sec": "payoff",
+   "text": "So how does a microwave heat food?",
+   "start": 245.443,
+   "end": 247.896
+  },
+  {
+   "i": 33,
+   "sec": "payoff",
+   "text": "A magnetron makes radio waves, and the metal box bounces them around.",
+   "start": 248.246,
+   "end": 253.259
+  },
+  {
+   "i": 34,
+   "sec": "payoff",
+   "text": "The waves twist the water molecules back and forth, billions of times a second.",
+   "start": 253.609,
+   "end": 258.623
+  },
+  {
+   "i": 35,
+   "sec": "payoff",
+   "text": "That jostling is heat, made inside the food, in its outer few centimetres.",
+   "start": 258.973,
+   "end": 263.922
+  },
+  {
+   "i": 36,
+   "sec": "payoff",
+   "text": "The middle warms by the heat spreading in. So stir it, and give it a minute.",
+   "start": 264.272,
+   "end": 268.731
+  },
+  {
+   "i": 37,
+   "sec": "payoff",
+   "text": "Your food isn't being heated by the microwave. It's being made to heat itself.",
+   "start": 269.081,
+   "end": 273.945
+  },
+  {
+   "i": 38,
+   "sec": "cta",
+   "text": "That's episode six of How It Works.",
+   "start": 274.845,
+   "end": 277.17
+  },
+  {
+   "i": 39,
+   "sec": "cta",
+   "text": "Next time: how a touchscreen knows exactly where your finger is, even though you never press it.",
+   "start": 277.52,
+   "end": 283.557
+  },
+  {
+   "i": 40,
+   "sec": "cta",
+   "text": "If you like these, subscribe. See you in the next one.",
+   "start": 283.907,
+   "end": 287.427
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "The cold middle",
+   "start": 0.6,
+   "end": 21.021
+  },
+  {
+   "sec": "wave",
+   "title": "Step 1 \u00b7 The wave",
+   "start": 23.421,
+   "end": 57.653
+  },
+  {
+   "sec": "water",
+   "title": "Step 2 \u00b7 The water dance",
+   "start": 58.553,
+   "end": 108.836
+  },
+  {
+   "sec": "cold",
+   "title": "Step 3 \u00b7 The cold middle",
+   "start": 109.736,
+   "end": 163.143
+  },
+  {
+   "sec": "spots",
+   "title": "Step 4 \u00b7 Hot spots",
+   "start": 164.043,
+   "end": 195.642
+  },
+  {
+   "sec": "safe",
+   "title": "Step 5 \u00b7 Staying inside",
+   "start": 196.542,
+   "end": 244.543
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 245.443,
+   "end": 273.945
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 274.845,
+   "end": 287.427
+  }
+ ]
+}
