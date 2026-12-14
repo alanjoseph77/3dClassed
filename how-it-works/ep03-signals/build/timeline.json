@@ -1,0 +1,459 @@
+{
+ "duration": 338.773,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "You're waiting at a red light. Nobody is coming the other way. Nobody at all.",
+   "start": 0.6,
+   "end": 5.763
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "And still, it stays red.",
+   "start": 6.113,
+   "end": 7.798
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "Then, one day, the light turns green the moment you roll up, as if it saw you coming.",
+   "start": 8.148,
+   "end": 13.481
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "So who decides? Is anyone actually watching? Let's open the box at the corner.",
+   "start": 13.831,
+   "end": 19.293
+  },
+  {
+   "i": 4,
+   "sec": "problem",
+   "text": "A junction is a strange place. Four roads, sharing one small square of tarmac.",
+   "start": 21.693,
+   "end": 27.175
+  },
+  {
+   "i": 5,
+   "sec": "problem",
+   "text": "Cars going straight cross the path of cars turning. People on foot cross everyone.",
+   "start": 27.525,
+   "end": 32.944
+  },
+  {
+   "i": 6,
+   "sec": "problem",
+   "text": "Let them all go at once, and you get crashes. Let them go one by one, and you get a queue to the horizon.",
+   "start": 33.294,
+   "end": 39.758
+  },
+  {
+   "i": 7,
+   "sec": "problem",
+   "text": "The traffic light's job is to share that square, safely, and fairly, every few seconds, all day.",
+   "start": 40.108,
+   "end": 46.38
+  },
+  {
+   "i": 8,
+   "sec": "plan",
+   "text": "Step one. The plan.",
+   "start": 47.28,
+   "end": 48.731
+  },
+  {
+   "i": 9,
+   "sec": "plan",
+   "text": "In a metal box at the corner of the junction, there's a small computer called a controller.",
+   "start": 49.081,
+   "end": 54.393
+  },
+  {
+   "i": 10,
+   "sec": "plan",
+   "text": "The simplest controllers just follow a timetable. Main road gets green for, say, forty five seconds. Side road gets twenty. Then repeat.",
+   "start": 54.743,
+   "end": 64.641
+  },
+  {
+   "i": 11,
+   "sec": "plan",
+   "text": "Each slot of green is called a phase. One full loop through all of them is called a cycle. Often, a minute or two.",
+   "start": 64.991,
+   "end": 72.543
+  },
+  {
+   "i": 12,
+   "sec": "plan",
+   "text": "The busy road gets the longer slice. Some junctions even switch to a different plan for rush hour, and another for night.",
+   "start": 72.893,
+   "end": 80.637
+  },
+  {
+   "i": 13,
+   "sec": "plan",
+   "text": "That's why a light can stay red, with nobody coming. On a fixed plan, it isn't looking. It's just following the clock.",
+   "start": 80.987,
+   "end": 88.433
+  },
+  {
+   "i": 14,
+   "sec": "plan",
+   "text": "Quick question for the comments: what's the longest red light you've ever waited at? Be honest.",
+   "start": 88.783,
+   "end": 94.436
+  },
+  {
+   "i": 15,
+   "sec": "amber",
+   "text": "Step two. The colours in between.",
+   "start": 95.336,
+   "end": 97.469
+  },
+  {
+   "i": 16,
+   "sec": "amber",
+   "text": "Amber isn't decoration. It's maths.",
+   "start": 97.819,
+   "end": 100.55
+  },
+  {
+   "i": 17,
+   "sec": "amber",
+   "text": "When a light changes, a driver needs time to react, and then a safe distance to stop.",
+   "start": 100.9,
+   "end": 106.681
+  },
+  {
+   "i": 18,
+   "sec": "amber",
+   "text": "The faster the road, the longer that takes. So engineers set the amber time from the speed of the road. Often around three to five seconds.",
+   "start": 107.031,
+   "end": 116.141
+  },
+  {
+   "i": 19,
+   "sec": "amber",
+   "text": "Too short, and drivers who can't stop in time get caught in the middle. That's called the dilemma zone.",
+   "start": 116.491,
+   "end": 122.592
+  },
+  {
+   "i": 20,
+   "sec": "amber",
+   "text": "And after amber, there's a moment almost nobody notices. Every light at the junction is red. All of them. Just for a second or two.",
+   "start": 122.942,
+   "end": 132.243
+  },
+  {
+   "i": 21,
+   "sec": "amber",
+   "text": "That's the all-red. It gives the last car time to clear the junction, before anyone else gets a green.",
+   "start": 132.593,
+   "end": 139.207
+  },
+  {
+   "i": 22,
+   "sec": "sense",
+   "text": "Step three. How the light sees you.",
+   "start": 140.107,
+   "end": 142.133
+  },
+  {
+   "i": 23,
+   "sec": "sense",
+   "text": "Look at the road just before the stop line. Sometimes you'll see thin lines cut into the surface, in a rectangle.",
+   "start": 142.483,
+   "end": 149.801
+  },
+  {
+   "i": 24,
+   "sec": "sense",
+   "text": "That's a loop of wire, buried in the road. An electric current flows around it, making an invisible magnetic field.",
+   "start": 150.151,
+   "end": 158.065
+  },
+  {
+   "i": 25,
+   "sec": "sense",
+   "text": "When a big metal object, like your car, stops on top of it, the field changes, and the controller feels it.",
+   "start": 158.415,
+   "end": 165.434
+  },
+  {
+   "i": 26,
+   "sec": "sense",
+   "text": "Newer junctions use cameras or small radars instead. Same idea. Is there a vehicle waiting, or not?",
+   "start": 165.784,
+   "end": 173.059
+  },
+  {
+   "i": 27,
+   "sec": "sense",
+   "text": "Now the controller can be smart. No one on the side road? Keep the main road green.",
+   "start": 173.409,
+   "end": 179.062
+  },
+  {
+   "i": 28,
+   "sec": "sense",
+   "text": "A car arrives? Give it a turn. And while cars keep coming, it stretches the green, a few seconds at a time.",
+   "start": 179.412,
+   "end": 186.729
+  },
+  {
+   "i": 29,
+   "sec": "sense",
+   "text": "When the gap between cars gets too long, it decides the queue is gone, and moves on.",
+   "start": 187.079,
+   "end": 192.562
+  },
+  {
+   "i": 30,
+   "sec": "sense",
+   "text": "That's the light that seemed to see you coming. It did.",
+   "start": 192.912,
+   "end": 196.048
+  },
+  {
+   "i": 31,
+   "sec": "wave",
+   "text": "Step four. The green wave.",
+   "start": 196.948,
+   "end": 198.719
+  },
+  {
+   "i": 32,
+   "sec": "wave",
+   "text": "One junction is easy. A whole road of them is harder.",
+   "start": 199.069,
+   "end": 202.674
+  },
+  {
+   "i": 33,
+   "sec": "wave",
+   "text": "If every light changed at the same moment, you'd race from red to red.",
+   "start": 203.024,
+   "end": 207.419
+  },
+  {
+   "i": 34,
+   "sec": "wave",
+   "text": "So engineers shift each light a little later than the one before, by about the time it takes to drive between them.",
+   "start": 207.769,
+   "end": 214.873
+  },
+  {
+   "i": 35,
+   "sec": "wave",
+   "text": "Drive at the right speed, and the greens open in front of you, one after another. That's called a green wave.",
+   "start": 215.223,
+   "end": 221.836
+  },
+  {
+   "i": 36,
+   "sec": "wave",
+   "text": "And in many cities, the lights now talk to a control centre, that watches traffic and adjusts the timings through the day.",
+   "start": 222.186,
+   "end": 229.909
+  },
+  {
+   "i": 37,
+   "sec": "safety",
+   "text": "Now, the part that keeps everyone alive.",
+   "start": 230.809,
+   "end": 233.39
+  },
+  {
+   "i": 38,
+   "sec": "safety",
+   "text": "What if the computer makes a mistake, and shows green to two crossing roads at once?",
+   "start": 233.74,
+   "end": 238.839
+  },
+  {
+   "i": 39,
+   "sec": "safety",
+   "text": "Inside the box, there's a separate guard, called a conflict monitor. It knows which greens must never appear together.",
+   "start": 239.189,
+   "end": 246.826
+  },
+  {
+   "i": 40,
+   "sec": "safety",
+   "text": "It doesn't trust the main computer. It watches the actual lamps.",
+   "start": 247.176,
+   "end": 251.123
+  },
+  {
+   "i": 41,
+   "sec": "safety",
+   "text": "If it ever sees two conflicting greens, even for a split second, it takes over, and puts the junction into flashing mode, or all red.",
+   "start": 251.473,
+   "end": 260.881
+  },
+  {
+   "i": 42,
+   "sec": "safety",
+   "text": "Better a confused junction, than a crash. Fail safe, again.",
+   "start": 261.231,
+   "end": 265.199
+  },
+  {
+   "i": 43,
+   "sec": "button",
+   "text": "And one last mystery. The button for people on foot.",
+   "start": 266.099,
+   "end": 269.469
+  },
+  {
+   "i": 44,
+   "sec": "button",
+   "text": "At some junctions, it really works. Press it, and the controller adds a walking phase to the next cycle.",
+   "start": 269.819,
+   "end": 276.475
+  },
+  {
+   "i": 45,
+   "sec": "button",
+   "text": "At others, especially busy ones on a fixed plan, the walk signal comes around on its own schedule anyway. Pressing it again and again, sadly, changes nothing.",
+   "start": 276.825,
+   "end": 287.556
+  },
+  {
+   "i": 46,
+   "sec": "payoff",
+   "text": "So, who decides when the light turns green?",
+   "start": 288.456,
+   "end": 291.059
+  },
+  {
+   "i": 47,
+   "sec": "payoff",
+   "text": "A controller, following a plan, phase by phase.",
+   "start": 291.409,
+   "end": 294.523
+  },
+  {
+   "i": 48,
+   "sec": "payoff",
+   "text": "Amber and all-red times, worked out from the speed of the road.",
+   "start": 294.873,
+   "end": 298.927
+  },
+  {
+   "i": 49,
+   "sec": "payoff",
+   "text": "Loops, cameras and radars, telling it who's waiting.",
+   "start": 299.277,
+   "end": 302.647
+  },
+  {
+   "i": 50,
+   "sec": "payoff",
+   "text": "Neighbouring lights, timed into a green wave.",
+   "start": 302.997,
+   "end": 305.92
+  },
+  {
+   "i": 51,
+   "sec": "payoff",
+   "text": "And a guard that never lets two crossing roads go green together.",
+   "start": 306.27,
+   "end": 310.131
+  },
+  {
+   "i": 52,
+   "sec": "payoff",
+   "text": "So next time it stays red with nobody coming, you'll know. It's not ignoring you. It's just not that kind of light.",
+   "start": 310.481,
+   "end": 317.841
+  },
+  {
+   "i": 53,
+   "sec": "cta",
+   "text": "That's episode three of How It Works.",
+   "start": 318.741,
+   "end": 321.003
+  },
+  {
+   "i": 54,
+   "sec": "cta",
+   "text": "Next, I could explain how your phone finds you without internet, how a fridge makes things cold, or how a microwave heats food. Which one? Tell me in the comments.",
+   "start": 321.353,
+   "end": 332.211
+  },
+  {
+   "i": 55,
+   "sec": "cta",
+   "text": "And if you like these, subscribe. See you in the next one.",
+   "start": 332.561,
+   "end": 336.273
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "Red, with nobody coming",
+   "start": 0.6,
+   "end": 19.293
+  },
+  {
+   "sec": "problem",
+   "title": "One square, four roads",
+   "start": 21.693,
+   "end": 46.38
+  },
+  {
+   "sec": "plan",
+   "title": "Step 1 \u00b7 The plan",
+   "start": 47.28,
+   "end": 94.436
+  },
+  {
+   "sec": "amber",
+   "title": "Step 2 \u00b7 Amber and all-red",
+   "start": 95.336,
+   "end": 139.207
+  },
+  {
+   "sec": "sense",
+   "title": "Step 3 \u00b7 How it sees you",
+   "start": 140.107,
+   "end": 196.048
+  },
+  {
+   "sec": "wave",
+   "title": "Step 4 \u00b7 The green wave",
+   "start": 196.948,
+   "end": 229.909
+  },
+  {
+   "sec": "safety",
+   "title": "The guard in the box",
+   "start": 230.809,
+   "end": 265.199
+  },
+  {
+   "sec": "button",
+   "title": "Bonus \u00b7 The walk button",
+   "start": 266.099,
+   "end": 287.556
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 288.456,
+   "end": 317.841
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 318.741,
+   "end": 336.273
+  }
+ ]
+}
