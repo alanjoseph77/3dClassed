@@ -1,0 +1,467 @@
+{
+ "duration": 326.465,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "A metal box, with ten people inside, hanging from ropes, in a dark shaft.",
+   "start": 0.6,
+   "end": 5.507
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "It's moving faster than you can run.",
+   "start": 5.857,
+   "end": 8.182
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "And it stops with the floor of the box, level with the floor of the building, to within a few millimetres. About the thickness of a coin.",
+   "start": 8.532,
+   "end": 17.108
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "Every time. Thousands of times a day. So how does it know exactly where to stop?",
+   "start": 17.458,
+   "end": 22.77
+  },
+  {
+   "i": 4,
+   "sec": "problem",
+   "text": "This is harder than it sounds.",
+   "start": 25.17,
+   "end": 26.919
+  },
+  {
+   "i": 5,
+   "sec": "problem",
+   "text": "An empty lift and a full lift can differ by more than half a tonne. Same motor. Same ropes.",
+   "start": 27.269,
+   "end": 33.477
+  },
+  {
+   "i": 6,
+   "sec": "problem",
+   "text": "Stop too suddenly, and everyone's knees buckle. Stop too gently, and you drift past the floor.",
+   "start": 33.827,
+   "end": 39.886
+  },
+  {
+   "i": 7,
+   "sec": "problem",
+   "text": "Even the steel ropes stretch a little, when people walk in.",
+   "start": 40.236,
+   "end": 43.649
+  },
+  {
+   "i": 8,
+   "sec": "problem",
+   "text": "And the driver? There isn't one. A computer does it all. Let's open up the shaft.",
+   "start": 43.999,
+   "end": 48.906
+  },
+  {
+   "i": 9,
+   "sec": "counter",
+   "text": "Step one. The secret partner.",
+   "start": 49.806,
+   "end": 51.747
+  },
+  {
+   "i": 10,
+   "sec": "counter",
+   "text": "Most lifts in tall buildings hang from steel ropes that go up, over a big wheel at the top, and down the other side.",
+   "start": 52.097,
+   "end": 59.585
+  },
+  {
+   "i": 11,
+   "sec": "counter",
+   "text": "And on the other side hangs something most people never see. A counterweight. A stack of heavy iron blocks.",
+   "start": 59.935,
+   "end": 66.783
+  },
+  {
+   "i": 12,
+   "sec": "counter",
+   "text": "It weighs about as much as the empty car, plus roughly half a full load.",
+   "start": 67.133,
+   "end": 71.763
+  },
+  {
+   "i": 13,
+   "sec": "counter",
+   "text": "So the car and the counterweight almost balance, like two children on a seesaw.",
+   "start": 72.113,
+   "end": 76.977
+  },
+  {
+   "i": 14,
+   "sec": "counter",
+   "text": "The motor doesn't lift the whole lift. It only moves the difference.",
+   "start": 77.327,
+   "end": 81.465
+  },
+  {
+   "i": 15,
+   "sec": "counter",
+   "text": "That's why a lift can carry a tonne, with a motor smaller than you'd guess.",
+   "start": 81.815,
+   "end": 86.103
+  },
+  {
+   "i": 16,
+   "sec": "counter",
+   "text": "Quick question for the comments: have you ever seen the counterweight go past, through a gap in the doors?",
+   "start": 86.453,
+   "end": 92.64
+  },
+  {
+   "i": 17,
+   "sec": "brake",
+   "text": "Step two. The motor and the brake.",
+   "start": 93.54,
+   "end": 95.631
+  },
+  {
+   "i": 18,
+   "sec": "brake",
+   "text": "At the top of the shaft, an electric motor turns the big wheel. A computer controls exactly how fast it spins, smoothly, from zero to full speed.",
+   "start": 95.981,
+   "end": 106.327
+  },
+  {
+   "i": 19,
+   "sec": "brake",
+   "text": "Next to it, sits a brake. And here's the clever part.",
+   "start": 106.677,
+   "end": 109.963
+  },
+  {
+   "i": 20,
+   "sec": "brake",
+   "text": "The brake is held open by electricity. Strong springs are always trying to squeeze it shut.",
+   "start": 110.313,
+   "end": 116.265
+  },
+  {
+   "i": 21,
+   "sec": "brake",
+   "text": "If the power goes off, the magnet lets go, the springs win, and the brake clamps the wheel.",
+   "start": 116.615,
+   "end": 122.353
+  },
+  {
+   "i": 22,
+   "sec": "brake",
+   "text": "So a power cut doesn't make a lift fall. It makes it stop.",
+   "start": 122.703,
+   "end": 126.607
+  },
+  {
+   "i": 23,
+   "sec": "brake",
+   "text": "Fail safe. When something goes wrong, the safe thing happens by itself.",
+   "start": 126.957,
+   "end": 131.544
+  },
+  {
+   "i": 24,
+   "sec": "sense",
+   "text": "Step three. Knowing where it is.",
+   "start": 132.444,
+   "end": 134.343
+  },
+  {
+   "i": 25,
+   "sec": "sense",
+   "text": "You can't stop at a floor if you don't know where you are.",
+   "start": 134.693,
+   "end": 137.658
+  },
+  {
+   "i": 26,
+   "sec": "sense",
+   "text": "On the motor, a sensor called an encoder counts tiny ticks, thousands of them, for every turn of the wheel.",
+   "start": 138.008,
+   "end": 144.856
+  },
+  {
+   "i": 27,
+   "sec": "sense",
+   "text": "Count the ticks, and the computer knows how far the car has moved, down to a few millimetres.",
+   "start": 145.206,
+   "end": 151.03
+  },
+  {
+   "i": 28,
+   "sec": "sense",
+   "text": "But counting can drift. Ropes slip a little. They stretch.",
+   "start": 151.38,
+   "end": 154.879
+  },
+  {
+   "i": 29,
+   "sec": "sense",
+   "text": "So the shaft has markers too. Small magnets or metal plates at every floor, that a sensor on the car can feel as it passes.",
+   "start": 155.229,
+   "end": 163.719
+  },
+  {
+   "i": 30,
+   "sec": "sense",
+   "text": "Every time it passes one, the computer checks its count against the real position, and corrects itself.",
+   "start": 164.069,
+   "end": 170.768
+  },
+  {
+   "i": 31,
+   "sec": "stop",
+   "text": "Step four. The stop.",
+   "start": 171.668,
+   "end": 173.332
+  },
+  {
+   "i": 32,
+   "sec": "stop",
+   "text": "Long before your floor arrives, the computer has already planned the whole trip.",
+   "start": 173.682,
+   "end": 178.375
+  },
+  {
+   "i": 33,
+   "sec": "stop",
+   "text": "Speed up gently. Cruise. Then slow down along a smooth curve, that ends at exactly zero speed, exactly at the floor.",
+   "start": 178.725,
+   "end": 187.365
+  },
+  {
+   "i": 34,
+   "sec": "stop",
+   "text": "It's the change in speed that your body feels. So the lift eases into each change, instead of jumping.",
+   "start": 187.715,
+   "end": 194.649
+  },
+  {
+   "i": 35,
+   "sec": "stop",
+   "text": "In the last few centimetres, the car creeps. Slowly. Until the sensor says, level.",
+   "start": 194.999,
+   "end": 200.481
+  },
+  {
+   "i": 36,
+   "sec": "stop",
+   "text": "Only then does the brake close, and the doors open.",
+   "start": 200.831,
+   "end": 204.159
+  },
+  {
+   "i": 37,
+   "sec": "stop",
+   "text": "And remember the stretching ropes? When ten people walk in, the car can sink a few millimetres.",
+   "start": 204.509,
+   "end": 210.397
+  },
+  {
+   "i": 38,
+   "sec": "stop",
+   "text": "Many lifts notice, and quietly nudge the car back up. That little bump you sometimes feel, is the lift fixing itself.",
+   "start": 210.747,
+   "end": 218.555
+  },
+  {
+   "i": 39,
+   "sec": "safety",
+   "text": "Now the question everyone secretly asks. What if the ropes snap?",
+   "start": 219.455,
+   "end": 223.701
+  },
+  {
+   "i": 40,
+   "sec": "safety",
+   "text": "First, a lift doesn't hang from one rope. It usually hangs from several, and each one alone is strong enough to hold the car.",
+   "start": 224.051,
+   "end": 232.008
+  },
+  {
+   "i": 41,
+   "sec": "safety",
+   "text": "But suppose everything fails, and the car starts to fall.",
+   "start": 232.358,
+   "end": 236.177
+  },
+  {
+   "i": 42,
+   "sec": "safety",
+   "text": "At the top of the shaft, there's a separate wheel called a governor, connected to the car by its own thin rope.",
+   "start": 236.527,
+   "end": 243.481
+  },
+  {
+   "i": 43,
+   "sec": "safety",
+   "text": "If the car goes too fast, the governor grabs its rope.",
+   "start": 243.831,
+   "end": 247.437
+  },
+  {
+   "i": 44,
+   "sec": "safety",
+   "text": "That yanks a lever on the car, and steel wedges jam against the guide rails. The car stops, gripping the rails.",
+   "start": 247.787,
+   "end": 255.339
+  },
+  {
+   "i": 45,
+   "sec": "safety",
+   "text": "This idea is more than a hundred and fifty years old. An inventor demonstrated it by standing on a platform, and having the rope cut.",
+   "start": 255.689,
+   "end": 264.542
+  },
+  {
+   "i": 46,
+   "sec": "safety",
+   "text": "He didn't fall. And that single idea is why we trust lifts in tall buildings.",
+   "start": 264.892,
+   "end": 269.969
+  },
+  {
+   "i": 47,
+   "sec": "safety",
+   "text": "And at the very bottom of the shaft, there are big springs or oil buffers, a last cushion, just in case.",
+   "start": 270.319,
+   "end": 277.274
+  },
+  {
+   "i": 48,
+   "sec": "payoff",
+   "text": "So, how does a lift stop exactly at your floor?",
+   "start": 278.174,
+   "end": 281.011
+  },
+  {
+   "i": 49,
+   "sec": "payoff",
+   "text": "A counterweight does most of the lifting.",
+   "start": 281.361,
+   "end": 283.751
+  },
+  {
+   "i": 50,
+   "sec": "payoff",
+   "text": "A controlled motor moves only the difference.",
+   "start": 284.101,
+   "end": 286.981
+  },
+  {
+   "i": 51,
+   "sec": "payoff",
+   "text": "An encoder and floor markers tell it exactly where it is.",
+   "start": 287.331,
+   "end": 290.893
+  },
+  {
+   "i": 52,
+   "sec": "payoff",
+   "text": "A planned speed curve brings it to zero, right at the floor.",
+   "start": 291.243,
+   "end": 294.934
+  },
+  {
+   "i": 53,
+   "sec": "payoff",
+   "text": "And a brake that clamps shut whenever the power is off, keeps it there.",
+   "start": 295.284,
+   "end": 299.38
+  },
+  {
+   "i": 54,
+   "sec": "payoff",
+   "text": "Oh, and pressing the button again and again? The lift already heard you the first time.",
+   "start": 299.73,
+   "end": 304.85
+  },
+  {
+   "i": 55,
+   "sec": "cta",
+   "text": "That's episode two of How It Works.",
+   "start": 305.75,
+   "end": 307.926
+  },
+  {
+   "i": 56,
+   "sec": "cta",
+   "text": "Next, I could explain how traffic lights decide when to turn green, how your phone knows where you are without internet, or how a fridge makes things cold. Tell me in the comments.",
+   "start": 308.276,
+   "end": 319.903
+  },
+  {
+   "i": 57,
+   "sec": "cta",
+   "text": "And if you like these, subscribe. See you in the next one.",
+   "start": 320.253,
+   "end": 323.965
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "A few millimetres",
+   "start": 0.6,
+   "end": 22.77
+  },
+  {
+   "sec": "problem",
+   "title": "Why it is hard",
+   "start": 25.17,
+   "end": 48.906
+  },
+  {
+   "sec": "counter",
+   "title": "Step 1 \u00b7 The counterweight",
+   "start": 49.806,
+   "end": 92.64
+  },
+  {
+   "sec": "brake",
+   "title": "Step 2 \u00b7 Motor and brake",
+   "start": 93.54,
+   "end": 131.544
+  },
+  {
+   "sec": "sense",
+   "title": "Step 3 \u00b7 Knowing where it is",
+   "start": 132.444,
+   "end": 170.768
+  },
+  {
+   "sec": "stop",
+   "title": "Step 4 \u00b7 The stop",
+   "start": 171.668,
+   "end": 218.555
+  },
+  {
+   "sec": "safety",
+   "title": "What if the ropes snap?",
+   "start": 219.455,
+   "end": 277.274
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 278.174,
+   "end": 304.85
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 305.75,
+   "end": 323.965
+  }
+ ]
+}

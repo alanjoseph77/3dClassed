@@ -5,6 +5,7 @@ Short 16:9 YouTube explainers made entirely in code: AI narration, animated diag
 | Episode | Topic | Video |
 |---|---|---|
 | 1 | What happens in the 2 seconds after you scan a UPI QR code | `ep01-upi/ep01-upi.mp4` |
+| 2 | How a lift stops exactly at your floor | `ep02-lift/ep02-lift.mp4` |
 
 ## Make a new episode
 1. Copy an episode folder (e.g. `ep01-upi/` → `ep02-lift/`), empty its `build/`.

@@ -229,7 +229,7 @@ def d_machine(c, t, dur, p):
     for k in range(5):
         q = ang + k * 2 * math.pi / 5; c.move_to(cx, cy); c.line_to(cx + math.cos(q) * (r - 26), cy + math.sin(q) * (r - 26)); c.stroke()
     c.set_line_width(4); rgba(c, (0.8, 0.82, 0.86)); c.move_to(cx - r, cy); c.line_to(cx - r, 1000); c.move_to(cx + r, cy); c.line_to(cx + r, 1000); c.stroke()
-    text(c, 'to the car', cx - r - 20, 960, 26, DIM, 1, 'right', bold=False); text(c, 'to the counterweight', cx + r + 20, 960, 26, DIM, 1, 'left', bold=False)
+    text(c, 'to the car', cx - r - 20, 860, 26, DIM, 1, 'right', bold=False); text(c, 'to the counterweight', cx + r + 20, 860, 26, DIM, 1, 'left', bold=False)
     # brake drum + jaws (drum on shaft between motor and wheel)
     if t > b[2]:
         aa = ph(t, b[2] + 0.2, 0.4); dx = 720
@@ -241,9 +241,10 @@ def d_machine(c, t, dur, p):
             a3 = ph(t, b[3] + 0.2, 0.4)
             # springs push in, magnet pulls out
             c.set_line_width(4); rgba(c, INK, a3)
-            for s, y0 in ((1, 380 - gap), (-1, 740 + gap)):
-                for k in range(6): c.line_to(dx - 15 + (k % 2) * 30, y0 - s * k * 8)
-                c.new_path()
+            for s, y0 in ((1, 400 - gap), (-1, 720 + gap)):
+                c.move_to(dx, y0 - s * 40)
+                for k in range(7): c.line_to(dx - 15 + (k % 2) * 30, y0 - s * (40 - k * 6))
+                c.stroke()
             col = AMBER if power > 0.5 else (0.3, 0.3, 0.3)
             pill(c, 'magnet: holds it OPEN' if power > 0.5 else 'magnet: OFF', 1300, 400, 32, (0.1, 0.07, 0) if power > 0.5 else INK, col, a3)
             pill(c, 'springs: always squeezing', 1300, 470, 32, INK, PANEL, ph(t, b[3] + 1.2, 0.3))
@@ -296,12 +297,8 @@ def d_markers(c, t, dur, p):
     T = max(4.0, dur - 1.0); y = ride_y(t, 0, 4, 0.3, T)
     shaft(c, t, y, people=3, magnets=t > b[1] - 0.3)
     # error that grows and snaps back at markers
-    err = 0.0; last = 0
-    for k, fy in enumerate(FLOORS):
-        if y - 70 <= fy: last = k
-    since = (FLOORS[last] - y) if last < 4 else 0
-    err = max(0, (FLOORS[last] - 70 - y + 70)) / 150 * 9 if t > b[1] else (t / 3) * 9
-    err = min(err, 9)
+    last = max(k for k, fy in enumerate(FLOORS) if fy >= y)
+    err = min(9.0, (FLOORS[last] - y) / 150 * 8) if t > b[1] else min(9.0, (FLOORS[0] - y) / 150 * 8)
     a = ph(t, 0.3, 0.3)
     text(c, 'count error', 160, 460, 34, DIM, a)
     col = GREEN if err < 2 else AMBER if err < 6 else RED
@@ -378,12 +375,14 @@ def d_ropes(c, t, dur, p):
 
 def d_governor(c, t, dur, p):
     bg(c); b = p['beats'] + [dur] * 4
-    heading(c, 'The governor and the safety gear', t)
+    heading(c, 'The safety gear', t)
     trip = b[1] + 0.3; grab = b[2] + 0.6
     # car speed: falling accel until grab, then stop
-    if t < grab: yoff = 30 * max(0, t - 0.5) ** 2; spd = 60 * max(0, t - 0.5)
-    else: yoff = 30 * (grab - 0.5) ** 2 + 20 * (1 - math.exp(-(t - grab) * 6)); spd = 0
-    yoff = min(yoff, 300)
+    over = clamp((t - 0.5) / max(0.5, trip - 0.5))
+    if t < grab: v = 1.0 + 0.32 * over
+    else: v = (1.0 + 0.32) * (1 - ph(t, grab, 0.5))
+    yoff = min(300, 25 * min(t, grab) + 10 * ph(t, grab, 0.5))
+    spd = 40 * over if t < grab else 0
     # rails
     rgba(c, (0.4, 0.43, 0.5)); c.rectangle(1110, 120, 16, 900); c.rectangle(1514, 120, 16, 900); c.fill()
     # governor wheel top-left of shaft
@@ -403,7 +402,8 @@ def d_governor(c, t, dur, p):
     wg = 1.0 if t > grab - 0.2 else 0.0
     for sx, sgn in ((1126, 1), (1514, -1)):
         rgba(c, RED if wg else (0.55, 0.3, 0.3)); c.move_to(sx + sgn * (14 - 10 * wg), cy + 40); c.line_to(sx + sgn * (40), cy + 40); c.line_to(sx + sgn * 40, cy - 10); c.close_path(); c.fill()
-    text(c, 'speed', 160, 400, 32, DIM); text(c, '%.1f m/s' % (spd / 20), 160, 500, 90, RED if spd > 30 else INK, 1, disp=True)
+    text(c, 'speed', 160, 400, 32, DIM); text(c, '%.2f m/s' % v, 160, 500, 90, RED if v > 1.25 else INK, 1, disp=True)
+    text(c, 'normal: 1.00 m/s', 160, 550, 28, DIM, 1, bold=False)
     if t > trip: pill(c, 'too fast → governor grabs its rope', 160, 600, 32, INK, (0.4, 0.06, 0.06), ph(t, trip, 0.3))
     if t > b[2]: pill(c, 'lever pulls steel wedges onto the rails', 160, 670, 32, INK, PANEL, ph(t, b[2] + 0.3, 0.3))
     if t > grab: pill(c, 'car stops, gripping the rails', 160, 740, 32, (0, 0.1, 0.03), GREEN, ph(t, grab + 0.3, 0.3))
