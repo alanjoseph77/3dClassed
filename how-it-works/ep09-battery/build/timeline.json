@@ -1,0 +1,362 @@
+{
+ "duration": 295.359,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "When your phone was new, it lasted all day. Two years later, it's begging for a charger by teatime.",
+   "start": 0.6,
+   "end": 7.192
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "Nothing leaked out. Nothing looks broken. The battery is the same size, the same weight.",
+   "start": 7.542,
+   "end": 13.259
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "So what is a battery actually storing? And why does it slowly hold less?",
+   "start": 13.609,
+   "end": 18.175
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "Let's open one up. Carefully.",
+   "start": 18.525,
+   "end": 20.743
+  },
+  {
+   "i": 4,
+   "sec": "inside",
+   "text": "Step one. What's inside.",
+   "start": 23.143,
+   "end": 24.765
+  },
+  {
+   "i": 5,
+   "sec": "inside",
+   "text": "Your phone has a lithium-ion battery. Inside, it's a long, thin sandwich, rolled or folded up tight.",
+   "start": 25.115,
+   "end": 32.432
+  },
+  {
+   "i": 6,
+   "sec": "inside",
+   "text": "On one side, there's a layer of graphite. The same stuff as pencil lead. That's one electrode.",
+   "start": 32.782,
+   "end": 39.203
+  },
+  {
+   "i": 7,
+   "sec": "inside",
+   "text": "On the other side, a layer of metal oxide, packed with lithium. That's the other electrode.",
+   "start": 39.553,
+   "end": 45.633
+  },
+  {
+   "i": 8,
+   "sec": "inside",
+   "text": "In between, a very thin sheet of plastic, full of tiny holes, called the separator. It keeps the two sides from touching.",
+   "start": 45.983,
+   "end": 54.005
+  },
+  {
+   "i": 9,
+   "sec": "inside",
+   "text": "And everything is soaked in a liquid, called the electrolyte, that lets charged lithium atoms swim through, but not electrons.",
+   "start": 54.355,
+   "end": 62.568
+  },
+  {
+   "i": 10,
+   "sec": "charge",
+   "text": "Step two. Charging: pushing lithium uphill.",
+   "start": 63.468,
+   "end": 66.519
+  },
+  {
+   "i": 11,
+   "sec": "charge",
+   "text": "When you plug in, the charger pulls electrons out of the metal oxide side, and pushes them round the outside wire, into the graphite.",
+   "start": 66.869,
+   "end": 75.893
+  },
+  {
+   "i": 12,
+   "sec": "charge",
+   "text": "The lithium follows, as ions, through the electrolyte and through the holes in the separator, and tucks itself between the layers of graphite.",
+   "start": 76.243,
+   "end": 85.032
+  },
+  {
+   "i": 13,
+   "sec": "charge",
+   "text": "Graphite is like a stack of very thin sheets. Lithium slides in between them, like books onto a shelf.",
+   "start": 85.382,
+   "end": 92.315
+  },
+  {
+   "i": 14,
+   "sec": "charge",
+   "text": "But the lithium doesn't really want to be there. It's like rolling a ball uphill. That's the energy you've stored.",
+   "start": 92.665,
+   "end": 99.513
+  },
+  {
+   "i": 15,
+   "sec": "use",
+   "text": "Step three. Using it: rolling back down.",
+   "start": 100.413,
+   "end": 103.272
+  },
+  {
+   "i": 16,
+   "sec": "use",
+   "text": "Now unplug, and open an app. The lithium wants to go home, back to the metal oxide.",
+   "start": 103.622,
+   "end": 109.275
+  },
+  {
+   "i": 17,
+   "sec": "use",
+   "text": "The ions can swim straight across through the electrolyte. But the electrons can't. The only way back for them is the long way round, through your phone.",
+   "start": 109.625,
+   "end": 119.481
+  },
+  {
+   "i": 18,
+   "sec": "use",
+   "text": "That flow of electrons through the circuits, is the electric current that runs your screen, your chip, your camera.",
+   "start": 119.831,
+   "end": 126.701
+  },
+  {
+   "i": 19,
+   "sec": "use",
+   "text": "When most of the lithium has made it back across, the battery is flat. Plug in, and the whole trip starts again.",
+   "start": 127.051,
+   "end": 134.048
+  },
+  {
+   "i": 20,
+   "sec": "use",
+   "text": "Quick question for the comments: what percentage do you usually let your phone get down to before you charge it? Be honest.",
+   "start": 134.398,
+   "end": 141.886
+  },
+  {
+   "i": 21,
+   "sec": "fast",
+   "text": "Step four. Why the last bit charges slowly.",
+   "start": 142.786,
+   "end": 145.794
+  },
+  {
+   "i": 22,
+   "sec": "fast",
+   "text": "Fast charging is fast at the start, when the graphite shelves are nearly empty, and there's lots of room.",
+   "start": 146.144,
+   "end": 152.885
+  },
+  {
+   "i": 23,
+   "sec": "fast",
+   "text": "As the shelves fill up, it gets harder to squeeze more lithium in. Push too hard, and lithium starts piling up on the surface, as metal, instead of sliding in. That's damage.",
+   "start": 153.235,
+   "end": 165.097
+  },
+  {
+   "i": 24,
+   "sec": "fast",
+   "text": "So a small chip, the battery manager, slows the charging down near the top. That's why zero to fifty can take half an hour, but eighty to a hundred feels like forever.",
+   "start": 165.447,
+   "end": 176.945
+  },
+  {
+   "i": 25,
+   "sec": "age",
+   "text": "Step five. Why batteries get worse.",
+   "start": 177.845,
+   "end": 180.171
+  },
+  {
+   "i": 26,
+   "sec": "age",
+   "text": "Every time the lithium moves, a little bit of it gets stuck. A thin crust slowly builds up on the graphite, and that crust traps lithium for good.",
+   "start": 180.521,
+   "end": 190.163
+  },
+  {
+   "i": 27,
+   "sec": "age",
+   "text": "Less moving lithium means less charge. After a few hundred full cycles, a typical battery holds about eighty percent of what it did when new.",
+   "start": 190.513,
+   "end": 199.879
+  },
+  {
+   "i": 28,
+   "sec": "age",
+   "text": "Some things speed this up. Heat, especially. Leaving it at a hundred percent for hours. And running it completely flat, often.",
+   "start": 200.229,
+   "end": 208.655
+  },
+  {
+   "i": 29,
+   "sec": "age",
+   "text": "That's why many phones now offer to stop charging at eighty percent, or hold at eighty until just before you wake up.",
+   "start": 209.005,
+   "end": 217.048
+  },
+  {
+   "i": 30,
+   "sec": "age",
+   "text": "Small habits help. Keep it cool. Don't leave it baking in a car. And the middle of the range is its happy place.",
+   "start": 217.398,
+   "end": 224.651
+  },
+  {
+   "i": 31,
+   "sec": "safe",
+   "text": "Bonus. Why you shouldn't puncture one.",
+   "start": 225.551,
+   "end": 227.749
+  },
+  {
+   "i": 32,
+   "sec": "safe",
+   "text": "That separator is thinner than a hair. If the battery is bent, crushed or punctured, the two sides can touch inside.",
+   "start": 228.099,
+   "end": 235.587
+  },
+  {
+   "i": 33,
+   "sec": "safe",
+   "text": "Then the energy rushes out as heat, all at once, in one spot. That's why a swollen or damaged battery should be swapped, not squeezed back in.",
+   "start": 235.937,
+   "end": 245.707
+  },
+  {
+   "i": 34,
+   "sec": "payoff",
+   "text": "So how does your battery store power?",
+   "start": 246.607,
+   "end": 248.975
+  },
+  {
+   "i": 35,
+   "sec": "payoff",
+   "text": "Two layers, graphite and metal oxide, with a thin separator in between.",
+   "start": 249.325,
+   "end": 254.36
+  },
+  {
+   "i": 36,
+   "sec": "payoff",
+   "text": "Charging pushes lithium into the graphite, uphill.",
+   "start": 254.71,
+   "end": 257.995
+  },
+  {
+   "i": 37,
+   "sec": "payoff",
+   "text": "Using it lets the lithium roll back, while electrons take the long way, through your phone.",
+   "start": 258.345,
+   "end": 263.977
+  },
+  {
+   "i": 38,
+   "sec": "payoff",
+   "text": "Each trip traps a little lithium, so the battery slowly holds less.",
+   "start": 264.327,
+   "end": 268.445
+  },
+  {
+   "i": 39,
+   "sec": "payoff",
+   "text": "Your battery isn't a tank of electricity. It's a shelf of lithium, waiting to go home.",
+   "start": 268.795,
+   "end": 274.597
+  },
+  {
+   "i": 40,
+   "sec": "cta",
+   "text": "That's episode nine of How It Works.",
+   "start": 275.497,
+   "end": 277.865
+  },
+  {
+   "i": 41,
+   "sec": "cta",
+   "text": "Next, I could explain how the internet crosses the ocean, how a QR code stores data, or how a plane stays in the air. Which one? Tell me in the comments.",
+   "start": 278.215,
+   "end": 288.989
+  },
+  {
+   "i": 42,
+   "sec": "cta",
+   "text": "If you like these, subscribe. See you in the next one.",
+   "start": 289.339,
+   "end": 292.859
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "The shrinking battery",
+   "start": 0.6,
+   "end": 20.743
+  },
+  {
+   "sec": "inside",
+   "title": "Step 1 \u00b7 What\u2019s inside",
+   "start": 23.143,
+   "end": 62.568
+  },
+  {
+   "sec": "charge",
+   "title": "Step 2 \u00b7 Charging",
+   "start": 63.468,
+   "end": 99.513
+  },
+  {
+   "sec": "use",
+   "title": "Step 3 \u00b7 Using it",
+   "start": 100.413,
+   "end": 141.886
+  },
+  {
+   "sec": "fast",
+   "title": "Step 4 \u00b7 The slow last bit",
+   "start": 142.786,
+   "end": 176.945
+  },
+  {
+   "sec": "age",
+   "title": "Step 5 \u00b7 Why it wears out",
+   "start": 177.845,
+   "end": 224.651
+  },
+  {
+   "sec": "safe",
+   "title": "Bonus \u00b7 Handle with care",
+   "start": 225.551,
+   "end": 245.707
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 246.607,
+   "end": 274.597
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 275.497,
+   "end": 292.859
+  }
+ ]
+}

@@ -91,6 +91,7 @@ If nothing fits, do the task directly. If the same kind of task keeps coming bac
 
 - Indian maps: draw land outline only (Natural Earth land via `world-atlas`), never international or state borders, to avoid disputed-border problems. Real place and station names are fine; avoid real railway logos, liveries and train numbers. For Hindi in canvas text, test with `apt-get install fonts-deva` in the container (users' devices have their own fonts).
 
+- How It Works batches: queue Kokoro narration for all episodes in one background loop, draw scenes meanwhile with `how-it-works/kit/preview.py` (stand-in timings), then render each master as its narration lands (~3 min per 5-min episode at 1080p). Repeated sharp `snap` effects push the AAC true peak above −1.5 dB even after the limiter: use `click` or a low gain.
 - Films on this CPU box: pycairo (`pip install pycairo`) draws 1080×1920 frames in ~0.2 s each with 4 processes, so a 16 s film renders in about a minute; much faster to iterate than three.js. Use a workprint at 540 px first.
 
 ## How to learn a new skill from a GitHub link

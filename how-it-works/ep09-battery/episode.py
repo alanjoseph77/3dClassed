@@ -154,7 +154,7 @@ def d_cell(c, t, dur, p):
     pct = int(round((f - 0.1) / 0.85 * 100))
     text(c, '%d%%' % clamp(pct, 0, 100), 260, 920, 56, GREEN if pct > 50 else AMBER if pct > 20 else RED, 1, disp=True)
     if not charge and t > b[2] and t < (b[4] if len(p['beats']) > 4 else dur):
-        pill(c, 'that flow is the current that runs your phone', W / 2, 980 - 60, 32, INK, PANEL, ph(t, b[2] + 0.3, 0.4), 'center')
+        pill(c, 'that flow is the current that runs your phone', 420, 905, 32, INK, PANEL, ph(t, b[2] + 0.3, 0.4))
 
 def d_shelf(c, t, dur, p):
     bg(c)
