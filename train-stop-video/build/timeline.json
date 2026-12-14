@@ -1,0 +1,481 @@
+{
+ "duration": 336.018,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "This train weighs as much as four hundred cars.",
+   "start": 0.6,
+   "end": 3.587
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "It's doing a hundred and ten kilometres an hour.",
+   "start": 3.937,
+   "end": 6.859
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "And in about sixty seconds, the driver has to stop it, with the nose of the engine next to a board the size of a doormat.",
+   "start": 7.209,
+   "end": 14.847
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "Miss by too much, and he's in serious trouble. Here's how he does it.",
+   "start": 15.197,
+   "end": 19.122
+  },
+  {
+   "i": 4,
+   "sec": "problem",
+   "text": "Here's the thing most people never think about.",
+   "start": 21.522,
+   "end": 24.103
+  },
+  {
+   "i": 5,
+   "sec": "problem",
+   "text": "A car can stop in a few car lengths. A train? Steel wheels, on steel rails, with barely any grip.",
+   "start": 24.453,
+   "end": 31.173
+  },
+  {
+   "i": 6,
+   "sec": "problem",
+   "text": "At full speed, a passenger train can need around a kilometre to stop, even with the brakes fully on.",
+   "start": 31.523,
+   "end": 37.987
+  },
+  {
+   "i": 7,
+   "sec": "problem",
+   "text": "So the driver can't wait until he sees the platform to brake. By then, it's too late.",
+   "start": 38.337,
+   "end": 43.735
+  },
+  {
+   "i": 8,
+   "sec": "problem",
+   "text": "He has to start stopping before the station is even in sight.",
+   "start": 44.085,
+   "end": 47.583
+  },
+  {
+   "i": 9,
+   "sec": "problem",
+   "text": "So how does he know where to start? Hold that question. The answer is the most surprising part of this video.",
+   "start": 47.933,
+   "end": 54.419
+  },
+  {
+   "i": 10,
+   "sec": "route",
+   "text": "Step one happens weeks before this journey.",
+   "start": 55.319,
+   "end": 57.815
+  },
+  {
+   "i": 11,
+   "sec": "route",
+   "text": "Loco pilots don't just learn to drive a train. They learn the route.",
+   "start": 58.165,
+   "end": 62.367
+  },
+  {
+   "i": 12,
+   "sec": "route",
+   "text": "Every curve, every slope, every signal, and every station, kilometre by kilometre. Railways often call this, learning the road.",
+   "start": 62.717,
+   "end": 71.4
+  },
+  {
+   "i": 13,
+   "sec": "route",
+   "text": "Think about that. No satnav telling you, brake in five hundred metres. The map is in the driver's head.",
+   "start": 71.75,
+   "end": 78.214
+  },
+  {
+   "i": 14,
+   "sec": "route",
+   "text": "And slopes matter a lot. Going downhill, a train keeps pushing forward, and needs more distance.",
+   "start": 78.564,
+   "end": 84.559
+  },
+  {
+   "i": 15,
+   "sec": "route",
+   "text": "Going uphill, it slows down faster. Same brakes. Different stopping point.",
+   "start": 84.909,
+   "end": 89.943
+  },
+  {
+   "i": 16,
+   "sec": "route",
+   "text": "Quick question for the comments: would you rather memorise a four hundred kilometre route, or sit a three hour exam?",
+   "start": 90.293,
+   "end": 97.483
+  },
+  {
+   "i": 17,
+   "sec": "signals",
+   "text": "Step two. The signals.",
+   "start": 98.383,
+   "end": 99.94
+  },
+  {
+   "i": 18,
+   "sec": "signals",
+   "text": "Most people think green means go, and red means stop, and that's it.",
+   "start": 100.29,
+   "end": 104.514
+  },
+  {
+   "i": 19,
+   "sec": "signals",
+   "text": "But the most important colour for the driver, is yellow.",
+   "start": 104.864,
+   "end": 107.851
+  },
+  {
+   "i": 20,
+   "sec": "signals",
+   "text": "Yellow says: the next signal may be red, so be ready to stop.",
+   "start": 108.201,
+   "end": 112.105
+  },
+  {
+   "i": 21,
+   "sec": "signals",
+   "text": "That's the driver's cue to start bleeding off speed. Not slamming the brakes. Just planning.",
+   "start": 112.455,
+   "end": 117.959
+  },
+  {
+   "i": 22,
+   "sec": "signals",
+   "text": "And red? Passing a red signal is one of the worst mistakes a loco pilot can make.",
+   "start": 118.309,
+   "end": 123.749
+  },
+  {
+   "i": 23,
+   "sec": "signals",
+   "text": "It even has its own name. SPAD. Signal Passed At Danger. And it is investigated, every single time.",
+   "start": 124.099,
+   "end": 130.904
+  },
+  {
+   "i": 24,
+   "sec": "signals",
+   "text": "So now we know when to think about stopping. But here's the twist.",
+   "start": 131.254,
+   "end": 135.03
+  },
+  {
+   "i": 25,
+   "sec": "signals",
+   "text": "The brakes on a train don't work the way you think. Not even close.",
+   "start": 135.38,
+   "end": 139.391
+  },
+  {
+   "i": 26,
+   "sec": "brakes",
+   "text": "Every coach is connected by a long air pipe, that runs the whole length of the train.",
+   "start": 140.291,
+   "end": 145.496
+  },
+  {
+   "i": 27,
+   "sec": "brakes",
+   "text": "And this is the clever part. The air pressure in that pipe, is what keeps the brakes off.",
+   "start": 145.846,
+   "end": 151.073
+  },
+  {
+   "i": 28,
+   "sec": "brakes",
+   "text": "To brake, the driver lets air out. The pressure drops, and every coach brakes.",
+   "start": 151.423,
+   "end": 155.967
+  },
+  {
+   "i": 29,
+   "sec": "brakes",
+   "text": "Why so backwards? Because it's fail safe.",
+   "start": 156.317,
+   "end": 159.09
+  },
+  {
+   "i": 30,
+   "sec": "brakes",
+   "text": "If the train ever splits apart, or a pipe bursts, the air escapes, and the whole train brakes by itself.",
+   "start": 159.44,
+   "end": 166.011
+  },
+  {
+   "i": 31,
+   "sec": "brakes",
+   "text": "A failure makes the train stop. Not run away.",
+   "start": 166.361,
+   "end": 169.582
+  },
+  {
+   "i": 32,
+   "sec": "brakes",
+   "text": "But this creates a new problem. Air takes time to travel down a long train.",
+   "start": 169.932,
+   "end": 174.753
+  },
+  {
+   "i": 33,
+   "sec": "brakes",
+   "text": "The front coaches start braking before the back ones. Brake too hard, too late, and the whole train jerks.",
+   "start": 175.103,
+   "end": 181.589
+  },
+  {
+   "i": 34,
+   "sec": "brakes",
+   "text": "Passengers spill their tea. So the driver brakes in steps. A little. Wait. A little more.",
+   "start": 181.939,
+   "end": 187.485
+  },
+  {
+   "i": 35,
+   "sec": "last300",
+   "text": "Now the train enters the station at about thirty kilometres an hour. Roughly the speed of a fast bicycle.",
+   "start": 188.385,
+   "end": 195.233
+  },
+  {
+   "i": 36,
+   "sec": "last300",
+   "text": "This is where the skill really shows.",
+   "start": 195.583,
+   "end": 197.61
+  },
+  {
+   "i": 37,
+   "sec": "last300",
+   "text": "At the end of the platform is a stopping board. The driver's job is to stop the front of the engine right there, often within a few metres.",
+   "start": 197.96,
+   "end": 206.493
+  },
+  {
+   "i": 38,
+   "sec": "last300",
+   "text": "Why does it matter so much?",
+   "start": 206.843,
+   "end": 208.614
+  },
+  {
+   "i": 39,
+   "sec": "last300",
+   "text": "Stop too short, and the last coaches are left hanging off the end of the platform, and passengers can't get off.",
+   "start": 208.964,
+   "end": 215.94
+  },
+  {
+   "i": 40,
+   "sec": "last300",
+   "text": "Stop too far, and you could roll past the signal at the end of the platform. The red signal, from step two.",
+   "start": 216.29,
+   "end": 223.053
+  },
+  {
+   "i": 41,
+   "sec": "last300",
+   "text": "So the driver is doing mental maths, at walking pace. How fast am I going? How far is the board? How much brake do I need?",
+   "start": 223.403,
+   "end": 231.957
+  },
+  {
+   "i": 42,
+   "sec": "last300",
+   "text": "Too little, and you overshoot. Too much, and you stop short, and creep forward, with everyone watching.",
+   "start": 232.307,
+   "end": 238.43
+  },
+  {
+   "i": 43,
+   "sec": "last300",
+   "text": "Pause the video, and guess: when should he ease off the brake?",
+   "start": 238.78,
+   "end": 242.193
+  },
+  {
+   "i": 44,
+   "sec": "payoff",
+   "text": "So, the answer to the question from the beginning. Where do you start braking, for a stop you can't even see yet?",
+   "start": 243.093,
+   "end": 249.344
+  },
+  {
+   "i": 45,
+   "sec": "payoff",
+   "text": "You don't make one decision. You make dozens of small ones.",
+   "start": 249.694,
+   "end": 253.342
+  },
+  {
+   "i": 46,
+   "sec": "payoff",
+   "text": "Route knowledge tells you roughly where to start. The yellow signal confirms it.",
+   "start": 253.692,
+   "end": 258.321
+  },
+  {
+   "i": 47,
+   "sec": "payoff",
+   "text": "Then you brake in gentle steps, watch your speed against the distance left, and keep adjusting.",
+   "start": 258.671,
+   "end": 264.197
+  },
+  {
+   "i": 48,
+   "sec": "payoff",
+   "text": "Until the last few metres, when you ease the brake, so the train settles softly, instead of lurching.",
+   "start": 264.547,
+   "end": 270.648
+  },
+  {
+   "i": 49,
+   "sec": "payoff",
+   "text": "And the best drivers make it look like nothing happened.",
+   "start": 270.998,
+   "end": 273.921
+  },
+  {
+   "i": 50,
+   "sec": "payoff",
+   "text": "That's the whole point. If the passengers don't notice the stop, it was a perfect stop.",
+   "start": 274.271,
+   "end": 279.604
+  },
+  {
+   "i": 51,
+   "sec": "bonus",
+   "text": "One more thing most people don't know.",
+   "start": 280.504,
+   "end": 282.872
+  },
+  {
+   "i": 52,
+   "sec": "bonus",
+   "text": "Many modern locomotives watch the driver back.",
+   "start": 283.222,
+   "end": 286.465
+  },
+  {
+   "i": 53,
+   "sec": "bonus",
+   "text": "If the driver doesn't press or move a control for a while, the engine sounds an alarm.",
+   "start": 286.815,
+   "end": 291.935
+  },
+  {
+   "i": 54,
+   "sec": "bonus",
+   "text": "And if there's still no response, it brakes on its own. It's there in case the driver falls ill, or falls asleep.",
+   "start": 292.285,
+   "end": 299.666
+  },
+  {
+   "i": 55,
+   "sec": "bonus",
+   "text": "So driving a train is less about speed, and more about planning, patience, and responsibility for hundreds of people behind you.",
+   "start": 300.016,
+   "end": 308.208
+  },
+  {
+   "i": 56,
+   "sec": "cta",
+   "text": "I actually built a small game where you drive the train, and try to stop at the board. It's harder than it looks.",
+   "start": 309.108,
+   "end": 315.849
+  },
+  {
+   "i": 57,
+   "sec": "cta",
+   "text": "If you'd like to try it, tell me in the comments, and I'll share it.",
+   "start": 316.199,
+   "end": 319.805
+  },
+  {
+   "i": 58,
+   "sec": "cta",
+   "text": "And I'm curious. What job would you like me to break down next? Pilot, ship captain, or metro driver? Drop it below.",
+   "start": 320.155,
+   "end": 328.005
+  },
+  {
+   "i": 59,
+   "sec": "cta",
+   "text": "If you learned something today, a like really helps the channel. See you on the next one.",
+   "start": 328.355,
+   "end": 333.518
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "The hardest 30 seconds",
+   "start": 0.6,
+   "end": 19.122
+  },
+  {
+   "sec": "problem",
+   "title": "Why trains can't just stop",
+   "start": 21.522,
+   "end": 54.419
+  },
+  {
+   "sec": "route",
+   "title": "Step 1 \u00b7 Learning the road",
+   "start": 55.319,
+   "end": 97.483
+  },
+  {
+   "sec": "signals",
+   "title": "Step 2 \u00b7 The signals",
+   "start": 98.383,
+   "end": 139.391
+  },
+  {
+   "sec": "brakes",
+   "title": "Step 3 \u00b7 Brakes that work backwards",
+   "start": 140.291,
+   "end": 187.485
+  },
+  {
+   "sec": "last300",
+   "title": "Step 4 \u00b7 The last 300 metres",
+   "start": 188.385,
+   "end": 242.193
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 243.093,
+   "end": 279.604
+  },
+  {
+   "sec": "bonus",
+   "title": "Bonus \u00b7 The engine watches the driver",
+   "start": 280.504,
+   "end": 308.208
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 309.108,
+   "end": 333.518
+  }
+ ]
+}

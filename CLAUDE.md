@@ -22,6 +22,7 @@ A collection of **single-file web projects, 3D builds and short films made in co
 | `paper-home/` | Kids' dollhouse game (cut-away paper house, coin shop, levels, localStorage save, `?name=`); coins earned in play only, never real money; reuses `paper-house/src` |
 | `train/` | **Loco Pilot** game: Indian-style electric train on real routes (`src/data.js` routes and stations, `world.js` line and stations, `rolling.js` loco and coaches, `main.js` game). Made-up train/loco numbers, no Indian Railways logos; map = land outline only, no borders. `node build.mjs` with `DEPS` (three@0.187.0 + esbuild) |
 | `fluffy-bird/` | 16 s vertical short film (pycairo frames + numpy score, `build.sh`), made with `/make-the-film` |
+| `train-stop-video/` | 5½-min 16:9 YouTube explainer on stopping a train (Kokoro TTS `tts.py` → `timeline.json`; `plan.py` shot list drives `render.py` pycairo picture and `score.py` sound; `build.sh [0.5]`) |
 | `last-lighthouse-keeper/` | 41 s vertical paper-cut short film for YouTube (built with `/lemo-opuscar`) |
 | `local-ai/` | **Local Coder**: chat app for the owner's PC that runs a free model (Ollama) and uses this repo's skills |
 | `tools/html-anime/` | Library files for the `html-anime-*` skills |
@@ -72,12 +73,13 @@ If nothing fits, do the task directly. If the same kind of task keeps coming bac
 
 ## What the cloud environment can and can't do (learned in earlier sessions)
 
-- **Blocked hosts:** huggingface.co (Whisper and most AI models), library.ldraw.org, cdn.jsdelivr.net, unpkg.com, theaiadventurer.com, and raw GitHub files of repos not attached to the session (e.g. google/fonts). **npm, PyPI, Ubuntu apt and `git clone` of public repos work.**
+- **Blocked hosts:** library.ldraw.org, cdn.jsdelivr.net, unpkg.com, theaiadventurer.com, and raw GitHub files of repos not attached to the session (e.g. google/fonts). **npm, PyPI, Ubuntu apt and `git clone` of public repos work.**
 - LDraw parts and LeoCAD: `apt-get install ldraw-parts leocad xvfb` (parts in `/usr/share/ldraw`); LeoCAD renders under `xvfb-run` with `LIBGL_ALWAYS_SOFTWARE=1`. Ubuntu's LeoCAD 21.06 has no `-csv`, so ldraw-nova's `review` stops at the BOM comparison: render with `ldraw-agent render` instead.
 - Chromium for tools that need a path: `/opt/pw-browsers/chromium-1243/chrome-linux64/chrome`.
 - **No GPU:** three.js films render at about 4–12 s per frame on CPU, so a 40 s vertical film takes over an hour. Start long renders in the background and do other work meanwhile.
 - ffmpeg is 6.1 here; `lemo-opuscar`'s `mux.sh` wants 7+ and rejects the audio length on 6.x. Fallback that worked: two-pass `loudnorm` (I=-14, TP=-1.2) by hand, `-c:v copy`, AAC 192k, `apad -t <duration>` (see `last-lighthouse-keeper/build.sh`), then check both stream durations and `ebur128`.
-- The Whisper model for `asr_check.py` comes from huggingface.co (blocked), so narration can't be speech-checked here: say so.
+- huggingface.co is allowed in the owner's Default environment since 2026-12-14 (also cdn-lfs.hf.co, cas-bridge.xethub.hf.co, us.aws.cdn.hf.co), so HF models download (Whisper speech checks are possible). Another environment may still block it.
+- AI narration that worked: Kokoro-82M (Apache-2.0) via `pip install kokoro-onnx`, model `onnx-community/Kokoro-82M-v1.0-ONNX` `onnx/model_quantized.onnx` + voice `.bin` files packed into an npz (see `train-stop-video/tts.py`, README). ~1.2x realtime on CPU. Spoken scripts run shorter than estimated: ~60 lines of a "9-minute" script came to 5.6 min at speed 1.05.
 - Containers are fresh each session: anything installed outside the repo (`~/lemo-opuscar`, `~/ldraw-nova`) has to be set up again. Only the repo persists.
 
 - Animation libraries (GSAP, Lenis, Vanta, three.js) are inlined into the single HTML file: `npm i` them in a temp folder and paste the `dist/*.min.js` files in (`.claude/skills/gsap-library/example/build.mjs` does this). GSAP's own licence is "no charge" (not MIT), so keep its licence link when you ship it.
