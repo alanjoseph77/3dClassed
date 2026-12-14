@@ -144,6 +144,16 @@ def d_choices(c, t, dur, p):
         c.restore()
     text(c, 'drop it in the comments', W / 2, 900, 38, DIM, ph(t, 2.4, 0.4), 'center', bold=False)
 
+def d_nextup(c, t, dur, p):
+    bg(c, (0.04, 0.05, 0.08))
+    a = ph(t, 0.2, 0.4); sc = back((t - 0.2) / 0.5)
+    pill(c, 'NEXT EPISODE', W / 2, 330, 40, (0.1, 0.07, 0), AMBER, a, 'center')
+    c.save(); c.translate(W / 2, 560); c.scale(sc, sc)
+    lines_ = p['text'].split('\n'); w = max(tw(c, l, 84, disp=True) for l in lines_) + 140
+    rrect(c, -w / 2, -150, w, 120 + 100 * len(lines_), 40); rgba(c, PANEL, a); c.fill()
+    for j, l in enumerate(lines_): text(c, l, 0, -40 + j * 100, 84, INK, a, 'center', disp=True)
+    c.restore()
+
 def d_title(c, t, dur, p, words=('', '', '')):
     bg(c, (0.04, 0.05, 0.08))
     a = ph(t, 0.1, 0.5)
@@ -176,7 +186,7 @@ def load_episode(ep):
         s['end'] = shots[i + 1]['start'] if i + 1 < len(shots) else tl['duration']
         s['dur'] = s['end'] - s['start']
         s['p']['beats'] = [L[k]['start'] - s['start'] for k in range(s['a'], s['b'] + 1)] if s['a'] is not None else [0.0]
-    draw = dict(still=d_still, comment=d_comment, choices=d_choices, endcard=d_endcard,
+    draw = dict(still=d_still, comment=d_comment, choices=d_choices, endcard=d_endcard, nextup=d_nextup,
                 title=lambda c, t, d, p: d_title(c, t, d, p, lines.TITLE))
     draw.update(epi.DRAW)
     return tl, shots, lines, epi, draw

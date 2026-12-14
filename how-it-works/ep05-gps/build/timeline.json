@@ -1,0 +1,349 @@
+{
+ "duration": 284.048,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "Turn off your mobile data. Turn off Wi-Fi. Open the map.",
+   "start": 0.6,
+   "end": 4.397
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "The little blue dot still knows exactly where you are. Give or take a few metres.",
+   "start": 4.747,
+   "end": 9.846
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "No internet. No phone signal needed. So who is telling your phone where it is?",
+   "start": 10.196,
+   "end": 15.38
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "The answer is about twenty thousand kilometres above your head.",
+   "start": 15.73,
+   "end": 19.549
+  },
+  {
+   "i": 4,
+   "sec": "sky",
+   "text": "Step one. The clocks in the sky.",
+   "start": 21.949,
+   "end": 24.21
+  },
+  {
+   "i": 5,
+   "sec": "sky",
+   "text": "Right now, around thirty satellites of the GPS system are circling the Earth, about twenty thousand kilometres up. Each one goes round twice a day.",
+   "start": 24.56,
+   "end": 34.907
+  },
+  {
+   "i": 6,
+   "sec": "sky",
+   "text": "Other countries run their own systems too. Europe has Galileo. India has NavIC. Your phone can listen to several at once.",
+   "start": 35.257,
+   "end": 44.451
+  },
+  {
+   "i": 7,
+   "sec": "sky",
+   "text": "Every satellite carries atomic clocks, accurate to a few billionths of a second.",
+   "start": 44.801,
+   "end": 49.921
+  },
+  {
+   "i": 8,
+   "sec": "sky",
+   "text": "And all it does, all day, is shout two things. What time it is, and where it is.",
+   "start": 50.271,
+   "end": 55.135
+  },
+  {
+   "i": 9,
+   "sec": "sky",
+   "text": "That's it. The satellite doesn't know you exist. It never hears from your phone. It's a one-way broadcast, like a radio station.",
+   "start": 55.485,
+   "end": 63.976
+  },
+  {
+   "i": 10,
+   "sec": "time",
+   "text": "Step two. Turning time into distance.",
+   "start": 64.876,
+   "end": 67.308
+  },
+  {
+   "i": 11,
+   "sec": "time",
+   "text": "The signal travels at the speed of light. About three hundred thousand kilometres every second.",
+   "start": 67.658,
+   "end": 73.397
+  },
+  {
+   "i": 12,
+   "sec": "time",
+   "text": "Your phone hears a message that says, it is exactly twelve o'clock. But by your phone's clock, it arrived a tiny bit after twelve.",
+   "start": 73.747,
+   "end": 82.621
+  },
+  {
+   "i": 13,
+   "sec": "time",
+   "text": "That tiny delay, about seven hundredths of a second, tells it how far away the satellite is. Delay, times the speed of light, equals distance.",
+   "start": 82.971,
+   "end": 92.507
+  },
+  {
+   "i": 14,
+   "sec": "time",
+   "text": "But be careful. Light is so fast that an error of just one millionth of a second means you're three hundred metres off.",
+   "start": 92.857,
+   "end": 100.452
+  },
+  {
+   "i": 15,
+   "sec": "time",
+   "text": "Quick question for the comments: have you ever seen your blue dot jump across the road, or into a building? Where were you?",
+   "start": 100.802,
+   "end": 108.311
+  },
+  {
+   "i": 16,
+   "sec": "fix",
+   "text": "Step three. Drawing circles.",
+   "start": 109.211,
+   "end": 111.11
+  },
+  {
+   "i": 17,
+   "sec": "fix",
+   "text": "If you know you're twenty thousand kilometres from one satellite, you could be anywhere on a giant sphere around it.",
+   "start": 111.46,
+   "end": 118.265
+  },
+  {
+   "i": 18,
+   "sec": "fix",
+   "text": "Add a second satellite. Now you're somewhere on the ring where those two spheres meet.",
+   "start": 118.615,
+   "end": 123.565
+  },
+  {
+   "i": 19,
+   "sec": "fix",
+   "text": "A third satellite cuts that ring down to just two points. And one of them is usually far out in space, so it's easy to throw away.",
+   "start": 123.915,
+   "end": 132.789
+  },
+  {
+   "i": 20,
+   "sec": "fix",
+   "text": "This is called trilateration. Finding a place from distances.",
+   "start": 133.139,
+   "end": 137.065
+  },
+  {
+   "i": 21,
+   "sec": "clock",
+   "text": "Step four. The clever bit.",
+   "start": 137.965,
+   "end": 139.735
+  },
+  {
+   "i": 22,
+   "sec": "clock",
+   "text": "There's a problem. Your phone doesn't have an atomic clock. Its clock is cheap, and it drifts.",
+   "start": 140.085,
+   "end": 145.952
+  },
+  {
+   "i": 23,
+   "sec": "clock",
+   "text": "If its clock is wrong, every distance is wrong, by the same amount. So the circles don't meet at one point.",
+   "start": 146.302,
+   "end": 153.385
+  },
+  {
+   "i": 24,
+   "sec": "clock",
+   "text": "The trick is to use a fourth satellite. With four, the phone can solve for its position, and the exact time, together.",
+   "start": 153.735,
+   "end": 161.393
+  },
+  {
+   "i": 25,
+   "sec": "clock",
+   "text": "It nudges its own clock until all four circles meet perfectly. So your phone becomes, for a moment, as accurate as an atomic clock.",
+   "start": 161.743,
+   "end": 170.81
+  },
+  {
+   "i": 26,
+   "sec": "clock",
+   "text": "And there's even a correction for Einstein. Clocks up there run slightly fast compared with clocks on the ground. Engineers adjust for it, or the error would grow by kilometres every day.",
+   "start": 171.16,
+   "end": 183.341
+  },
+  {
+   "i": 27,
+   "sec": "real",
+   "text": "Step five. Real life gets messy.",
+   "start": 184.241,
+   "end": 186.588
+  },
+  {
+   "i": 28,
+   "sec": "real",
+   "text": "By the time the signal reaches you, it's incredibly weak. Weaker than the light from a candle, seen from thousands of kilometres away.",
+   "start": 186.938,
+   "end": 195.514
+  },
+  {
+   "i": 29,
+   "sec": "real",
+   "text": "In a city, signals bounce off tall buildings. The phone hears an echo that took a longer path, and thinks you're further away. That's why your dot jumps around downtown.",
+   "start": 195.864,
+   "end": 206.872
+  },
+  {
+   "i": 30,
+   "sec": "real",
+   "text": "Indoors, the signal often can't get through at all. Then your phone guesses, using nearby Wi-Fi and mobile towers instead.",
+   "start": 207.222,
+   "end": 215.649
+  },
+  {
+   "i": 31,
+   "sec": "real",
+   "text": "And here's where internet helps. Downloading the satellite timetable from the internet lets your phone find its first fix in seconds, instead of a minute.",
+   "start": 215.999,
+   "end": 225.599
+  },
+  {
+   "i": 32,
+   "sec": "real",
+   "text": "But the location itself? That comes from space, free, for everyone. What your phone needs internet for, is the map. Download the map first, and you can navigate anywhere, offline.",
+   "start": 225.949,
+   "end": 238.173
+  },
+  {
+   "i": 33,
+   "sec": "payoff",
+   "text": "So how does your phone know where you are without internet?",
+   "start": 239.073,
+   "end": 242.379
+  },
+  {
+   "i": 34,
+   "sec": "payoff",
+   "text": "Satellites with atomic clocks broadcast the time, and their position.",
+   "start": 242.729,
+   "end": 247.124
+  },
+  {
+   "i": 35,
+   "sec": "payoff",
+   "text": "Your phone measures how late each signal arrives, and turns that delay into distance.",
+   "start": 247.474,
+   "end": 252.871
+  },
+  {
+   "i": 36,
+   "sec": "payoff",
+   "text": "Three distances give a point. A fourth fixes your phone's clock.",
+   "start": 253.221,
+   "end": 257.573
+  },
+  {
+   "i": 37,
+   "sec": "payoff",
+   "text": "Buildings, echoes and roofs make it wobble, and Wi-Fi and towers help fill the gaps.",
+   "start": 257.923,
+   "end": 263.513
+  },
+  {
+   "i": 38,
+   "sec": "payoff",
+   "text": "So that little blue dot? It's your phone, quietly listening to clocks in space.",
+   "start": 263.863,
+   "end": 268.833
+  },
+  {
+   "i": 39,
+   "sec": "cta",
+   "text": "That's episode five of How It Works.",
+   "start": 269.733,
+   "end": 272.229
+  },
+  {
+   "i": 40,
+   "sec": "cta",
+   "text": "Next time: how a microwave heats your food, and why the middle stays cold.",
+   "start": 272.579,
+   "end": 277.678
+  },
+  {
+   "i": 41,
+   "sec": "cta",
+   "text": "If you like these, subscribe. See you in the next one.",
+   "start": 278.028,
+   "end": 281.548
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "The blue dot",
+   "start": 0.6,
+   "end": 19.549
+  },
+  {
+   "sec": "sky",
+   "title": "Step 1 \u00b7 Clocks in the sky",
+   "start": 21.949,
+   "end": 63.976
+  },
+  {
+   "sec": "time",
+   "title": "Step 2 \u00b7 Time into distance",
+   "start": 64.876,
+   "end": 108.311
+  },
+  {
+   "sec": "fix",
+   "title": "Step 3 \u00b7 Drawing circles",
+   "start": 109.211,
+   "end": 137.065
+  },
+  {
+   "sec": "clock",
+   "title": "Step 4 \u00b7 The fourth satellite",
+   "start": 137.965,
+   "end": 183.341
+  },
+  {
+   "sec": "real",
+   "title": "Step 5 \u00b7 Real life",
+   "start": 184.241,
+   "end": 238.173
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 239.073,
+   "end": 268.833
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 269.733,
+   "end": 281.548
+  }
+ ]
+}
