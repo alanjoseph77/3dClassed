@@ -55,6 +55,8 @@ FX = {
  'clamp': lambda: (lambda t: ((np.sin(2 * np.pi * np.cumsum(140 * np.exp(-t * 9) + 60) / SR) * np.exp(-t * 9)) + 0.5 * (noise(0.4) - lp(noise(0.4), 0.2)) * np.exp(-t * 30)).astype(np.float32))(np.arange(int(0.4 * SR)) / SR),
  'snap': lambda: (lambda t: (noise(0.3) * np.exp(-t * 25) + tone(2600, 0.3, (1, 2.7), 12)[:len(t)] * 0.4).astype(np.float32))(np.arange(int(0.3 * SR)) / SR),
  'tickrun': lambda: np.concatenate([np.pad((lp(noise(0.01), 0.6) * 0.8), (0, int(0.05 * SR))) for _ in range(40)]).astype(np.float32),
+ 'tick': lambda: (lp(noise(0.03), 0.6) * np.exp(-np.arange(int(0.03 * SR)) / SR * 150)).astype(np.float32),
+ 'hum': lambda: (lambda t: (np.sin(2 * np.pi * 100 * t) * 0.5 + np.sin(2 * np.pi * 200 * t) * 0.25).astype(np.float32) * env(len(t), 0.3, 0.8))(np.arange(int(2.5 * SR)) / SR),
  'slow': lambda: (lambda t: (np.sin(2 * np.pi * np.cumsum(400 * np.exp(-t * 1.2) + 60) / SR) * env(len(t), 0.05, 1.0) * 0.5).astype(np.float32))(np.arange(int(1.8 * SR)) / SR),
 }
 add(fx, 0.0, FX['whoosh'](), 0.4)
