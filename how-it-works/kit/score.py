@@ -52,6 +52,9 @@ FX = {
  'ding': lambda: (tone(1318, 1.2, (1, 2.01), 3.5) + tone(1760, 1.2, (1, 2.01), 3.5) * 0.8) * 0.35,
  'chime': lambda: (tone(1046, 1.6, (1, 2.01, 3.02), 2.5) + tone(1318, 1.6, (1, 2.01), 2.5) * 0.7) * 0.4,
  'buzz': lambda: (np.sign(np.sin(2 * np.pi * 140 * np.arange(int(0.35 * SR)) / SR)) * env(int(0.35 * SR), 0.01, 0.1) * 0.25).astype(np.float32),
+ 'clamp': lambda: (lambda t: ((np.sin(2 * np.pi * np.cumsum(140 * np.exp(-t * 9) + 60) / SR) * np.exp(-t * 9)) + 0.5 * (noise(0.4) - lp(noise(0.4), 0.2)) * np.exp(-t * 30)).astype(np.float32))(np.arange(int(0.4 * SR)) / SR),
+ 'snap': lambda: (lambda t: (noise(0.3) * np.exp(-t * 25) + tone(2600, 0.3, (1, 2.7), 12)[:len(t)] * 0.4).astype(np.float32))(np.arange(int(0.3 * SR)) / SR),
+ 'tickrun': lambda: np.concatenate([np.pad((lp(noise(0.01), 0.6) * 0.8), (0, int(0.05 * SR))) for _ in range(40)]).astype(np.float32),
  'slow': lambda: (lambda t: (np.sin(2 * np.pi * np.cumsum(400 * np.exp(-t * 1.2) + 60) / SR) * env(len(t), 0.05, 1.0) * 0.5).astype(np.float32))(np.arange(int(1.8 * SR)) / SR),
 }
 add(fx, 0.0, FX['whoosh'](), 0.4)
