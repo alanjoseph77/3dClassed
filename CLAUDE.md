@@ -32,6 +32,7 @@ A collection of **single-file web projects, 3D builds and short films made in co
 |---|---|---|
 | "build a LEGO …", LDraw model, 3D-print a LEGO build | `/lego` | Uses ldraw-nova; delivers a folder with `.mpd`, HTML viewer, parts list, optional STL |
 | a short film, video, promo, explainer in a named art style | `/lemo-opuscar` | 66 styles; needs its setup and ffmpeg 7+ for the final mux |
+| a short film or motion piece from an open one-line brief, made from scratch in code (own renderer + synced score) | `/make-the-film` | A working method, no code. No GPU here: pick light 2D/canvas renderers; verify the delivered MP4 by measurement and decoded frames; say audio is unheard |
 | explain a technical idea / system as an interactive figure or diagram | `/anatomy` | Isometric machine drawings; run its line check to 0 |
 | an anime short drawn in HTML | `/html-anime-direct` first, then `-timing`, `-cel`, `-camera`, `-render` | Library in `tools/html-anime/` |
 | a flip book, sketchbook site, pages that turn like paper | `/page-flip-book` | Tested example in `example/book.html` |
