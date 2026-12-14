@@ -374,7 +374,7 @@ def d_wave(c, t, dur, p):
     rgba(c, DIM, 0.6); c.set_line_width(3); c.move_to(gx, gy); c.line_to(gx, gy + gh); c.line_to(gx + gw, gy + gh); c.stroke()
     text(c, 'time →', gx + gw, gy + gh + 45, 28, DIM, 1, 'right'); text(c, 'road', gx - 20, gy - 20, 28, DIM, 1, 'right')
     synced = t > b[3]
-    nj = 4; cyc = 300; green = 150; travel = 110
+    nj = 4; cyc = 300; green = 120; travel = 140
     for j in range(nj):
         y = gy + gh - 70 - j * 140
         text(c, 'light %d' % (j + 1), gx - 20, y + 8, 24, DIM, 1, 'right', bold=False)
@@ -384,22 +384,24 @@ def d_wave(c, t, dur, p):
             for (xa, xb, col) in ((x0, x0 + green, GREEN), (x0 + green, x0 + cyc, RED)):
                 xa2, xb2 = max(gx, xa), min(gx + gw, xb)
                 if xb2 > xa2: rgba(c, col, 0.85); c.rectangle(xa2, y - 8, xb2 - xa2, 16); c.fill()
-    # vehicle trajectory
     if t > b[1]:
-        rv = clamp((t - b[1] - 0.3) / 3.0)
-        c.set_line_width(6); rgba(c, AMBER)
-        x, y = gx + 20, gy + gh - 70; c.move_to(x, y)
-        slope = 140 / travel
-        n = int(400 * rv)
-        for i in range(n):
-            x += 3.5; yy = y - 3.5 * slope
-            j = round((gy + gh - 70 - yy) / 140)
-            jy = gy + gh - 70 - j * 140
-            if not synced and 0 <= j < nj and abs(yy - jy) < 2:
-                off = 0; phase = (x - gx - off) % cyc
-                if phase > green: x += cyc - phase; c.line_to(x, y)
-            y = yy; c.line_to(x, y)
-            if y < gy + 30: break
+        # trajectory: drive one light-spacing per `travel` px of time, wait at reds
+        pts = [(gx + 20, gy + gh - 70)]; x = gx + 20
+        for j in range(1, nj):
+            x += travel; off = (j * travel if synced else 0)
+            ph_ = (x - gx - off) % cyc
+            y = gy + gh - 70 - j * 140
+            pts.append((x, y))
+            if ph_ >= green: x += cyc - ph_; pts.append((x, y))
+        pts.append((x + 60, gy + gh - 70 - (nj - 1) * 140 - 60))
+        L = sum(math.hypot(pts[k + 1][0] - pts[k][0], pts[k + 1][1] - pts[k][1]) for k in range(len(pts) - 1))
+        rv = clamp((t - (b[3] if synced else b[1]) - 0.3) / 2.5) * L
+        c.set_line_width(6); rgba(c, AMBER); c.move_to(*pts[0]); acc = 0
+        for k in range(len(pts) - 1):
+            seg = math.hypot(pts[k + 1][0] - pts[k][0], pts[k + 1][1] - pts[k][1])
+            if acc + seg <= rv: c.line_to(*pts[k + 1]); acc += seg
+            else:
+                u = (rv - acc) / seg; c.line_to(lerp(pts[k][0], pts[k + 1][0], u), lerp(pts[k][1], pts[k + 1][1], u)); break
         c.stroke()
         lab = 'every light changes together: stop, stop, stop' if not synced else 'each light a little later: green, green, green'
         pill(c, lab, gx, 930 - 30, 32, INK, (0.4, 0.06, 0.06) if not synced else (0.06, 0.3, 0.12), ph(t, b[1] + 0.5 if not synced else b[3] + 0.4, 0.3))
@@ -425,9 +427,11 @@ def d_monitor(c, t, dur, p):
     heading(c, 'The guard in the box', t, 'a conflict monitor')
     x0, y0, cs = 380, 360, 110
     a = ph(t, b[2] + 0.2, 0.4) if len(p['beats']) > 2 else ph(t, 0.3, 0.4)
-    if t < b[1]:
-        text(c, 'what if the computer', 160, 460, 60, INK, ph(t, 0.3, 0.4), disp=True)
-        text(c, 'shows two crossing greens?', 160, 540, 60, RED, ph(t, b[1] - 1.5, 0.4) if len(p['beats']) > 1 else 1, disp=True)
+    if t < b[2]:
+        text(c, 'the part that keeps', 160, 460, 60, INK, ph(t, 0.3, 0.4) * (1 - ph(t, b[1] - 0.2, 0.3)), disp=True)
+        text(c, 'everyone alive', 160, 540, 60, GREEN, ph(t, 0.6, 0.4) * (1 - ph(t, b[1] - 0.2, 0.3)), disp=True)
+        text(c, 'what if the computer', 160, 460, 60, INK, ph(t, b[1], 0.4), disp=True)
+        text(c, 'shows two crossing greens?', 160, 540, 60, RED, ph(t, b[1] + 1.0, 0.4), disp=True)
         return
     for i, m in enumerate(MOVES):
         text(c, m, x0 - 20, y0 + 70 + i * cs, 26, INK, a, 'right')

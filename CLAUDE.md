@@ -23,7 +23,7 @@ A collection of **single-file web projects, 3D builds and short films made in co
 | `train/` | **Loco Pilot** game: Indian-style electric train on real routes (`src/data.js` routes and stations, `world.js` line and stations, `rolling.js` loco and coaches, `main.js` game). Made-up train/loco numbers, no Indian Railways logos; map = land outline only, no borders. `node build.mjs` with `DEPS` (three@0.187.0 + esbuild) |
 | `fluffy-bird/` | 16 s vertical short film (pycairo frames + numpy score, `build.sh`), made with `/make-the-film` |
 | `train-stop-video/` | 5½-min 16:9 YouTube explainer on stopping a train (Kokoro TTS `tts.py` → `timeline.json`; `plan.py` shot list drives `render.py` pycairo picture and `score.py` sound; `build.sh [0.5]`) |
-| `how-it-works/` | **How It Works** YouTube explainer series. `kit/` is reusable (tts, core drawing + captions + chips, score, build.sh); each `epNN-*/` has `lines.py` + `episode.py` (SPEC, DRAW, CUES). Ep 1 = UPI, Ep 2 = lift. New episode: see its README |
+| `how-it-works/` | **How It Works** YouTube explainer series. `kit/` is reusable (tts, core drawing + captions + chips, score, build.sh); each `epNN-*/` has `lines.py` + `episode.py` (SPEC, DRAW, CUES). Ep 1 = UPI, Ep 2 = lift, Ep 3 = traffic lights. New episode: see its README |
 | `last-lighthouse-keeper/` | 41 s vertical paper-cut short film for YouTube (built with `/lemo-opuscar`) |
 | `local-ai/` | **Local Coder**: chat app for the owner's PC that runs a free model (Ollama) and uses this repo's skills |
 | `tools/html-anime/` | Library files for the `html-anime-*` skills |
