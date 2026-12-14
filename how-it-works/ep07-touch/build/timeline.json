@@ -1,0 +1,342 @@
+{
+ "duration": 262.685,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "Tap your phone screen with your finger. It responds instantly.",
+   "start": 0.6,
+   "end": 4.504
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "Now try it with a pen cap. Or a fingernail. Or while wearing gloves. Nothing.",
+   "start": 4.854,
+   "end": 9.91
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "You're touching the same glass, with the same force. So what can the screen feel in your finger, that it can't feel in a pen?",
+   "start": 10.26,
+   "end": 17.577
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "The answer: electricity. Your finger is part of the circuit.",
+   "start": 17.927,
+   "end": 21.895
+  },
+  {
+   "i": 4,
+   "sec": "layers",
+   "text": "Step one. The invisible grid.",
+   "start": 24.295,
+   "end": 26.301
+  },
+  {
+   "i": 5,
+   "sec": "layers",
+   "text": "Under the glass of your phone, above the picture, there's a layer you can't see. A grid of transparent wires.",
+   "start": 26.651,
+   "end": 33.563
+  },
+  {
+   "i": 6,
+   "sec": "layers",
+   "text": "They're made of a special material that conducts electricity, but lets light through. So you see the screen straight through them.",
+   "start": 33.913,
+   "end": 41.529
+  },
+  {
+   "i": 7,
+   "sec": "layers",
+   "text": "One set of lines runs across. Another set runs up and down. Every place where two lines cross is a tiny sensor.",
+   "start": 41.879,
+   "end": 50.092
+  },
+  {
+   "i": 8,
+   "sec": "layers",
+   "text": "A typical phone has hundreds of these crossings, spread across the screen, every few millimetres.",
+   "start": 50.442,
+   "end": 56.586
+  },
+  {
+   "i": 9,
+   "sec": "field",
+   "text": "Step two. The field your finger steals.",
+   "start": 57.486,
+   "end": 59.961
+  },
+  {
+   "i": 10,
+   "sec": "field",
+   "text": "At each crossing, the two wires are very close, but they don't touch. Send a pulse down one line, and a little of it jumps across to the other, through an electric field.",
+   "start": 60.311,
+   "end": 70.913
+  },
+  {
+   "i": 11,
+   "sec": "field",
+   "text": "That ability to hold charge across a gap is called capacitance. And that's why these are called capacitive screens.",
+   "start": 71.263,
+   "end": 79.029
+  },
+  {
+   "i": 12,
+   "sec": "field",
+   "text": "Now bring your finger close. Your body is mostly salty water. It conducts electricity, and it's connected to a large, grounded mass: you.",
+   "start": 79.379,
+   "end": 89.107
+  },
+  {
+   "i": 13,
+   "sec": "field",
+   "text": "So your finger soaks up part of that field. Less of the pulse makes it across. The crossings under your finger read a little lower than normal.",
+   "start": 89.457,
+   "end": 97.883
+  },
+  {
+   "i": 14,
+   "sec": "field",
+   "text": "A pen cap is plastic. It doesn't conduct. So the field doesn't notice it at all. Same with gloves, and fingernails.",
+   "start": 98.233,
+   "end": 106.105
+  },
+  {
+   "i": 15,
+   "sec": "field",
+   "text": "That's also why special gloves have conductive threads in the fingertips, and why a stylus has a soft, conductive tip.",
+   "start": 106.455,
+   "end": 114.37
+  },
+  {
+   "i": 16,
+   "sec": "scan",
+   "text": "Step three. Scanning, again and again.",
+   "start": 115.27,
+   "end": 117.702
+  },
+  {
+   "i": 17,
+   "sec": "scan",
+   "text": "A small chip, called the touch controller, checks every crossing, one row at a time.",
+   "start": 118.052,
+   "end": 123.407
+  },
+  {
+   "i": 18,
+   "sec": "scan",
+   "text": "It does this more than a hundred times every second. Many phones, two hundred or more.",
+   "start": 123.757,
+   "end": 129.261
+  },
+  {
+   "i": 19,
+   "sec": "scan",
+   "text": "It builds a map, a bit like a heat map, showing how much each crossing has dropped.",
+   "start": 129.611,
+   "end": 134.709
+  },
+  {
+   "i": 20,
+   "sec": "scan",
+   "text": "Your fingertip covers several crossings. The middle ones drop the most. So the chip works out the centre of that bump.",
+   "start": 135.059,
+   "end": 142.355
+  },
+  {
+   "i": 21,
+   "sec": "scan",
+   "text": "That means it can find your finger much more precisely than the grid spacing. Between the wires, not just on them.",
+   "start": 142.705,
+   "end": 149.809
+  },
+  {
+   "i": 22,
+   "sec": "scan",
+   "text": "Quick question for the comments: what's the strangest thing you've ever used to tap your phone, when your hands were busy?",
+   "start": 150.159,
+   "end": 156.943
+  },
+  {
+   "i": 23,
+   "sec": "multi",
+   "text": "Step four. Many fingers at once.",
+   "start": 157.843,
+   "end": 159.977
+  },
+  {
+   "i": 24,
+   "sec": "multi",
+   "text": "Because every crossing is measured on its own, two fingers make two separate bumps on the map. Or five. Or ten.",
+   "start": 160.327,
+   "end": 167.687
+  },
+  {
+   "i": 25,
+   "sec": "multi",
+   "text": "That's how pinch to zoom works. The chip tracks two bumps, and the phone watches the distance between them grow or shrink.",
+   "start": 168.037,
+   "end": 175.61
+  },
+  {
+   "i": 26,
+   "sec": "multi",
+   "text": "It also has to ignore things. A palm resting on the edge makes a big wide blob, not a fingertip shape. So it's thrown away.",
+   "start": 175.96,
+   "end": 184.685
+  },
+  {
+   "i": 27,
+   "sec": "multi",
+   "text": "And water? Drops of water conduct too, and make little false bumps. That's why your screen goes a bit crazy in the rain.",
+   "start": 185.035,
+   "end": 193.035
+  },
+  {
+   "i": 28,
+   "sec": "old",
+   "text": "Bonus. The old way.",
+   "start": 193.935,
+   "end": 195.386
+  },
+  {
+   "i": 29,
+   "sec": "old",
+   "text": "Older touchscreens, like on some ATMs and ticket machines, work differently. They're two flexible layers, with a tiny gap.",
+   "start": 195.736,
+   "end": 204.333
+  },
+  {
+   "i": 30,
+   "sec": "old",
+   "text": "Press hard, and the top layer touches the bottom one. The machine measures where the circuit closed. That's a resistive screen.",
+   "start": 204.683,
+   "end": 212.577
+  },
+  {
+   "i": 31,
+   "sec": "old",
+   "text": "Those work with a pen, a glove, anything. But they need a firm press, and they can't easily do two fingers at once.",
+   "start": 212.927,
+   "end": 220.415
+  },
+  {
+   "i": 32,
+   "sec": "payoff",
+   "text": "So how does a touchscreen feel your finger?",
+   "start": 221.315,
+   "end": 223.811
+  },
+  {
+   "i": 33,
+   "sec": "payoff",
+   "text": "A grid of invisible wires sits under the glass.",
+   "start": 224.161,
+   "end": 227.169
+  },
+  {
+   "i": 34,
+   "sec": "payoff",
+   "text": "At each crossing, a small electric field jumps the gap.",
+   "start": 227.519,
+   "end": 231.38
+  },
+  {
+   "i": 35,
+   "sec": "payoff",
+   "text": "Your conductive finger soaks up part of that field.",
+   "start": 231.73,
+   "end": 234.781
+  },
+  {
+   "i": 36,
+   "sec": "payoff",
+   "text": "A chip scans the whole grid a hundred times a second, and finds the centre of each bump.",
+   "start": 235.131,
+   "end": 240.933
+  },
+  {
+   "i": 37,
+   "sec": "payoff",
+   "text": "Your screen doesn't feel your touch. It feels you. Your body is the other half of the circuit.",
+   "start": 241.283,
+   "end": 247.193
+  },
+  {
+   "i": 38,
+   "sec": "cta",
+   "text": "That's episode seven of How It Works.",
+   "start": 248.093,
+   "end": 250.61
+  },
+  {
+   "i": 39,
+   "sec": "cta",
+   "text": "Next time: how noise-cancelling headphones make silence, by adding more sound.",
+   "start": 250.96,
+   "end": 256.315
+  },
+  {
+   "i": 40,
+   "sec": "cta",
+   "text": "If you like these, subscribe. See you in the next one.",
+   "start": 256.665,
+   "end": 260.185
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "Finger, not pen",
+   "start": 0.6,
+   "end": 21.895
+  },
+  {
+   "sec": "layers",
+   "title": "Step 1 \u00b7 The invisible grid",
+   "start": 24.295,
+   "end": 56.586
+  },
+  {
+   "sec": "field",
+   "title": "Step 2 \u00b7 The stolen field",
+   "start": 57.486,
+   "end": 114.37
+  },
+  {
+   "sec": "scan",
+   "title": "Step 3 \u00b7 Scanning",
+   "start": 115.27,
+   "end": 156.943
+  },
+  {
+   "sec": "multi",
+   "title": "Step 4 \u00b7 Many fingers",
+   "start": 157.843,
+   "end": 193.035
+  },
+  {
+   "sec": "old",
+   "title": "Bonus \u00b7 The old way",
+   "start": 193.935,
+   "end": 220.415
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 221.315,
+   "end": 247.193
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 248.093,
+   "end": 260.185
+  }
+ ]
+}

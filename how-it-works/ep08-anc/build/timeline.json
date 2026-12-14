@@ -1,0 +1,335 @@
+{
+ "duration": 253.823,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "You're on a bus. The engine is droning. You put on noise-cancelling headphones, and press one button.",
+   "start": 0.6,
+   "end": 6.872
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "The drone just disappears.",
+   "start": 7.222,
+   "end": 8.929
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "Here's the strange part. To make that silence, the headphones didn't block more sound. They added more sound.",
+   "start": 9.279,
+   "end": 16.276
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "So how do you cancel noise, with noise?",
+   "start": 16.626,
+   "end": 19.122
+  },
+  {
+   "i": 4,
+   "sec": "sound",
+   "text": "Step one. What sound really is.",
+   "start": 21.522,
+   "end": 23.677
+  },
+  {
+   "i": 5,
+   "sec": "sound",
+   "text": "Sound is air being pushed and pulled. A tiny squeeze of air, then a tiny stretch, then a squeeze again, travelling towards your ear.",
+   "start": 24.027,
+   "end": 32.859
+  },
+  {
+   "i": 6,
+   "sec": "sound",
+   "text": "We can draw it as a wave. Up means the air is squeezed a bit more than normal. Down means it's stretched a bit.",
+   "start": 33.209,
+   "end": 40.142
+  },
+  {
+   "i": 7,
+   "sec": "sound",
+   "text": "A low hum, like an engine, is a slow wave. A high whistle, is a fast one. And loud means a taller wave.",
+   "start": 40.492,
+   "end": 48.151
+  },
+  {
+   "i": 8,
+   "sec": "sound",
+   "text": "Your eardrum just follows those squeezes and stretches. That's all hearing is.",
+   "start": 48.501,
+   "end": 53.258
+  },
+  {
+   "i": 9,
+   "sec": "anti",
+   "text": "Step two. The opposite wave.",
+   "start": 54.158,
+   "end": 56.121
+  },
+  {
+   "i": 10,
+   "sec": "anti",
+   "text": "Now imagine a second wave, exactly the same, but flipped upside down. Where the noise squeezes the air, this one stretches it. Where the noise stretches, this one squeezes.",
+   "start": 56.471,
+   "end": 67.948
+  },
+  {
+   "i": 11,
+   "sec": "anti",
+   "text": "Play them both at once, at the same spot, and they add up to, nothing. The squeeze and the stretch cancel. The air barely moves.",
+   "start": 68.298,
+   "end": 76.277
+  },
+  {
+   "i": 12,
+   "sec": "anti",
+   "text": "Physicists call it destructive interference. Headphone makers call it anti-noise.",
+   "start": 76.627,
+   "end": 81.875
+  },
+  {
+   "i": 13,
+   "sec": "anti",
+   "text": "So the job is simple to say. Hear the noise, flip it, and play it into your ear, at exactly the right moment.",
+   "start": 82.225,
+   "end": 89.265
+  },
+  {
+   "i": 14,
+   "sec": "how",
+   "text": "Step three. How the headphones do it.",
+   "start": 90.165,
+   "end": 92.298
+  },
+  {
+   "i": 15,
+   "sec": "how",
+   "text": "On the outside of each ear cup there's a small microphone, listening to the world. It hears the bus engine, a moment before it reaches your ear.",
+   "start": 92.648,
+   "end": 102.248
+  },
+  {
+   "i": 16,
+   "sec": "how",
+   "text": "Inside the ear cup, there's a second microphone, right next to your ear. It hears what's left over. Whatever got past.",
+   "start": 102.598,
+   "end": 110.043
+  },
+  {
+   "i": 17,
+   "sec": "how",
+   "text": "A tiny chip takes both, and calculates the anti-noise, then sends it to the speaker, mixed in with your music.",
+   "start": 110.393,
+   "end": 117.839
+  },
+  {
+   "i": 18,
+   "sec": "how",
+   "text": "And it has to be fast. Sound travels about a third of a metre every thousandth of a second. If the anti-noise is late, it doesn't cancel. It adds.",
+   "start": 118.189,
+   "end": 128.365
+  },
+  {
+   "i": 19,
+   "sec": "how",
+   "text": "So the chip keeps adjusting, thousands of times every second, using the inside microphone to check how well it's doing.",
+   "start": 128.715,
+   "end": 136.629
+  },
+  {
+   "i": 20,
+   "sec": "how",
+   "text": "Quick question for the comments: what's the one noise you most wish you could switch off? Tell me.",
+   "start": 136.979,
+   "end": 142.547
+  },
+  {
+   "i": 21,
+   "sec": "limits",
+   "text": "Step four. What it can't cancel.",
+   "start": 143.447,
+   "end": 145.431
+  },
+  {
+   "i": 22,
+   "sec": "limits",
+   "text": "Noise cancelling is best with low, steady sounds. Engines, air conditioning, the hum of a plane.",
+   "start": 145.781,
+   "end": 152.523
+  },
+  {
+   "i": 23,
+   "sec": "limits",
+   "text": "Those waves are long and predictable, so the chip has time to match them.",
+   "start": 152.873,
+   "end": 157.481
+  },
+  {
+   "i": 24,
+   "sec": "limits",
+   "text": "Sudden, high sounds, like a voice, a clap, or a baby crying, change too fast. Their waves are short, and tiny timing errors ruin the match.",
+   "start": 157.831,
+   "end": 167.58
+  },
+  {
+   "i": 25,
+   "sec": "limits",
+   "text": "For those, headphones rely on the old-fashioned way. A good seal, and thick padding, that simply blocks the sound.",
+   "start": 167.93,
+   "end": 175.482
+  },
+  {
+   "i": 26,
+   "sec": "limits",
+   "text": "So the two work as a team. Padding for the highs. Anti-noise for the lows.",
+   "start": 175.832,
+   "end": 180.653
+  },
+  {
+   "i": 27,
+   "sec": "limits",
+   "text": "Some people also feel a slight pressure in their ears with it switched on. Nothing is actually pushing. It's just your brain noticing that the low hum is suddenly missing.",
+   "start": 181.003,
+   "end": 191.905
+  },
+  {
+   "i": 28,
+   "sec": "trans",
+   "text": "Bonus. Transparency mode.",
+   "start": 192.805,
+   "end": 194.725
+  },
+  {
+   "i": 29,
+   "sec": "trans",
+   "text": "Many headphones have the opposite button. Transparency, or ambient mode.",
+   "start": 195.075,
+   "end": 200.003
+  },
+  {
+   "i": 30,
+   "sec": "trans",
+   "text": "It uses the same outside microphones, but instead of flipping the sound, it plays it straight through. So you can hear a train announcement, without taking the headphones off.",
+   "start": 200.353,
+   "end": 211.297
+  },
+  {
+   "i": 31,
+   "sec": "payoff",
+   "text": "So how do noise-cancelling headphones work?",
+   "start": 212.197,
+   "end": 214.799
+  },
+  {
+   "i": 32,
+   "sec": "payoff",
+   "text": "Sound is a wave of squeezes and stretches in the air.",
+   "start": 215.149,
+   "end": 218.328
+  },
+  {
+   "i": 33,
+   "sec": "payoff",
+   "text": "A microphone hears the noise, and a chip makes the exact opposite wave.",
+   "start": 218.678,
+   "end": 223.585
+  },
+  {
+   "i": 34,
+   "sec": "payoff",
+   "text": "Played together, the squeezes and stretches cancel out.",
+   "start": 223.935,
+   "end": 227.177
+  },
+  {
+   "i": 35,
+   "sec": "payoff",
+   "text": "It works best on low, steady hums, while padding blocks the rest.",
+   "start": 227.527,
+   "end": 231.709
+  },
+  {
+   "i": 36,
+   "sec": "payoff",
+   "text": "So that silence you hear on the bus? It's actually two sounds, perfectly fighting each other.",
+   "start": 232.059,
+   "end": 238.032
+  },
+  {
+   "i": 37,
+   "sec": "cta",
+   "text": "That's episode eight of How It Works.",
+   "start": 238.932,
+   "end": 241.385
+  },
+  {
+   "i": 38,
+   "sec": "cta",
+   "text": "Next time: what's actually inside your phone battery, and why it slowly gets worse.",
+   "start": 241.735,
+   "end": 247.453
+  },
+  {
+   "i": 39,
+   "sec": "cta",
+   "text": "If you like these, subscribe. See you in the next one.",
+   "start": 247.803,
+   "end": 251.323
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "Silence from sound",
+   "start": 0.6,
+   "end": 19.122
+  },
+  {
+   "sec": "sound",
+   "title": "Step 1 \u00b7 What sound is",
+   "start": 21.522,
+   "end": 53.258
+  },
+  {
+   "sec": "anti",
+   "title": "Step 2 \u00b7 The opposite wave",
+   "start": 54.158,
+   "end": 89.265
+  },
+  {
+   "sec": "how",
+   "title": "Step 3 \u00b7 How they do it",
+   "start": 90.165,
+   "end": 142.547
+  },
+  {
+   "sec": "limits",
+   "title": "Step 4 \u00b7 What it can\u2019t cancel",
+   "start": 143.447,
+   "end": 191.905
+  },
+  {
+   "sec": "trans",
+   "title": "Bonus \u00b7 Transparency",
+   "start": 192.805,
+   "end": 211.297
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 212.197,
+   "end": 238.032
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 238.932,
+   "end": 251.323
+  }
+ ]
+}

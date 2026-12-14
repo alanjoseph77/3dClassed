@@ -149,7 +149,8 @@ def d_crossing(c, t, dur, p):
     u = ph(t, b[1], 1.5) if fg else 0
     stolen = 0.0
     if fg:
-        fy = lerp(140, 555, u); finger(c, 930, fy, 0.9)
+        fy = lerp(-80, 555, u)
+        if u > 0: finger(c, 930, fy, 0.9)
         stolen = 0.45 * u
     # field arcs
     for k in range(6):
