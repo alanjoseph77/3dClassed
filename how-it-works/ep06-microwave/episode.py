@@ -392,7 +392,7 @@ def CUES(shots):
         if k == 'ice': out += [(t0 + b[1] + 0.3 + i * 0.5, 'click', 0.3) for i in range(5)]
         if k == 'cheese': out += [(t0 + b[1] + 0.2, 'whoosh', 0.4)]
         if k == 'off': out += [(t0 + 1.5, 'click', 0.8)]
-        if k == 'spark': out += [(t0 + 0.3 + i * 0.5, 'snap', 0.25) for i in range(int(s['dur'] * 2) - 1)]
+        if k == 'spark': out += [(t0 + 0.3 + i * 0.7, 'click', 0.2) for i in range(int(s['dur'] / 0.7) - 1)]
         if k == 'recap': out += [(t0 + b[i + 1] + 0.1, 'pop', 0.5) for i in range(4)] + [(t0 + b[5] + 0.2, 'thud', 0.5)]
         if k in ('series', 'endcard', 'nextup'): out += [(t0 + 0.2, 'chime', 0.6)]
     return out

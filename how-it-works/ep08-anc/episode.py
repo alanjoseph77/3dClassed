@@ -300,7 +300,7 @@ def CUES(shots):
         if k == 'sum': out += [(t0 + 1.9, 'ding', 0.5)]
         if k == 'job': out += [(t0 + 0.5 + i, 'pop', 0.5) for i in range(3)]
         if k == 'late': out += [(t0 + 2.2, 'buzz', 0.4)]
-        if k == 'sudden': out += [(t0 + 0.5 + i * 1.2, 'snap', 0.3) for i in range(int(s['dur'] / 1.2))]
+        if k == 'sudden': out += [(t0 + 0.5 + i * 1.2, 'click', 0.3) for i in range(int(s['dur'] / 1.2))]
         if k == 'recap': out += [(t0 + b[i + 1] + 0.1, 'pop', 0.5) for i in range(4)] + [(t0 + b[5] + 0.2, 'chime', 0.4)]
         if k in ('series', 'endcard', 'nextup'): out += [(t0 + 0.2, 'chime', 0.6)]
     return out

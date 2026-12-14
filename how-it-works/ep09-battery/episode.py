@@ -318,7 +318,7 @@ def CUES(shots):
         if k == 'layers': out += [(t0 + b[i], 'pop', 0.4) for i in range(1, 4)]
         if k == 'cell' and s['p']['mode'] == 'charge': out += [(t0 + 0.3, 'click', 0.7)]
         if k == 'shelf': out += [(t0 + 0.5 + i * 0.36, 'tick', 0.2) for i in range(12)]
-        if k == 'puncture': out += [(t0 + b[1] + 0.8, 'snap', 0.6)]
+        if k == 'puncture': out += [(t0 + b[1] + 0.8, 'snap', 0.35)]
         if k == 'recap': out += [(t0 + b[i + 1] + 0.1, 'pop', 0.5) for i in range(4)] + [(t0 + b[5] + 0.2, 'chime', 0.4)]
         if k == 'choices': out += [(t0 + 0.6 + i * 0.6, 'pop', 0.6) for i in range(3)]
         if k in ('series', 'endcard'): out += [(t0 + 0.2, 'chime', 0.6)]
