@@ -1,0 +1,492 @@
+{
+ "duration": 401.211,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "Next time you walk past your fridge, put your hand near the back, or on its side.",
+   "start": 0.6,
+   "end": 5.485
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "It's warm. Sometimes properly warm.",
+   "start": 5.835,
+   "end": 8.395
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "A machine whose whole job is making cold, is warm on the outside. That's not a fault. It's the biggest clue to how it works.",
+   "start": 8.745,
+   "end": 17.471
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "Because a fridge doesn't make cold at all. Let's find out what it really does.",
+   "start": 17.821,
+   "end": 22.45
+  },
+  {
+   "i": 4,
+   "sec": "problem",
+   "text": "Here's the thing about cold. It isn't a substance. You can't add it to something.",
+   "start": 24.85,
+   "end": 29.735
+  },
+  {
+   "i": 5,
+   "sec": "problem",
+   "text": "Cold is just less heat. So to cool your milk, you have to take heat out of it, and put it somewhere else.",
+   "start": 30.085,
+   "end": 36.293
+  },
+  {
+   "i": 6,
+   "sec": "problem",
+   "text": "But heat only flows one way on its own. From hot to cold. A cup of tea cools down. It never heats itself up.",
+   "start": 36.643,
+   "end": 44.473
+  },
+  {
+   "i": 7,
+   "sec": "problem",
+   "text": "A fridge has to push heat the wrong way. From the cold inside, out into the warmer kitchen. Like pushing water uphill.",
+   "start": 44.823,
+   "end": 52.801
+  },
+  {
+   "i": 8,
+   "sec": "problem",
+   "text": "So a fridge is really a heat pump. And it does it with one clever fluid, going round and round a loop of pipe.",
+   "start": 53.151,
+   "end": 60.255
+  },
+  {
+   "i": 9,
+   "sec": "evap",
+   "text": "Step one. Boiling, to make cold.",
+   "start": 61.155,
+   "end": 63.289
+  },
+  {
+   "i": 10,
+   "sec": "evap",
+   "text": "When you step out of a swimming pool, you feel cold, even on a warm day. That's the water on your skin evaporating.",
+   "start": 63.639,
+   "end": 71.041
+  },
+  {
+   "i": 11,
+   "sec": "evap",
+   "text": "To turn from liquid into gas, water needs energy. It takes that energy as heat, straight from your skin.",
+   "start": 71.391,
+   "end": 78.303
+  },
+  {
+   "i": 12,
+   "sec": "evap",
+   "text": "A fridge uses the same trick, but with a special fluid called a refrigerant. And this fluid boils at a very low temperature.",
+   "start": 78.653,
+   "end": 87.272
+  },
+  {
+   "i": 13,
+   "sec": "evap",
+   "text": "Water boils at a hundred degrees. A common fridge refrigerant boils at around minus twelve.",
+   "start": 87.622,
+   "end": 94.257
+  },
+  {
+   "i": 14,
+   "sec": "evap",
+   "text": "So inside the fridge, hidden behind the back wall, is a long pipe called the evaporator. The refrigerant boils in there, and as it boils, it soaks up heat from the food and the air.",
+   "start": 94.607,
+   "end": 106.745
+  },
+  {
+   "i": 15,
+   "sec": "evap",
+   "text": "That's where the cold comes from. Heat being carried away, by a fluid that's boiling.",
+   "start": 107.095,
+   "end": 112.237
+  },
+  {
+   "i": 16,
+   "sec": "compress",
+   "text": "Step two. The hum.",
+   "start": 113.137,
+   "end": 114.566
+  },
+  {
+   "i": 17,
+   "sec": "compress",
+   "text": "Now the refrigerant is a cool gas, full of the heat it just picked up. It needs to get rid of that heat. But it's colder than the kitchen. Heat won't leave it.",
+   "start": 114.916,
+   "end": 124.921
+  },
+  {
+   "i": 18,
+   "sec": "compress",
+   "text": "So it goes to the compressor. That's the black lump at the bottom back of the fridge, and the hum you hear at night.",
+   "start": 125.271,
+   "end": 131.885
+  },
+  {
+   "i": 19,
+   "sec": "compress",
+   "text": "The compressor squeezes the gas into a much smaller space. And squeezing a gas makes it hot. Feel a bicycle pump after a few hard strokes.",
+   "start": 132.235,
+   "end": 141.579
+  },
+  {
+   "i": 20,
+   "sec": "compress",
+   "text": "Out comes the same refrigerant, now as a hot gas. Hotter than your kitchen. Often, around fifty or sixty degrees.",
+   "start": 141.929,
+   "end": 149.95
+  },
+  {
+   "i": 21,
+   "sec": "condense",
+   "text": "Step three. The warm back.",
+   "start": 150.85,
+   "end": 152.578
+  },
+  {
+   "i": 22,
+   "sec": "condense",
+   "text": "The hot gas flows into the condenser. That's the grid of pipes on the back, or hidden inside the side walls.",
+   "start": 152.928,
+   "end": 160.16
+  },
+  {
+   "i": 23,
+   "sec": "condense",
+   "text": "Because the gas is now hotter than the room, heat finally flows the natural way, out into your kitchen.",
+   "start": 160.51,
+   "end": 167.166
+  },
+  {
+   "i": 24,
+   "sec": "condense",
+   "text": "As it loses heat, the gas turns back into a liquid. That's why the back of the fridge is warm. It's the heat from inside your fridge, being dumped outside.",
+   "start": 167.516,
+   "end": 178.012
+  },
+  {
+   "i": 25,
+   "sec": "expand",
+   "text": "Step four. The squeeze, in reverse.",
+   "start": 178.912,
+   "end": 181.131
+  },
+  {
+   "i": 26,
+   "sec": "expand",
+   "text": "The warm liquid is still under high pressure. Before it goes back inside, it passes through a tiny, thin tube. Thinner than a straw.",
+   "start": 181.481,
+   "end": 189.971
+  },
+  {
+   "i": 27,
+   "sec": "expand",
+   "text": "On the far side, the pressure suddenly drops. And at low pressure, the liquid's boiling point drops too, far below zero.",
+   "start": 190.321,
+   "end": 198.449
+  },
+  {
+   "i": 28,
+   "sec": "expand",
+   "text": "So it starts boiling again, getting icy cold, right as it enters the evaporator. And the loop starts again.",
+   "start": 198.799,
+   "end": 206.117
+  },
+  {
+   "i": 29,
+   "sec": "expand",
+   "text": "Boil inside. Squeeze. Cool outside. Release. Over and over, the same few hundred grams of fluid, for years.",
+   "start": 206.467,
+   "end": 214.467
+  },
+  {
+   "i": 30,
+   "sec": "expand",
+   "text": "Quick question for the comments: where does your fridge hum loudest, at night or in the day? Tell me.",
+   "start": 214.817,
+   "end": 220.683
+  },
+  {
+   "i": 31,
+   "sec": "control",
+   "text": "Step five. Knowing when to stop.",
+   "start": 221.583,
+   "end": 223.653
+  },
+  {
+   "i": 32,
+   "sec": "control",
+   "text": "A fridge doesn't run all the time. A small sensor, the thermostat, watches the temperature inside.",
+   "start": 224.003,
+   "end": 230.701
+  },
+  {
+   "i": 33,
+   "sec": "control",
+   "text": "When it gets warmer than about five degrees, the compressor switches on. When it's down to about three, it switches off.",
+   "start": 231.051,
+   "end": 238.539
+  },
+  {
+   "i": 34,
+   "sec": "control",
+   "text": "That's why the hum comes and goes. Many newer fridges have an inverter compressor instead, which slows down rather than stopping. Quieter, and it uses less power.",
+   "start": 238.889,
+   "end": 250.004
+  },
+  {
+   "i": 35,
+   "sec": "control",
+   "text": "And the freezer, at around minus eighteen, often shares the same loop. It just gets more of the cold.",
+   "start": 250.354,
+   "end": 256.946
+  },
+  {
+   "i": 36,
+   "sec": "frost",
+   "text": "Step six. The frost problem.",
+   "start": 257.846,
+   "end": 260.022
+  },
+  {
+   "i": 37,
+   "sec": "frost",
+   "text": "Every time you open the door, warm, damp air gets in. On the icy evaporator, that moisture freezes into frost.",
+   "start": 260.372,
+   "end": 268.777
+  },
+  {
+   "i": 38,
+   "sec": "frost",
+   "text": "Frost is a blanket. It stops heat getting to the pipe. Older fridges needed you to switch them off and melt it by hand.",
+   "start": 269.127,
+   "end": 276.807
+  },
+  {
+   "i": 39,
+   "sec": "frost",
+   "text": "Frost-free fridges hide the evaporator behind a panel, with a fan. A few times a day, a small heater warms it for a few minutes, and melts the frost away.",
+   "start": 277.157,
+   "end": 287.675
+  },
+  {
+   "i": 40,
+   "sec": "frost",
+   "text": "The water runs down a tube into a little tray, sitting on top of the warm compressor, where it quietly evaporates.",
+   "start": 288.025,
+   "end": 295.385
+  },
+  {
+   "i": 41,
+   "sec": "box",
+   "text": "And the box itself matters too.",
+   "start": 296.285,
+   "end": 298.29
+  },
+  {
+   "i": 42,
+   "sec": "box",
+   "text": "The walls are filled with foam, full of tiny bubbles of gas. It keeps the heat out, like a thick winter jacket.",
+   "start": 298.64,
+   "end": 305.915
+  },
+  {
+   "i": 43,
+   "sec": "box",
+   "text": "The door seal has a magnet strip inside it, so it pulls itself shut, all the way round.",
+   "start": 306.265,
+   "end": 312.046
+  },
+  {
+   "i": 44,
+   "sec": "box",
+   "text": "And when you open the door, the cold air doesn't drift out. It falls out, from the bottom, because cold air is heavier.",
+   "start": 312.396,
+   "end": 320.097
+  },
+  {
+   "i": 45,
+   "sec": "gas",
+   "text": "One last story. The fluid itself.",
+   "start": 320.997,
+   "end": 323.621
+  },
+  {
+   "i": 46,
+   "sec": "gas",
+   "text": "Early fridges used gases like ammonia. Great at the job, but dangerous if a pipe leaked in your kitchen.",
+   "start": 323.971,
+   "end": 331.054
+  },
+  {
+   "i": 47,
+   "sec": "gas",
+   "text": "Then came new, safe-to-breathe chemicals. Perfect, everyone thought. Until scientists found they were damaging the ozone layer, high above the Earth.",
+   "start": 331.404,
+   "end": 341.217
+  },
+  {
+   "i": 48,
+   "sec": "gas",
+   "text": "In 1987, countries agreed to phase them out. Today, many home fridges use a gas called isobutane, in tiny amounts, sealed for life.",
+   "start": 341.567,
+   "end": 352.597
+  },
+  {
+   "i": 49,
+   "sec": "payoff",
+   "text": "So how does a fridge make things cold?",
+   "start": 353.497,
+   "end": 355.929
+  },
+  {
+   "i": 50,
+   "sec": "payoff",
+   "text": "It doesn't make cold. It moves heat.",
+   "start": 356.279,
+   "end": 358.817
+  },
+  {
+   "i": 51,
+   "sec": "payoff",
+   "text": "A refrigerant boils inside, and soaks up heat.",
+   "start": 359.167,
+   "end": 362.41
+  },
+  {
+   "i": 52,
+   "sec": "payoff",
+   "text": "A compressor squeezes it, and makes it hot.",
+   "start": 362.76,
+   "end": 365.448
+  },
+  {
+   "i": 53,
+   "sec": "payoff",
+   "text": "The back of the fridge lets that heat out into the room.",
+   "start": 365.798,
+   "end": 368.998
+  },
+  {
+   "i": 54,
+   "sec": "payoff",
+   "text": "A thin tube drops the pressure, and it's icy cold again.",
+   "start": 369.348,
+   "end": 373.124
+  },
+  {
+   "i": 55,
+   "sec": "payoff",
+   "text": "So next time you feel that warm back, you're feeling the inside of your fridge. Just moved a little.",
+   "start": 373.474,
+   "end": 380.045
+  },
+  {
+   "i": 56,
+   "sec": "cta",
+   "text": "That's episode four of How It Works.",
+   "start": 380.945,
+   "end": 383.27
+  },
+  {
+   "i": 57,
+   "sec": "cta",
+   "text": "Next, I could explain how your phone finds you without internet, how a microwave heats food, or how a touchscreen feels your finger. Which one? Tell me in the comments.",
+   "start": 383.62,
+   "end": 394.649
+  },
+  {
+   "i": 58,
+   "sec": "cta",
+   "text": "And if you like these, subscribe. See you in the next one.",
+   "start": 394.999,
+   "end": 398.711
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "The warm back",
+   "start": 0.6,
+   "end": 22.45
+  },
+  {
+   "sec": "problem",
+   "title": "You cannot make cold",
+   "start": 24.85,
+   "end": 60.255
+  },
+  {
+   "sec": "evap",
+   "title": "Step 1 \u00b7 Boiling makes cold",
+   "start": 61.155,
+   "end": 112.237
+  },
+  {
+   "sec": "compress",
+   "title": "Step 2 \u00b7 The hum",
+   "start": 113.137,
+   "end": 149.95
+  },
+  {
+   "sec": "condense",
+   "title": "Step 3 \u00b7 The warm back",
+   "start": 150.85,
+   "end": 178.012
+  },
+  {
+   "sec": "expand",
+   "title": "Step 4 \u00b7 The thin tube",
+   "start": 178.912,
+   "end": 220.683
+  },
+  {
+   "sec": "control",
+   "title": "Step 5 \u00b7 Knowing when to stop",
+   "start": 221.583,
+   "end": 256.946
+  },
+  {
+   "sec": "frost",
+   "title": "Step 6 \u00b7 The frost problem",
+   "start": 257.846,
+   "end": 295.385
+  },
+  {
+   "sec": "box",
+   "title": "The box",
+   "start": 296.285,
+   "end": 320.097
+  },
+  {
+   "sec": "gas",
+   "title": "Bonus \u00b7 The fluid",
+   "start": 320.997,
+   "end": 352.597
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 353.497,
+   "end": 380.045
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 380.945,
+   "end": 398.711
+  }
+ ]
+}

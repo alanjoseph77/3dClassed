@@ -268,19 +268,19 @@ def d_uphill(c, t, dur, p):
     # hill: low left (inside 4 °C), high right (kitchen 25 °C)
     rgba(c, PANEL); c.move_to(160, 900); c.line_to(160, 800); c.curve_to(700, 800, 1100, 420, 1760, 420); c.line_to(1760, 900); c.close_path(); c.fill()
     text(c, 'inside · 4 °C', 200, 870, 40, ICE, ph(t, 0.4, 0.4))
-    text(c, 'kitchen · 25 °C', 1720, 390, 40, HOT, ph(t, 0.7, 0.4), 'right')
+    text(c, 'kitchen · 25 °C', 1720, 310, 40, HOT, ph(t, 0.7, 0.4), 'right')
     u = (t * 0.25 + 0.15) % 1; uu = ease(u)
     def hill(x): s = (x - 160) / 1600; return 800 - 380 * (3 * s * s - 2 * s * s * s)
     x = lerp(300, 1600, uu); y = hill(x)
     rgba(c, WARM); c.arc(x, y - 40, 36, 0, 2 * math.pi); c.fill(); text(c, 'heat', x, y - 30, 24, BG, 1, 'center')
     rgba(c, ICE); rrect(c, x - 150, y - 80, 70, 70, 14); c.fill(); text(c, 'pump', x - 115, y - 110, 26, ICE, 1, 'center')
-    text(c, 'water flows downhill · heat flows hot → cold', W / 2, 1000 - 40, 34, DIM, ph(t, 2.0, 0.4), 'center', bold=False)
+    text(c, 'water flows downhill · heat flows hot → cold', W / 2, 890 - 0, 34, DIM, ph(t, 2.0, 0.4), 'center', bold=False)
 
 def d_pool(c, t, dur, p):
     bg(c); b = p['beats'] + [dur] * 4
     heading(c, 'Why wet skin feels cold', t, 'evaporation takes heat')
     rgba(c, (0.85, 0.65, 0.5)); c.rectangle(0, 760, W, 320); c.fill()
-    text(c, 'your skin', 160, 850, 40, (0.35, 0.2, 0.12), 1)
+    text(c, 'your skin', 60, 830, 40, (0.35, 0.2, 0.12), 1)
     r = random.Random(3)
     for k in range(9):
         x = 300 + k * 160 + r.uniform(-30, 30); ph0 = r.random()
@@ -439,11 +439,11 @@ def d_frost(c, t, dur, p):
         text(c, 'defrost heater · a few minutes, a few times a day', 300, 740, 32, RED, glow)
     if t > b[4]:
         a = ph(t, b[4] + 0.2, 0.4)
-        rgba(c, BLUE, a); c.set_line_width(6); c.move_to(700, 760); c.line_to(700, 880); c.line_to(1450, 880); c.line_to(1450, 920); c.stroke()
-        rgba(c, (0.08, 0.08, 0.1), a); c.move_to(1330, 1040); c.line_to(1330, 990); c.curve_to(1330, 950, 1570, 950, 1570, 990); c.line_to(1570, 1040); c.fill()
-        rgba(c, METAL, a); rrect(c, 1360, 920, 180, 40, 8); c.fill()
-        for k in range(3): wavy(c, 1400 + k * 40, 910, 1410 + k * 40, 820, (0.8, 0.85, 0.9), 0.6 * a, t + k, 3, 5)
-        text(c, 'tray on the warm compressor', 1300, 850, 30, INK, a, 'right')
+        rgba(c, BLUE, a); c.set_line_width(6); c.move_to(700, 760); c.line_to(700, 790); c.line_to(1450, 790); c.line_to(1450, 815); c.stroke()
+        rgba(c, (0.08, 0.08, 0.1), a); c.move_to(1330, 930); c.line_to(1330, 880); c.curve_to(1330, 840, 1570, 840, 1570, 880); c.line_to(1570, 930); c.fill()
+        rgba(c, METAL, a); rrect(c, 1360, 812, 180, 36, 8); c.fill()
+        for k in range(3): wavy(c, 1400 + k * 40, 805, 1410 + k * 40, 720, (0.8, 0.85, 0.9), 0.6 * a, t + k, 3, 5)
+        text(c, 'tray on the warm compressor', 1310, 900, 30, INK, a, 'right')
 
 # ---------- the box ----------
 def d_box(c, t, dur, p):
@@ -462,7 +462,7 @@ def d_box(c, t, dur, p):
             y = 430 + k * 160; u = ((t * 0.6 + k * 0.3) % 1)
             x = lerp(120, 330, min(1, u * 1.6)) if u < 0.62 else lerp(330, 160, (u - 0.62) / 0.38)
             rgba(c, HOT, a); c.arc(x, y, 14, 0, 2 * math.pi); c.fill()
-        text(c, 'foam full of gas bubbles', 500, 950, 34, FOAM, a, 'center')
+        text(c, 'foam full of gas bubbles', 500, 922, 34, FOAM, a, 'center')
         if t > b[2]:
             a2 = ph(t, b[2] + 0.2, 0.4)
             rgba(c, BODY, a2); c.rectangle(1050, 330, 60, 560); c.fill()          # cabinet edge
@@ -482,8 +482,8 @@ def d_box(c, t, dur, p):
             x = x0 - s * s * 500; y = 600 + r.random() * 300 + s * 200
             if y > 990: continue
             rgba(c, ICE, 0.6 * (1 - s) * a); c.arc(x, y, 10, 0, 2 * math.pi); c.fill()
-        text(c, 'cold air falls out the bottom', 1300, 900, 40, ICE, ph(tt, 0.8, 0.4), disp=True)
-        text(c, 'cold air is heavier', 1300, 960, 32, DIM, ph(tt, 1.4, 0.4), bold=False)
+        text(c, 'cold air falls out the bottom', 1290, 780, 40, ICE, ph(tt, 0.8, 0.4), disp=True)
+        text(c, 'cold air is heavier', 1290, 840, 32, DIM, ph(tt, 1.4, 0.4), bold=False)
 
 # ---------- the fluid ----------
 GAS = [('1900s', 'ammonia & co.', 'works well, dangerous if it leaks', RED),
