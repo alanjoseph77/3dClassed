@@ -47,7 +47,7 @@ FX = {
  'whoosh': lambda: (lambda x: x * np.sin(np.linspace(0, np.pi, len(x))) ** 2 * 2.5)(lp(noise(0.7), 0.08)),
  'thud': lambda: (lambda t: (np.sin(2 * np.pi * np.cumsum(90 * np.exp(-t * 6) + 40) / SR) * np.exp(-t * 7)).astype(np.float32))(np.arange(int(0.5 * SR)) / SR),
  'pop': lambda: (tone(1200, 0.08, (1,), 40) + tone(1800, 0.08, (1,), 60)) * 0.5,
- 'click': lambda: (tone(2400, 0.04, (1,), 120) + tone(900, 0.06, (1,), 60)) * 0.6,
+ 'click': lambda: (tone(2400, 0.04, (1,), 120) + tone(900, 0.04, (1,), 60)) * 0.6,
  'type': lambda: (lp(noise(0.04), 0.5) * np.exp(-np.arange(int(0.04 * SR)) / SR * 120)).astype(np.float32) * 0.8 + tone(1500, 0.04, (1,), 100) * 0.2,
  'ding': lambda: (tone(1318, 1.2, (1, 2.01), 3.5) + tone(1760, 1.2, (1, 2.01), 3.5) * 0.8) * 0.35,
  'chime': lambda: (tone(1046, 1.6, (1, 2.01, 3.02), 2.5) + tone(1318, 1.6, (1, 2.01), 2.5) * 0.7) * 0.4,

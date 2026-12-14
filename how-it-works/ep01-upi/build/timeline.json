@@ -1,0 +1,522 @@
+{
+ "duration": 363.491,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "You scan a QR code. You type four digits.",
+   "start": 0.6,
+   "end": 3.779
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "And in about two seconds, money leaves your bank and lands in a shop's bank, which could be on the other side of the country.",
+   "start": 4.129,
+   "end": 11.446
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "No cash moved. No truck. No paper. Billions of times a month.",
+   "start": 11.796,
+   "end": 16.404
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "So what actually happens in those two seconds? Let's slow it down.",
+   "start": 16.754,
+   "end": 20.829
+  },
+  {
+   "i": 4,
+   "sec": "problem",
+   "text": "First, a strange truth about money in a bank.",
+   "start": 23.229,
+   "end": 26.13
+  },
+  {
+   "i": 5,
+   "sec": "problem",
+   "text": "Your money isn't sitting in a box with your name on it. It's a number, in your bank's ledger.",
+   "start": 26.48,
+   "end": 31.856
+  },
+  {
+   "i": 6,
+   "sec": "problem",
+   "text": "Paying someone just means, one number goes down, and another number goes up.",
+   "start": 32.206,
+   "end": 36.963
+  },
+  {
+   "i": 7,
+   "sec": "problem",
+   "text": "Easy, if you both use the same bank. But you don't.",
+   "start": 37.313,
+   "end": 40.428
+  },
+  {
+   "i": 8,
+   "sec": "problem",
+   "text": "Your bank and the shop's bank are different companies, with different computers, that have never met you, or each other's customers.",
+   "start": 40.778,
+   "end": 48.458
+  },
+  {
+   "i": 9,
+   "sec": "problem",
+   "text": "Not long ago, sending money between banks could take hours, and you needed the other person's account number and branch code.",
+   "start": 48.808,
+   "end": 56.723
+  },
+  {
+   "i": 10,
+   "sec": "problem",
+   "text": "UPI turned that into a scan and a PIN. To see how, we'll follow one payment. Fifty rupees, for a cup of tea.",
+   "start": 57.073,
+   "end": 65.457
+  },
+  {
+   "i": 11,
+   "sec": "qr",
+   "text": "Step one. The QR code.",
+   "start": 66.357,
+   "end": 68.255
+  },
+  {
+   "i": 12,
+   "sec": "qr",
+   "text": "That square full of dots looks complicated. But inside, it's just a short line of text.",
+   "start": 68.605,
+   "end": 74.557
+  },
+  {
+   "i": 13,
+   "sec": "qr",
+   "text": "It's a link that starts with, U P I, colon, pay. Then the shop's UPI address, the shop's name, and sometimes the amount.",
+   "start": 74.907,
+   "end": 83.227
+  },
+  {
+   "i": 14,
+   "sec": "qr",
+   "text": "That's it. No money is inside a QR code. It's like a printed visiting card that your phone can read.",
+   "start": 83.577,
+   "end": 90.425
+  },
+  {
+   "i": 15,
+   "sec": "qr",
+   "text": "Which is why your app shows you the name before you pay. If the name doesn't match the shop, stop.",
+   "start": 90.775,
+   "end": 96.535
+  },
+  {
+   "i": 16,
+   "sec": "qr",
+   "text": "A fake sticker pasted over the real one is one of the oldest tricks there is.",
+   "start": 96.885,
+   "end": 101.771
+  },
+  {
+   "i": 17,
+   "sec": "address",
+   "text": "Step two. The address.",
+   "start": 102.671,
+   "end": 104.185
+  },
+  {
+   "i": 18,
+   "sec": "address",
+   "text": "The shop's UPI address looks like an email. Something like, tea stall, at, bank.",
+   "start": 104.535,
+   "end": 110.018
+  },
+  {
+   "i": 19,
+   "sec": "address",
+   "text": "This is the clever part. That address hides the real account number.",
+   "start": 110.368,
+   "end": 114.592
+  },
+  {
+   "i": 20,
+   "sec": "address",
+   "text": "You never see the shop's account. The shop never sees yours. The address is a nickname, and only the system knows what it points to.",
+   "start": 114.942,
+   "end": 123.326
+  },
+  {
+   "i": 21,
+   "sec": "address",
+   "text": "So when you press pay, your app doesn't send money anywhere yet. It sends a message.",
+   "start": 123.676,
+   "end": 128.732
+  },
+  {
+   "i": 22,
+   "sec": "address",
+   "text": "Pay fifty rupees, from this address, to that address.",
+   "start": 129.082,
+   "end": 132.282
+  },
+  {
+   "i": 23,
+   "sec": "pin",
+   "text": "Step three. The PIN.",
+   "start": 133.182,
+   "end": 134.569
+  },
+  {
+   "i": 24,
+   "sec": "pin",
+   "text": "You type your four or six digit UPI PIN. And here's something most people don't know.",
+   "start": 134.919,
+   "end": 141.041
+  },
+  {
+   "i": 25,
+   "sec": "pin",
+   "text": "The app you're typing into can't read it.",
+   "start": 141.391,
+   "end": 143.567
+  },
+  {
+   "i": 26,
+   "sec": "pin",
+   "text": "Your PIN is scrambled, encrypted, right there on your phone, before it leaves.",
+   "start": 143.917,
+   "end": 148.931
+  },
+  {
+   "i": 27,
+   "sec": "pin",
+   "text": "Only your own bank can unscramble it and check it. Not the app. Not the shop. Not anyone in between.",
+   "start": 149.281,
+   "end": 156.705
+  },
+  {
+   "i": 28,
+   "sec": "pin",
+   "text": "Which leads to the single most important rule of UPI.",
+   "start": 157.055,
+   "end": 161.023
+  },
+  {
+   "i": 29,
+   "sec": "pin",
+   "text": "You only ever enter your PIN to send money. Never to receive it.",
+   "start": 161.373,
+   "end": 165.874
+  },
+  {
+   "i": 30,
+   "sec": "pin",
+   "text": "If someone says, enter your PIN to get your refund, or your prize, that's a scam. Every time.",
+   "start": 166.224,
+   "end": 172.88
+  },
+  {
+   "i": 31,
+   "sec": "pin",
+   "text": "Quick question for the comments. Has anyone ever tried this trick on you? Tell me what they said.",
+   "start": 173.23,
+   "end": 179.011
+  },
+  {
+   "i": 32,
+   "sec": "switch",
+   "text": "Step four. The switch.",
+   "start": 179.911,
+   "end": 181.469
+  },
+  {
+   "i": 33,
+   "sec": "switch",
+   "text": "Your message now goes to the centre of the whole system. A giant traffic junction for payments, run by the National Payments Corporation of India.",
+   "start": 181.819,
+   "end": 191.547
+  },
+  {
+   "i": 34,
+   "sec": "switch",
+   "text": "Hundreds of banks plug into this one switch. So no bank needs a separate connection to every other bank.",
+   "start": 191.897,
+   "end": 198.297
+  },
+  {
+   "i": 35,
+   "sec": "switch",
+   "text": "Every bank talks to the middle, and the middle talks to everyone.",
+   "start": 198.647,
+   "end": 202.572
+  },
+  {
+   "i": 36,
+   "sec": "switch",
+   "text": "The switch looks at the shop's address and asks: which bank does this belong to? And is it real?",
+   "start": 202.922,
+   "end": 208.789
+  },
+  {
+   "i": 37,
+   "sec": "switch",
+   "text": "Now it knows both ends. Your bank. And the shop's bank. Time for the money to move.",
+   "start": 209.139,
+   "end": 214.643
+  },
+  {
+   "i": 38,
+   "sec": "money",
+   "text": "Step five. The two ledgers.",
+   "start": 215.543,
+   "end": 217.399
+  },
+  {
+   "i": 39,
+   "sec": "money",
+   "text": "The switch asks your bank: please take fifty rupees from this customer.",
+   "start": 217.749,
+   "end": 222.122
+  },
+  {
+   "i": 40,
+   "sec": "money",
+   "text": "Your bank checks your PIN. Checks your balance. And your number goes down by fifty.",
+   "start": 222.472,
+   "end": 227.933
+  },
+  {
+   "i": 41,
+   "sec": "money",
+   "text": "Your bank says, done. The switch turns around and tells the shop's bank: add fifty rupees to this customer.",
+   "start": 228.283,
+   "end": 235.217
+  },
+  {
+   "i": 42,
+   "sec": "money",
+   "text": "The shop's number goes up by fifty. The shop's bank says, done.",
+   "start": 235.567,
+   "end": 239.599
+  },
+  {
+   "i": 43,
+   "sec": "money",
+   "text": "And the switch sends the good news back to both phones. Ding. Payment successful.",
+   "start": 239.949,
+   "end": 245.154
+  },
+  {
+   "i": 44,
+   "sec": "money",
+   "text": "All of that, the messages, the checks, two ledgers changing, usually happens in a couple of seconds.",
+   "start": 245.504,
+   "end": 251.904
+  },
+  {
+   "i": 45,
+   "sec": "money",
+   "text": "But what if something breaks halfway? Your money leaves, and the shop's bank doesn't answer?",
+   "start": 252.254,
+   "end": 257.31
+  },
+  {
+   "i": 46,
+   "sec": "money",
+   "text": "Then the system reverses it. Your bank puts the fifty back. Sometimes instantly, sometimes it takes a little while, which is why you sometimes see, pending.",
+   "start": 257.66,
+   "end": 268.049
+  },
+  {
+   "i": 47,
+   "sec": "settle",
+   "text": "Now here's the twist. The part almost nobody knows.",
+   "start": 268.949,
+   "end": 272.533
+  },
+  {
+   "i": 48,
+   "sec": "settle",
+   "text": "When the shop's number went up, did your bank actually send fifty rupees to the shop's bank?",
+   "start": 272.883,
+   "end": 278.281
+  },
+  {
+   "i": 49,
+   "sec": "settle",
+   "text": "Not yet.",
+   "start": 278.631,
+   "end": 279.612
+  },
+  {
+   "i": 50,
+   "sec": "settle",
+   "text": "Think about it. Millions of payments flow between the same banks every hour. Your bank pays theirs. Their customers pay yours.",
+   "start": 279.962,
+   "end": 288.325
+  },
+  {
+   "i": 51,
+   "sec": "settle",
+   "text": "Sending real money for every single cup of tea would be madness.",
+   "start": 288.675,
+   "end": 292.621
+  },
+  {
+   "i": 52,
+   "sec": "settle",
+   "text": "So the banks keep a running tab. Your bank owes them this much. They owe you that much.",
+   "start": 292.971,
+   "end": 298.347
+  },
+  {
+   "i": 53,
+   "sec": "settle",
+   "text": "Then, several times a day, everything is added up, and only the difference moves, between the banks' own accounts at the Reserve Bank of India.",
+   "start": 298.697,
+   "end": 307.721
+  },
+  {
+   "i": 54,
+   "sec": "settle",
+   "text": "That's called settlement. Thousands of payments, squeezed into one transfer.",
+   "start": 308.071,
+   "end": 312.743
+  },
+  {
+   "i": 55,
+   "sec": "payoff",
+   "text": "So, what really happens in those two seconds?",
+   "start": 313.643,
+   "end": 316.161
+  },
+  {
+   "i": 56,
+   "sec": "payoff",
+   "text": "The QR code tells your phone who to pay.",
+   "start": 316.511,
+   "end": 319.028
+  },
+  {
+   "i": 57,
+   "sec": "payoff",
+   "text": "The address hides the account numbers.",
+   "start": 319.378,
+   "end": 321.49
+  },
+  {
+   "i": 58,
+   "sec": "payoff",
+   "text": "Your PIN travels locked, and only your bank can open it.",
+   "start": 321.84,
+   "end": 325.808
+  },
+  {
+   "i": 59,
+   "sec": "payoff",
+   "text": "The switch finds the shop's bank, and both ledgers change.",
+   "start": 326.158,
+   "end": 329.635
+  },
+  {
+   "i": 60,
+   "sec": "payoff",
+   "text": "And the real money between the banks? That catches up later.",
+   "start": 329.985,
+   "end": 333.719
+  },
+  {
+   "i": 61,
+   "sec": "payoff",
+   "text": "Two seconds for the messages. Hours for the money. And you never notice either.",
+   "start": 334.069,
+   "end": 338.933
+  },
+  {
+   "i": 62,
+   "sec": "cta",
+   "text": "That's episode one of How It Works.",
+   "start": 339.833,
+   "end": 342.03
+  },
+  {
+   "i": 63,
+   "sec": "cta",
+   "text": "Next, I could explain how a lift stops exactly at your floor, how traffic lights decide when to turn green, or how your phone knows where you are without internet. Which one? Tell me in the comments.",
+   "start": 342.38,
+   "end": 355.735
+  },
+  {
+   "i": 64,
+   "sec": "cta",
+   "text": "And if you'd like more explainers like this, subscribe. See you in the next one.",
+   "start": 356.085,
+   "end": 360.991
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "Two seconds",
+   "start": 0.6,
+   "end": 20.829
+  },
+  {
+   "sec": "problem",
+   "title": "Money is just a number",
+   "start": 23.229,
+   "end": 65.457
+  },
+  {
+   "sec": "qr",
+   "title": "Step 1 \u00b7 The QR code",
+   "start": 66.357,
+   "end": 101.771
+  },
+  {
+   "sec": "address",
+   "title": "Step 2 \u00b7 The address",
+   "start": 102.671,
+   "end": 132.282
+  },
+  {
+   "sec": "pin",
+   "title": "Step 3 \u00b7 The PIN",
+   "start": 133.182,
+   "end": 179.011
+  },
+  {
+   "sec": "switch",
+   "title": "Step 4 \u00b7 The switch",
+   "start": 179.911,
+   "end": 214.643
+  },
+  {
+   "sec": "money",
+   "title": "Step 5 \u00b7 Two ledgers",
+   "start": 215.543,
+   "end": 268.049
+  },
+  {
+   "sec": "settle",
+   "title": "The twist \u00b7 Settlement",
+   "start": 268.949,
+   "end": 312.743
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 313.643,
+   "end": 338.933
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 339.833,
+   "end": 360.991
+  }
+ ]
+}

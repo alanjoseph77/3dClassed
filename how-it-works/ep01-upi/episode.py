@@ -66,7 +66,7 @@ def switch_node(c, x, y, r=110, a=1.0, t=0):
     c.set_line_width(6)
     for k in range(4):
         ang = t * 0.8 + k * math.pi / 2; c.arc(x, y, r * 0.62, ang, ang + 0.9); c.stroke()
-    text(c, 'SWITCH', x, y + 12, 34, SWITCH, a, 'center', disp=True)
+    text(c, 'SWITCH', x, y + r * 0.1, r * 0.26, SWITCH, a, 'center', disp=True)
 
 def qr_pattern(c, x, y, size, a=1.0, seed=3, col=(0.05, 0.05, 0.07)):
     n = 29; m = size / n; rnd = random.Random(seed)
@@ -92,7 +92,7 @@ def packet(c, x, y, s, col, a=1.0, size=28):
 def along(p0, p1, u): return (lerp(p0[0], p1[0], u), lerp(p0[1], p1[1], u))
 
 def lock(c, x, y, s=1.0, col=AMBER, a=1.0, open_=0.0):
-    c.save(); c.translate(x, y); c.scale(s, s)
+    c.new_path(); c.save(); c.translate(x, y); c.scale(s, s)
     c.set_line_width(12); rgba(c, col, a); c.arc(0, -30 - 25 * open_, 32, math.pi, 2 * math.pi); c.line_to(32, -30 - 25 * open_ + 10); c.stroke()
     c.move_to(-32, -30 - 25 * open_); c.line_to(-32, -20); c.stroke()
     rrect(c, -50, -24, 100, 80, 12); c.fill()
@@ -138,16 +138,19 @@ def d_scan(c, t, dur, p):
     if t > 2.6: packet(c, 560, 180, 'Paid ₹50', GREEN, ph(t, 2.6, 0.3), 40)
 
 def proj(lon, lat):
-    return 560 + (lon - 82) * 26, 560 - (lat - 22) * 28.5
+    return 600 + (lon - 82) * 30, 560 - (lat - 21) * 31
 
 def d_map(c, t, dur, p):
     bg(c, (0.05, 0.06, 0.09))
+    c.save(); c.rectangle(0, 0, 1120, H); c.clip()
     rgba(c, (0.18, 0.24, 0.3))
     for ring in LAND:
         x, y = proj(*ring[0]); c.move_to(x, y)
         for q in ring[1:]: c.line_to(*proj(*q))
         c.close_path()
     c.fill()
+    g = cairo.LinearGradient(900, 0, 1120, 0); g.add_color_stop_rgba(0, 0.05, 0.06, 0.09, 0); g.add_color_stop_rgba(1, 0.05, 0.06, 0.09, 1)
+    c.set_source(g); c.rectangle(900, 0, 220, H); c.fill(); c.restore()
     A = proj(77.6, 12.97); B = proj(91.7, 26.14)   # Bengaluru-ish -> Guwahati-ish
     for (x, y), lab, col in ((A, 'you', YOU), (B, 'tea stall', SHOP)):
         rgba(c, col); c.arc(x, y, 14, 0, 2 * math.pi); c.fill(); text(c, lab, x + 26, y + 10, 30, col, 1)
@@ -262,7 +265,7 @@ def d_qr(c, t, dur, p):
                 rgba(c, col, ph(t, b[2] + 1.6 + k * 0.6, 0.3)); c.arc(830 + k * 330 - 10, 720, 9, 0, 2 * math.pi); c.fill()
     if t > b[3]:
         a = ph(t, b[3] + 0.2, 0.4)
-        rgba(c, (0.02, 0.03, 0.05), 0.7 * a); c.paint()
+        rgba(c, (0.03, 0.04, 0.06), 0.94 * a); c.paint()
         text(c, 'No money inside.', W / 2, 470, 90, INK, a, 'center', disp=True)
         text(c, 'just a visiting card your phone can read', W / 2, 560, 44, AMBER, ph(t, b[3] + 0.9, 0.4), 'center', bold=False)
 
@@ -286,10 +289,11 @@ def d_qrscam(c, t, dur, p):
         qr_pattern(c, 1170, 430, 280, fake, seed=9); c.restore()
         text(c, 'fake sticker', 1310, 880, 36, RED, fake, 'center')
     if t < b[1]:
-        tick_mark(c, 520, 160, 40, ph(t, 1.0, 0.3))
-        text(c, 'name matches', 590, 175, 34, GREEN, ph(t, 1.0, 0.3))
+        tick_mark(c, 760, 330, 34, ph(t, 1.0, 0.3))
+        text(c, 'name matches', 810, 345, 34, GREEN, ph(t, 1.0, 0.3))
     else:
-        cross(c, 520, 160, 36, ph(t, b[1] + 1.2, 0.3)); text(c, "name doesn't match: stop", 590, 175, 34, RED, ph(t, b[1] + 1.2, 0.3))
+        cross(c, 760, 330, 30, ph(t, b[1] + 1.2, 0.3)); text(c, "doesn't match:", 810, 345, 34, RED, ph(t, b[1] + 1.2, 0.3))
+        text(c, 'STOP', 810, 400, 50, RED, ph(t, b[1] + 1.4, 0.3), disp=True)
 
 # ---------- address ----------
 def d_address(c, t, dur, p):
@@ -378,7 +382,7 @@ def d_rule(c, t, dur, p):
         rrect(c, 520, 620, 880, 150, 30); rgba(c, (0.9, 0.92, 0.95), aa); c.fill()
         c.move_to(560, 770); c.line_to(540, 820); c.line_to(620, 770); c.close_path(); c.fill()
         text(c, '"Enter your PIN to get your refund 🙂"'.replace(' 🙂', ''), 560, 712, 40, (0.1, 0.1, 0.12), aa)
-        stamp(c, 'SCAM', 1420, 690, b[2] + 1.6, t)
+        stamp(c, 'SCAM', 1540, 610, b[2] + 1.6, t)
 
 # ---------- switch ----------
 BANKS = [(math.cos(k * 2 * math.pi / 10 + 0.3), math.sin(k * 2 * math.pi / 10 + 0.3)) for k in range(10)]
@@ -423,7 +427,6 @@ def d_lookup(c, t, dur, p):
     tick_mark(c, 1640, 505, 30, ph(t, 2.2, 0.3)); text(c, 'real, active', 1400, 600, 32, GREEN, ph(t, 2.2, 0.3))
     if t > b[1]:
         a = ph(t, b[1] + 0.2, 0.4)
-        bank(c, 960, 860 - 140, '', YOU, 0.0001, 0)
         pill(c, 'payer: Your bank', 800, 690, 32, INK, (0.1, 0.18, 0.34), a)
         pill(c, 'payee: Shop’s bank', 1260, 690, 32, INK, (0.08, 0.28, 0.16), ph(t, b[1] + 0.6, 0.4))
 
@@ -441,7 +444,7 @@ def flow_scene(c, t, msgs, bal_you, bal_shop, ding=0.0):
             rgba(cc, (0.97, 0.97, 0.99)); cc.rectangle(x0, y0, w, h); cc.fill()
             if ding > 0:
                 rrect(cc, x0 + 8, y0 + 30, w - 16, 70, 14); rgba(cc, GREEN, ding); cc.fill()
-                text(cc, '✓ ₹50 paid' if key == 'you' else '₹50 received', x0 + w / 2, y0 + 75, 22, INK, ding, 'center')
+                text(cc, '✓ paid' if key == 'you' else '+ ₹50', x0 + w / 2, y0 + 75, 22, INK, ding, 'center')
         phone(c, x, y, 140, 270, screen=screen)
         text(c, 'You' if key == 'you' else 'Tea stall', x, y + 190, 32, col, 1, 'center')
     bank(c, NODES['ybank'][0], 560, 'Your bank', YOU, 0.8); bank(c, NODES['sbank'][0], 560, 'Shop’s bank', SHOP, 0.8)
@@ -468,8 +471,7 @@ def d_flow(c, t, dur, p):
         for k, s in enumerate(('PIN ✓', 'balance ✓')): pill(c, s, 470 + k * 190, 420 + 0 * k, 26, INK, (0.1, 0.18, 0.34), ph(t, b[2] + 0.2 + k * 0.6, 0.3))
     if t > b[6]:
         a = ph(t, b[6] + 0.2, 0.4)
-        rrect(c, W / 2 - 330, 930 - 60, 660, 2, 1)
-        text(c, 'usually a couple of seconds', W / 2, 950 - 60, 44, AMBER, a, 'center', disp=True)
+        text(c, 'usually a couple of seconds', W - 120, 190, 44, AMBER, a, 'right', disp=True)
 
 def d_reverse(c, t, dur, p):
     bg(c); b = p['beats'] + [dur] * 3
@@ -545,7 +547,7 @@ def d_recap(c, t, dur, p):
         text(c, h, 350, y + 12, 40, col, a, disp=True); text(c, s, 700, y + 12, 38, INK, a, bold=False)
     a = ph(t, b[6] + 0.2, 0.4)
     if a > 0:
-        rgba(c, (0.02, 0.03, 0.05), 0.75 * a); c.paint()
+        rgba(c, (0.03, 0.04, 0.06), 0.93 * a); c.paint()
         text(c, '2 seconds for the messages.', W / 2, 470, 76, INK, a, 'center', disp=True)
         text(c, 'Hours for the money.', W / 2, 580, 76, AMBER, ph(t, b[6] + 1.4, 0.4), 'center', disp=True)
 
