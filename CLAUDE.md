@@ -43,6 +43,7 @@ A collection of **single-file web projects, 3D builds and short films made in co
 | smooth (inertia) scrolling | `/lenis` | Sync with ScrollTrigger as shown in the skill; keep it off form and upload pages |
 | animated 3D background behind a hero (waves, net, fog, birds, globe...) | `/vanta` | WebGL: one effect per page, destroy it off-screen, skip it for reduced motion |
 | ready-made animated React components and effects | `/react-bits` | Reference only here (needs React; licence MIT + Commons Clause, do not copy its files) |
+| YouTube channel work for a finished video: titles, thumbnails, Shorts, description + chapters, hooks, scripts, humanizing | `/yt-title`, `/yt-thumb`, `/yt-shorts`, `/yt-seo`, `/yt-hook`, `/yt-script`, `/yt-human` (also `/yt-ideas`) | Pack of 12 (MIT). `/yt-retention`, `/yt-reply`, `/yt-stats`, `/yt-plan` need Claude in Chrome signed in to Studio, so not in cloud sessions. Never post or upload without the owner's yes |
 | a machine / mechanism as a 3D simulator you can take apart | `/teardown` | One offline HTML page; first use needs `npm install && npx playwright install chromium` in the skill folder (ask the owner first) |
 | anything that should look like pop-up paper / cardstock (scene, page, game, film, Reel) | `/papercraft` | Templates use a three.js CDN link: inline it for the offline single file. Scripts need numpy + Pillow |
 
