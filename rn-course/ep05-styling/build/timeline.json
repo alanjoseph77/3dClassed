@@ -1,0 +1,266 @@
+{
+ "duration": 200.949,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "Your app works. But everything is squashed up in the top left corner.",
+   "start": 0.6,
+   "end": 4.717
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "In React Native, you move things around with two tools. Styles, and Flexbox.",
+   "start": 5.067,
+   "end": 10.529
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "Learn these two, and you can build almost any layout you see in a real app. Episode five.",
+   "start": 10.879,
+   "end": 17.023
+  },
+  {
+   "i": 3,
+   "sec": "style",
+   "text": "Step one. How styles work.",
+   "start": 19.423,
+   "end": 21.3
+  },
+  {
+   "i": 4,
+   "sec": "style",
+   "text": "There's no CSS file. Styles are JavaScript objects, passed to the style prop.",
+   "start": 21.65,
+   "end": 27.559
+  },
+  {
+   "i": 5,
+   "sec": "style",
+   "text": "The names are camel case. So background color is one word, with a capital C. And numbers have no units.",
+   "start": 27.909,
+   "end": 35.291
+  },
+  {
+   "i": 6,
+   "sec": "style",
+   "text": "Instead of writing objects inline, we usually call StyleSheet dot create, and give each style a name. Container. Title. Button.",
+   "start": 35.641,
+   "end": 44.771
+  },
+  {
+   "i": 7,
+   "sec": "style",
+   "text": "Then, style equals styles dot title. You can pass an array too, to combine styles. The last one wins.",
+   "start": 45.121,
+   "end": 52.567
+  },
+  {
+   "i": 8,
+   "sec": "style",
+   "text": "Sizes are in density independent pixels. So a width of a hundred looks about the same, on a small phone, and on a big, sharp one.",
+   "start": 52.917,
+   "end": 61.834
+  },
+  {
+   "i": 9,
+   "sec": "dir",
+   "text": "Step two. Flexbox. Every View lays out its children with Flexbox.",
+   "start": 62.734,
+   "end": 67.577
+  },
+  {
+   "i": 10,
+   "sec": "dir",
+   "text": "flexDirection decides which way the children stack. In React Native, the default is column. Top to bottom.",
+   "start": 67.927,
+   "end": 75.351
+  },
+  {
+   "i": 11,
+   "sec": "dir",
+   "text": "Set flexDirection to row, and they line up from left to right instead.",
+   "start": 75.701,
+   "end": 80.266
+  },
+  {
+   "i": 12,
+   "sec": "dir",
+   "text": "That direction is called the main axis. The other direction is the cross axis. Everything else in Flexbox depends on these two.",
+   "start": 80.616,
+   "end": 89.32
+  },
+  {
+   "i": 13,
+   "sec": "justify",
+   "text": "Step three. justifyContent, and alignItems.",
+   "start": 90.22,
+   "end": 93.697
+  },
+  {
+   "i": 14,
+   "sec": "justify",
+   "text": "justifyContent places the children along the main axis. flex start packs them at the start.",
+   "start": 94.047,
+   "end": 100.469
+  },
+  {
+   "i": 15,
+   "sec": "justify",
+   "text": "center puts them in the middle.",
+   "start": 100.819,
+   "end": 102.632
+  },
+  {
+   "i": 16,
+   "sec": "justify",
+   "text": "space between pushes the first and last to the edges, and spreads the rest out evenly.",
+   "start": 102.982,
+   "end": 108.507
+  },
+  {
+   "i": 17,
+   "sec": "justify",
+   "text": "alignItems does the same job, across the cross axis. center, and they line up through the middle.",
+   "start": 108.857,
+   "end": 115.471
+  },
+  {
+   "i": 18,
+   "sec": "justify",
+   "text": "And the default, stretch, makes them fill the whole cross axis, if they don't have a fixed size.",
+   "start": 115.821,
+   "end": 121.453
+  },
+  {
+   "i": 19,
+   "sec": "grow",
+   "text": "Step four. The flex property, and spacing.",
+   "start": 122.353,
+   "end": 125.169
+  },
+  {
+   "i": 20,
+   "sec": "grow",
+   "text": "flex one, on a child, means: take all the space that's left. Give two children flex one, and they share it equally.",
+   "start": 125.519,
+   "end": 132.921
+  },
+  {
+   "i": 21,
+   "sec": "grow",
+   "text": "flex one on your outer container makes it fill the whole screen. You'll see this in nearly every app.",
+   "start": 133.271,
+   "end": 139.479
+  },
+  {
+   "i": 22,
+   "sec": "grow",
+   "text": "Spacing comes from padding, inside a box, margin, outside a box, and gap, between the children.",
+   "start": 139.829,
+   "end": 146.485
+  },
+  {
+   "i": 23,
+   "sec": "grow",
+   "text": "Let's build a header. A row, with space between. A title on the left, a button on the right, and some padding. A few lines of style, and it looks like a real app.",
+   "start": 146.835,
+   "end": 157.011
+  },
+  {
+   "i": 24,
+   "sec": "payoff",
+   "text": "So let's recap.",
+   "start": 157.911,
+   "end": 159.234
+  },
+  {
+   "i": 25,
+   "sec": "payoff",
+   "text": "Styles are objects, made with StyleSheet dot create. Camel case names, and no units.",
+   "start": 159.584,
+   "end": 165.685
+  },
+  {
+   "i": 26,
+   "sec": "payoff",
+   "text": "flexDirection sets the main axis, and in React Native, it's column by default.",
+   "start": 166.035,
+   "end": 171.667
+  },
+  {
+   "i": 27,
+   "sec": "payoff",
+   "text": "justifyContent works along the main axis. alignItems works across it. And flex one fills the space that's left.",
+   "start": 172.017,
+   "end": 180.295
+  },
+  {
+   "i": 28,
+   "sec": "cta",
+   "text": "That's episode five of React Native, Explained.",
+   "start": 181.195,
+   "end": 184.352
+  },
+  {
+   "i": 29,
+   "sec": "cta",
+   "text": "Next time: lists. How to show a thousand items, smoothly, with FlatList.",
+   "start": 184.702,
+   "end": 189.609
+  },
+  {
+   "i": 30,
+   "sec": "cta",
+   "text": "Tell me in the comments which layout you find hardest to build. I might make a video on it. Subscribe, and see you in the next one.",
+   "start": 189.959,
+   "end": 198.449
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "Squashed in the corner",
+   "start": 0.6,
+   "end": 17.023
+  },
+  {
+   "sec": "style",
+   "title": "Step 1 \u00b7 Styles",
+   "start": 19.423,
+   "end": 61.834
+  },
+  {
+   "sec": "dir",
+   "title": "Step 2 \u00b7 flexDirection",
+   "start": 62.734,
+   "end": 89.32
+  },
+  {
+   "sec": "justify",
+   "title": "Step 3 \u00b7 Justify + align",
+   "start": 90.22,
+   "end": 121.453
+  },
+  {
+   "sec": "grow",
+   "title": "Step 4 \u00b7 flex: 1 + spacing",
+   "start": 122.353,
+   "end": 157.011
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 157.911,
+   "end": 180.295
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 181.195,
+   "end": 198.449
+  }
+ ]
+}

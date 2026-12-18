@@ -1,0 +1,266 @@
+{
+ "duration": 206.347,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "A chat with ten thousand messages. A shop with five thousand products. Your phone scrolls through them without breaking a sweat.",
+   "start": 0.6,
+   "end": 8.792
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "If the app drew all ten thousand at once, it would freeze. So it doesn't.",
+   "start": 9.142,
+   "end": 13.537
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "Episode six. Lists, and FlatList.",
+   "start": 13.887,
+   "end": 16.596
+  },
+  {
+   "i": 3,
+   "sec": "why",
+   "text": "Step one. Why not just use map?",
+   "start": 18.996,
+   "end": 21.087
+  },
+  {
+   "i": 4,
+   "sec": "why",
+   "text": "In episode three, we used map to turn an array into components. Inside a ScrollView, that works fine, for a short list.",
+   "start": 21.437,
+   "end": 29.629
+  },
+  {
+   "i": 5,
+   "sec": "why",
+   "text": "But a ScrollView draws every child straight away, even the ones far off screen. A thousand items means a thousand views in memory, and a slow start.",
+   "start": 29.979,
+   "end": 40.432
+  },
+  {
+   "i": 6,
+   "sec": "why",
+   "text": "FlatList is smarter. It only draws the items near the screen, plus a few spares above and below.",
+   "start": 40.782,
+   "end": 47.502
+  },
+  {
+   "i": 7,
+   "sec": "why",
+   "text": "As you scroll, items far off screen are removed, and new ones are drawn as they come in. This is called virtualization.",
+   "start": 47.852,
+   "end": 56.385
+  },
+  {
+   "i": 8,
+   "sec": "use",
+   "text": "Step two. The three props you need.",
+   "start": 57.285,
+   "end": 59.483
+  },
+  {
+   "i": 9,
+   "sec": "use",
+   "text": "data is your array. For example, a list of products, each with an id, a name, and a price.",
+   "start": 59.833,
+   "end": 66.019
+  },
+  {
+   "i": 10,
+   "sec": "use",
+   "text": "renderItem is a function that draws one row. FlatList calls it for each item it needs, and passes in an object. We take out the item.",
+   "start": 66.369,
+   "end": 76.225
+  },
+  {
+   "i": 11,
+   "sec": "use",
+   "text": "keyExtractor tells FlatList how to find a unique key for each item. Here, the item's id.",
+   "start": 76.575,
+   "end": 82.911
+  },
+  {
+   "i": 12,
+   "sec": "use",
+   "text": "That's it. data, renderItem, keyExtractor. Hand it ten items, or ten thousand, and the code is the same.",
+   "start": 83.261,
+   "end": 90.771
+  },
+  {
+   "i": 13,
+   "sec": "extras",
+   "text": "Step three. Extras you'll use all the time.",
+   "start": 91.671,
+   "end": 94.529
+  },
+  {
+   "i": 14,
+   "sec": "extras",
+   "text": "ItemSeparatorComponent draws a line between rows. ListHeaderComponent and ListFooterComponent add something above, or below.",
+   "start": 94.879,
+   "end": 103.882
+  },
+  {
+   "i": 15,
+   "sec": "extras",
+   "text": "ListEmptyComponent shows a message when the array is empty. Like, no results found.",
+   "start": 104.232,
+   "end": 110.227
+  },
+  {
+   "i": 16,
+   "sec": "extras",
+   "text": "Set horizontal, and the list scrolls sideways. Great for a row of cards.",
+   "start": 110.577,
+   "end": 115.462
+  },
+  {
+   "i": 17,
+   "sec": "extras",
+   "text": "numColumns makes a grid. numColumns equals two, and you get two products in each row.",
+   "start": 115.812,
+   "end": 121.828
+  },
+  {
+   "i": 18,
+   "sec": "extras",
+   "text": "onEndReached fires when you get close to the bottom. That's how infinite scroll loads the next page.",
+   "start": 122.178,
+   "end": 128.791
+  },
+  {
+   "i": 19,
+   "sec": "extras",
+   "text": "And refreshing, with onRefresh, gives you pull to refresh, almost for free.",
+   "start": 129.141,
+   "end": 134.133
+  },
+  {
+   "i": 20,
+   "sec": "oops",
+   "text": "Step four. Common mistakes.",
+   "start": 135.033,
+   "end": 136.953
+  },
+  {
+   "i": 21,
+   "sec": "oops",
+   "text": "Don't put a FlatList inside a ScrollView that scrolls the same way. You'll get a warning, and you lose the virtualization.",
+   "start": 137.303,
+   "end": 145.047
+  },
+  {
+   "i": 22,
+   "sec": "oops",
+   "text": "Keep renderItem light. Heavy work inside every row makes scrolling stutter. We'll speed lists up properly, in the performance episode.",
+   "start": 145.397,
+   "end": 154.549
+  },
+  {
+   "i": 23,
+   "sec": "oops",
+   "text": "And if your data comes in groups, like contacts under letters of the alphabet, there's a sister component, called SectionList.",
+   "start": 154.899,
+   "end": 162.729
+  },
+  {
+   "i": 24,
+   "sec": "payoff",
+   "text": "So let's recap.",
+   "start": 163.629,
+   "end": 164.951
+  },
+  {
+   "i": 25,
+   "sec": "payoff",
+   "text": "A ScrollView draws everything. FlatList only draws what's near the screen.",
+   "start": 165.301,
+   "end": 170.4
+  },
+  {
+   "i": 26,
+   "sec": "payoff",
+   "text": "You give it data, renderItem, and keyExtractor.",
+   "start": 170.75,
+   "end": 174.035
+  },
+  {
+   "i": 27,
+   "sec": "payoff",
+   "text": "And extras like separators, empty states, grids, and pull to refresh, are just more props.",
+   "start": 174.385,
+   "end": 180.721
+  },
+  {
+   "i": 28,
+   "sec": "cta",
+   "text": "That's episode six of React Native, Explained, and the end of the beginner part of this series.",
+   "start": 181.621,
+   "end": 187.957
+  },
+  {
+   "i": 29,
+   "sec": "cta",
+   "text": "You now know components, props, state, styling, and lists. Next, we build a real to-do app, with buttons, and text input.",
+   "start": 188.307,
+   "end": 196.329
+  },
+  {
+   "i": 30,
+   "sec": "cta",
+   "text": "If this series is helping you, share it with a friend who's learning to code. Subscribe, and see you in the next one.",
+   "start": 196.679,
+   "end": 203.847
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "Ten thousand rows",
+   "start": 0.6,
+   "end": 16.596
+  },
+  {
+   "sec": "why",
+   "title": "Step 1 \u00b7 Why not map?",
+   "start": 18.996,
+   "end": 56.385
+  },
+  {
+   "sec": "use",
+   "title": "Step 2 \u00b7 Three props",
+   "start": 57.285,
+   "end": 90.771
+  },
+  {
+   "sec": "extras",
+   "title": "Step 3 \u00b7 Extras",
+   "start": 91.671,
+   "end": 134.133
+  },
+  {
+   "sec": "oops",
+   "title": "Step 4 \u00b7 Mistakes",
+   "start": 135.033,
+   "end": 162.729
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 163.629,
+   "end": 180.721
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 181.621,
+   "end": 203.847
+  }
+ ]
+}

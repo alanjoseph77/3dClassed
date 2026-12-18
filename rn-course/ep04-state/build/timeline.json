@@ -1,0 +1,273 @@
+{
+ "duration": 205.545,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "Tap a like button. The heart turns red, and the number goes up by one.",
+   "start": 0.6,
+   "end": 4.995
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "The screen changed, because some data inside the app changed. That data is called state.",
+   "start": 5.345,
+   "end": 11.126
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "Episode four. State, and the useState hook.",
+   "start": 11.476,
+   "end": 14.612
+  },
+  {
+   "i": 3,
+   "sec": "why",
+   "text": "Step one. Why a normal variable doesn't work.",
+   "start": 17.012,
+   "end": 19.935
+  },
+  {
+   "i": 4,
+   "sec": "why",
+   "text": "Let's build a counter. A number on screen, and a button that adds one.",
+   "start": 20.285,
+   "end": 24.701
+  },
+  {
+   "i": 5,
+   "sec": "why",
+   "text": "First try. Let count equal zero. When the button is pressed, count plus plus.",
+   "start": 25.051,
+   "end": 30.149
+  },
+  {
+   "i": 6,
+   "sec": "why",
+   "text": "Press it. Nothing happens on screen. The variable does go up, but React has no idea it changed, so it never redraws.",
+   "start": 30.499,
+   "end": 38.435
+  },
+  {
+   "i": 7,
+   "sec": "why",
+   "text": "And even if it did redraw, the function would run again from the top, and set count back to zero.",
+   "start": 38.785,
+   "end": 45.249
+  },
+  {
+   "i": 8,
+   "sec": "use",
+   "text": "Step two. useState.",
+   "start": 46.149,
+   "end": 47.749
+  },
+  {
+   "i": 9,
+   "sec": "use",
+   "text": "React gives us a function called useState. We import it from React.",
+   "start": 48.099,
+   "end": 52.43
+  },
+  {
+   "i": 10,
+   "sec": "use",
+   "text": "We call it with a starting value, zero. It gives back two things: the current value, and a function to change it.",
+   "start": 52.78,
+   "end": 60.012
+  },
+  {
+   "i": 11,
+   "sec": "use",
+   "text": "We unpack them as count, and setCount. That's just a naming habit. The thing, and set the thing.",
+   "start": 60.362,
+   "end": 66.421
+  },
+  {
+   "i": 12,
+   "sec": "use",
+   "text": "Now, when the button is pressed, we call setCount, with count plus one.",
+   "start": 66.771,
+   "end": 70.995
+  },
+  {
+   "i": 13,
+   "sec": "use",
+   "text": "Calling setCount does two jobs. It stores the new value, and it tells React to run the component again, and redraw.",
+   "start": 71.345,
+   "end": 79.11
+  },
+  {
+   "i": 14,
+   "sec": "use",
+   "text": "And React remembers state between runs. So this time, count is one, not zero. Press again, two. Then three.",
+   "start": 79.46,
+   "end": 86.841
+  },
+  {
+   "i": 15,
+   "sec": "rules",
+   "text": "Step three. A few rules.",
+   "start": 87.741,
+   "end": 89.491
+  },
+  {
+   "i": 16,
+   "sec": "rules",
+   "text": "Never change state directly. Writing count equals five does nothing useful. Always use the setter.",
+   "start": 89.841,
+   "end": 96.433
+  },
+  {
+   "i": 17,
+   "sec": "rules",
+   "text": "When the new value depends on the old one, pass a function instead. setCount, c, arrow, c plus one. That way you always start from the latest value, even if you tap very fast.",
+   "start": 96.783,
+   "end": 109.241
+  },
+  {
+   "i": 18,
+   "sec": "rules",
+   "text": "Hooks like useState must be called at the top of your component. Not inside an if, and not inside a loop. React relies on calling them in the same order, every time.",
+   "start": 109.591,
+   "end": 121.154
+  },
+  {
+   "i": 19,
+   "sec": "rules",
+   "text": "For objects and arrays, make a new copy with your change, instead of editing the old one. The three dots, called spread, make this easy.",
+   "start": 121.504,
+   "end": 130.592
+  },
+  {
+   "i": 20,
+   "sec": "flow",
+   "text": "Step four. State and props, working together.",
+   "start": 131.492,
+   "end": 134.351
+  },
+  {
+   "i": 21,
+   "sec": "flow",
+   "text": "State lives inside one component. But you can pass it down to its children, as props.",
+   "start": 134.701,
+   "end": 140.439
+  },
+  {
+   "i": 22,
+   "sec": "flow",
+   "text": "Here, the parent keeps the count. It passes the number to a Display component, and passes a function to a button.",
+   "start": 140.789,
+   "end": 147.893
+  },
+  {
+   "i": 23,
+   "sec": "flow",
+   "text": "When the button calls that function, the parent's state changes, the parent redraws, and the new number flows down, as props.",
+   "start": 148.243,
+   "end": 155.966
+  },
+  {
+   "i": 24,
+   "sec": "flow",
+   "text": "This is the heart of React. State lives up top. Data flows down. Events flow up.",
+   "start": 156.316,
+   "end": 162.247
+  },
+  {
+   "i": 25,
+   "sec": "payoff",
+   "text": "So let's recap.",
+   "start": 163.147,
+   "end": 164.469
+  },
+  {
+   "i": 26,
+   "sec": "payoff",
+   "text": "State is data that changes over time, and belongs to a component.",
+   "start": 164.819,
+   "end": 169.235
+  },
+  {
+   "i": 27,
+   "sec": "payoff",
+   "text": "useState gives you the value, and a setter. Calling the setter stores the new value, and redraws.",
+   "start": 169.585,
+   "end": 175.687
+  },
+  {
+   "i": 28,
+   "sec": "payoff",
+   "text": "Never change state directly, and pass a function when the new value depends on the old one.",
+   "start": 176.037,
+   "end": 181.562
+  },
+  {
+   "i": 29,
+   "sec": "cta",
+   "text": "That's episode four of React Native, Explained.",
+   "start": 182.462,
+   "end": 185.811
+  },
+  {
+   "i": 30,
+   "sec": "cta",
+   "text": "Our counter works, but it looks plain. Next time: styling, and Flexbox, so you can put things exactly where you want them.",
+   "start": 186.161,
+   "end": 194.204
+  },
+  {
+   "i": 31,
+   "sec": "cta",
+   "text": "A challenge for the comments: how would you add a minus button, that never goes below zero? Subscribe, and see you in the next one.",
+   "start": 194.554,
+   "end": 203.045
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "The screen changed",
+   "start": 0.6,
+   "end": 14.612
+  },
+  {
+   "sec": "why",
+   "title": "Step 1 \u00b7 Plain variables",
+   "start": 17.012,
+   "end": 45.249
+  },
+  {
+   "sec": "use",
+   "title": "Step 2 \u00b7 useState",
+   "start": 46.149,
+   "end": 86.841
+  },
+  {
+   "sec": "rules",
+   "title": "Step 3 \u00b7 The rules",
+   "start": 87.741,
+   "end": 130.592
+  },
+  {
+   "sec": "flow",
+   "title": "Step 4 \u00b7 State + props",
+   "start": 131.492,
+   "end": 162.247
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 163.147,
+   "end": 181.562
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 182.462,
+   "end": 203.045
+  }
+ ]
+}

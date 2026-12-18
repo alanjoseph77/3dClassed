@@ -1,0 +1,253 @@
+{
+ "duration": 226.225,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "A lot of the apps on your phone were written once, and shipped to both Android and iPhone.",
+   "start": 0.6,
+   "end": 6.04
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "Not twice, by two teams, in two languages. Once.",
+   "start": 6.39,
+   "end": 10.038
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "One popular way to do that is React Native. In this series, we'll go from zero, to building real apps with it.",
+   "start": 10.388,
+   "end": 17.897
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "Episode one. What React Native is, and what really happens when your code runs on a phone.",
+   "start": 18.247,
+   "end": 24.519
+  },
+  {
+   "i": 4,
+   "sec": "what",
+   "text": "Step one. The problem it solves.",
+   "start": 26.919,
+   "end": 29.031
+  },
+  {
+   "i": 5,
+   "sec": "what",
+   "text": "Normally, an Android app is written in Kotlin or Java, and an iPhone app is written in Swift. Two codebases. Two sets of bugs.",
+   "start": 29.381,
+   "end": 38.917
+  },
+  {
+   "i": 6,
+   "sec": "what",
+   "text": "React Native lets you write your app once, in JavaScript, using React, the same idea many web developers use to build websites.",
+   "start": 39.267,
+   "end": 48.675
+  },
+  {
+   "i": 7,
+   "sec": "what",
+   "text": "But here's the important part. It doesn't put a website inside your app. The buttons, the text, and the lists on screen are real native views. The same ones a Kotlin or Swift app would use.",
+   "start": 49.025,
+   "end": 61.868
+  },
+  {
+   "i": 8,
+   "sec": "what",
+   "text": "So it looks and feels like a normal app. Because it is one.",
+   "start": 62.218,
+   "end": 65.994
+  },
+  {
+   "i": 9,
+   "sec": "how",
+   "text": "Step two. How it actually works.",
+   "start": 66.894,
+   "end": 69.155
+  },
+  {
+   "i": 10,
+   "sec": "how",
+   "text": "Your app lives in two worlds. On one side, your JavaScript code. On the other, the native side: the part that talks to the phone's screen, camera, and sensors.",
+   "start": 69.505,
+   "end": 80.471
+  },
+  {
+   "i": 11,
+   "sec": "how",
+   "text": "Your JavaScript describes what the screen should look like. A box, with some text inside, and a button.",
+   "start": 80.821,
+   "end": 87.349
+  },
+  {
+   "i": 12,
+   "sec": "how",
+   "text": "React Native takes that description, and builds real native views from it. On Android, a Text becomes an Android text view. On iPhone, it becomes the iPhone's own text label.",
+   "start": 87.699,
+   "end": 100.584
+  },
+  {
+   "i": 13,
+   "sec": "how",
+   "text": "When something changes, say you tap a button, your JavaScript works out the new description, and React Native updates only the parts of the screen that changed.",
+   "start": 100.934,
+   "end": 111.515
+  },
+  {
+   "i": 14,
+   "sec": "how",
+   "text": "In newer versions, the two worlds talk to each other directly, through something called JSI. We'll open that up in the last episode of the series.",
+   "start": 111.865,
+   "end": 121.615
+  },
+  {
+   "i": 15,
+   "sec": "setup",
+   "text": "Step three. Your first app.",
+   "start": 122.515,
+   "end": 124.285
+  },
+  {
+   "i": 16,
+   "sec": "setup",
+   "text": "The easiest way to start is a free tool called Expo. You need Node installed on your computer. Then you type one command.",
+   "start": 124.635,
+   "end": 132.849
+  },
+  {
+   "i": 17,
+   "sec": "setup",
+   "text": "NPX, create expo app, a name for your app, and template blank. That gives you the simplest possible starting project.",
+   "start": 133.199,
+   "end": 141.732
+  },
+  {
+   "i": 18,
+   "sec": "setup",
+   "text": "Then, NPX expo start. It prints a QR code. Scan it with the Expo Go app on your phone, and your app opens. No cables, and no Android Studio needed to begin.",
+   "start": 142.082,
+   "end": 154.242
+  },
+  {
+   "i": 19,
+   "sec": "setup",
+   "text": "Now open the file called App dot JS. For now, this is your whole app.",
+   "start": 154.592,
+   "end": 160.011
+  },
+  {
+   "i": 20,
+   "sec": "setup",
+   "text": "At the top, it imports Text and View from React Native. Then there's a function called App, that returns what should be on the screen.",
+   "start": 160.361,
+   "end": 168.958
+  },
+  {
+   "i": 21,
+   "sec": "setup",
+   "text": "Change the words inside Text, press save, and your phone updates in about a second. That's called Fast Refresh, and you're going to love it.",
+   "start": 169.308,
+   "end": 178.524
+  },
+  {
+   "i": 22,
+   "sec": "payoff",
+   "text": "So let's put it all together.",
+   "start": 179.424,
+   "end": 181.365
+  },
+  {
+   "i": 23,
+   "sec": "payoff",
+   "text": "React Native lets you write one app, in JavaScript, for Android and iPhone.",
+   "start": 181.715,
+   "end": 187.198
+  },
+  {
+   "i": 24,
+   "sec": "payoff",
+   "text": "Your code describes the screen. React Native builds real native views from it, and keeps them up to date.",
+   "start": 187.548,
+   "end": 194.396
+  },
+  {
+   "i": 25,
+   "sec": "payoff",
+   "text": "And Expo gets you from nothing, to an app on your own phone, in a few minutes.",
+   "start": 194.746,
+   "end": 199.311
+  },
+  {
+   "i": 26,
+   "sec": "payoff",
+   "text": "It's not a website in a box. It's a translator, between your JavaScript, and the phone.",
+   "start": 199.661,
+   "end": 205.528
+  },
+  {
+   "i": 27,
+   "sec": "cta",
+   "text": "That's episode one of React Native, Explained.",
+   "start": 206.428,
+   "end": 209.585
+  },
+  {
+   "i": 28,
+   "sec": "cta",
+   "text": "Next time: components and JSX, the building blocks every screen is made of.",
+   "start": 209.935,
+   "end": 215.546
+  },
+  {
+   "i": 29,
+   "sec": "cta",
+   "text": "Quick question for the comments: have you built an app before, or is this your first time? Subscribe, and see you in the next one.",
+   "start": 215.896,
+   "end": 223.725
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "One app, two phones",
+   "start": 0.6,
+   "end": 24.519
+  },
+  {
+   "sec": "what",
+   "title": "Step 1 \u00b7 The problem",
+   "start": 26.919,
+   "end": 65.994
+  },
+  {
+   "sec": "how",
+   "title": "Step 2 \u00b7 How it works",
+   "start": 66.894,
+   "end": 121.615
+  },
+  {
+   "sec": "setup",
+   "title": "Step 3 \u00b7 Your first app",
+   "start": 122.515,
+   "end": 178.524
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 179.424,
+   "end": 205.528
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 206.428,
+   "end": 223.725
+  }
+ ]
+}

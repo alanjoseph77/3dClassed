@@ -1,0 +1,273 @@
+{
+ "duration": 212.969,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "Every screen, in every React Native app, is built from the same idea. Small pieces, put together.",
+   "start": 0.6,
+   "end": 7.192
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "A button. A card. A whole screen. They're all components.",
+   "start": 7.542,
+   "end": 10.934
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "Once you understand components, and the strange, HTML-looking code called JSX, you can read almost any React Native app.",
+   "start": 11.284,
+   "end": 20.692
+  },
+  {
+   "i": 3,
+   "sec": "hook",
+   "text": "Episode two. Components, and JSX.",
+   "start": 21.042,
+   "end": 24.114
+  },
+  {
+   "i": 4,
+   "sec": "comp",
+   "text": "Step one. What a component is.",
+   "start": 26.514,
+   "end": 28.519
+  },
+  {
+   "i": 5,
+   "sec": "comp",
+   "text": "A component is just a JavaScript function, that returns what should appear on the screen.",
+   "start": 28.869,
+   "end": 34.416
+  },
+  {
+   "i": 6,
+   "sec": "comp",
+   "text": "Here's the smallest one. A function called Hello, that returns a Text, saying hello.",
+   "start": 34.766,
+   "end": 40.185
+  },
+  {
+   "i": 7,
+   "sec": "comp",
+   "text": "Notice the name starts with a capital letter. That's how React knows it's your component, and not a built-in tag.",
+   "start": 40.535,
+   "end": 47.596
+  },
+  {
+   "i": 8,
+   "sec": "comp",
+   "text": "Now you can use it like a tag. Write Hello, in angle brackets, as many times as you like.",
+   "start": 47.946,
+   "end": 53.919
+  },
+  {
+   "i": 9,
+   "sec": "jsx",
+   "text": "Step two. JSX.",
+   "start": 54.819,
+   "end": 56.483
+  },
+  {
+   "i": 10,
+   "sec": "jsx",
+   "text": "That code that looks like HTML inside JavaScript is called JSX. It isn't HTML. It's a shorter way to write function calls.",
+   "start": 56.833,
+   "end": 67.009
+  },
+  {
+   "i": 11,
+   "sec": "jsx",
+   "text": "Before your app runs, a tool called Babel turns each tag into a call, that creates a small object describing the screen.",
+   "start": 67.359,
+   "end": 75.594
+  },
+  {
+   "i": 12,
+   "sec": "jsx",
+   "text": "Two rules trip up beginners. First, a component returns one parent. If you have two things side by side, wrap them in a View.",
+   "start": 75.944,
+   "end": 84.627
+  },
+  {
+   "i": 13,
+   "sec": "jsx",
+   "text": "Second, curly braces let you drop JavaScript into JSX. Put a variable, or some maths, inside curly braces, and its value appears on screen.",
+   "start": 84.977,
+   "end": 95.963
+  },
+  {
+   "i": 14,
+   "sec": "jsx",
+   "text": "And in React Native, words must always sit inside a Text component. Bare words inside a View will give you an error.",
+   "start": 96.313,
+   "end": 104.143
+  },
+  {
+   "i": 15,
+   "sec": "core",
+   "text": "Step three. The core components you'll use every day.",
+   "start": 105.043,
+   "end": 108.413
+  },
+  {
+   "i": 16,
+   "sec": "core",
+   "text": "View is a box. It's the container for layout, like a div on the web.",
+   "start": 108.763,
+   "end": 113.179
+  },
+  {
+   "i": 17,
+   "sec": "core",
+   "text": "Text shows words. Image shows a picture, from a file, or from a web address.",
+   "start": 113.529,
+   "end": 118.308
+  },
+  {
+   "i": 18,
+   "sec": "core",
+   "text": "ScrollView lets content scroll, when it's taller than the screen. And Pressable, or Button, respond to taps.",
+   "start": 118.658,
+   "end": 125.741
+  },
+  {
+   "i": 19,
+   "sec": "core",
+   "text": "These all come from React Native itself. You import the ones you need at the top of your file.",
+   "start": 126.091,
+   "end": 131.957
+  },
+  {
+   "i": 20,
+   "sec": "tree",
+   "text": "Step four. Building a screen from pieces.",
+   "start": 132.857,
+   "end": 135.503
+  },
+  {
+   "i": 21,
+   "sec": "tree",
+   "text": "Let's make a profile card. One component called Avatar, for the picture. One called Name. And a ProfileCard, that uses both.",
+   "start": 135.853,
+   "end": 144.727
+  },
+  {
+   "i": 22,
+   "sec": "tree",
+   "text": "Then the App component just shows a ProfileCard. Components inside components, like boxes inside boxes.",
+   "start": 145.077,
+   "end": 152.629
+  },
+  {
+   "i": 23,
+   "sec": "tree",
+   "text": "This is called the component tree. React walks this tree, to work out what the whole screen should look like.",
+   "start": 152.979,
+   "end": 159.721
+  },
+  {
+   "i": 24,
+   "sec": "tree",
+   "text": "Splitting a screen into small components makes each piece easy to read, easy to fix, and easy to reuse.",
+   "start": 160.071,
+   "end": 167.324
+  },
+  {
+   "i": 25,
+   "sec": "payoff",
+   "text": "So let's recap.",
+   "start": 168.224,
+   "end": 169.547
+  },
+  {
+   "i": 26,
+   "sec": "payoff",
+   "text": "A component is a function, with a capital letter, that returns what to show.",
+   "start": 169.897,
+   "end": 174.611
+  },
+  {
+   "i": 27,
+   "sec": "payoff",
+   "text": "JSX is the HTML-looking code that describes it. Curly braces drop in JavaScript, and words go inside Text.",
+   "start": 174.961,
+   "end": 184.028
+  },
+  {
+   "i": 28,
+   "sec": "payoff",
+   "text": "And every screen is a tree of components, built from View, Text, Image, and friends.",
+   "start": 184.378,
+   "end": 189.839
+  },
+  {
+   "i": 29,
+   "sec": "cta",
+   "text": "That's episode two of React Native, Explained.",
+   "start": 190.739,
+   "end": 193.811
+  },
+  {
+   "i": 30,
+   "sec": "cta",
+   "text": "But right now, our ProfileCard always shows the same name. Next time: props. How to pass different data into the same component.",
+   "start": 194.161,
+   "end": 203.121
+  },
+  {
+   "i": 31,
+   "sec": "cta",
+   "text": "Tell me in the comments what app you want to build by the end of this series. Subscribe, and see you in the next one.",
+   "start": 203.471,
+   "end": 210.469
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "Small pieces",
+   "start": 0.6,
+   "end": 24.114
+  },
+  {
+   "sec": "comp",
+   "title": "Step 1 \u00b7 Components",
+   "start": 26.514,
+   "end": 53.919
+  },
+  {
+   "sec": "jsx",
+   "title": "Step 2 \u00b7 JSX",
+   "start": 54.819,
+   "end": 104.143
+  },
+  {
+   "sec": "core",
+   "title": "Step 3 \u00b7 Core components",
+   "start": 105.043,
+   "end": 131.957
+  },
+  {
+   "sec": "tree",
+   "title": "Step 4 \u00b7 The component tree",
+   "start": 132.857,
+   "end": 167.324
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 168.224,
+   "end": 189.839
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 190.739,
+   "end": 210.469
+  }
+ ]
+}

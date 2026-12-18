@@ -1,0 +1,266 @@
+{
+ "duration": 200.992,
+ "lines": [
+  {
+   "i": 0,
+   "sec": "hook",
+   "text": "Last time, we built a ProfileCard. But it always showed the same name.",
+   "start": 0.6,
+   "end": 5.144
+  },
+  {
+   "i": 1,
+   "sec": "hook",
+   "text": "A real app needs one card design, showing a hundred different people.",
+   "start": 5.494,
+   "end": 9.889
+  },
+  {
+   "i": 2,
+   "sec": "hook",
+   "text": "That's what props are for. Episode three. Props.",
+   "start": 10.239,
+   "end": 13.46
+  },
+  {
+   "i": 3,
+   "sec": "what",
+   "text": "Step one. What props are.",
+   "start": 15.86,
+   "end": 17.588
+  },
+  {
+   "i": 4,
+   "sec": "what",
+   "text": "Props, short for properties, are the inputs to a component. Like the arguments you pass to a function.",
+   "start": 17.938,
+   "end": 24.615
+  },
+  {
+   "i": 5,
+   "sec": "what",
+   "text": "You pass them like attributes on a tag. ProfileCard, name equals Asha, role equals designer.",
+   "start": 24.965,
+   "end": 31.728
+  },
+  {
+   "i": 6,
+   "sec": "what",
+   "text": "Inside the component, they arrive together, as one object, called props. So props dot name is Asha.",
+   "start": 32.078,
+   "end": 39.139
+  },
+  {
+   "i": 7,
+   "sec": "what",
+   "text": "Most people unpack them straight away, with curly braces, right in the function's brackets. Name, and role. Same thing, less typing.",
+   "start": 39.489,
+   "end": 48.023
+  },
+  {
+   "i": 8,
+   "sec": "what",
+   "text": "Now the same component can show Asha, then Ravi, then Meera. One design. Different data.",
+   "start": 48.373,
+   "end": 54.389
+  },
+  {
+   "i": 9,
+   "sec": "types",
+   "text": "Step two. Any value can be a prop.",
+   "start": 55.289,
+   "end": 57.721
+  },
+  {
+   "i": 10,
+   "sec": "types",
+   "text": "Strings go in quotes. Anything else goes in curly braces. A number, like age equals twenty four, in curly braces.",
+   "start": 58.071,
+   "end": 66.327
+  },
+  {
+   "i": 11,
+   "sec": "types",
+   "text": "A true or false value, like isOnline. An array. An object. Even a function.",
+   "start": 66.677,
+   "end": 72.287
+  },
+  {
+   "i": 12,
+   "sec": "types",
+   "text": "Passing a function is how a child tells its parent that something happened. Like a button, with an onPress prop. We'll use that a lot.",
+   "start": 72.637,
+   "end": 81.021
+  },
+  {
+   "i": 13,
+   "sec": "types",
+   "text": "And there's one special prop, called children. Whatever you put between the opening and closing tags, arrives as props dot children.",
+   "start": 81.371,
+   "end": 90.118
+  },
+  {
+   "i": 14,
+   "sec": "rules",
+   "text": "Step three. The rules.",
+   "start": 91.018,
+   "end": 92.554
+  },
+  {
+   "i": 15,
+   "sec": "rules",
+   "text": "Rule one. Props flow one way. From parent, down to child. Never back up.",
+   "start": 92.904,
+   "end": 97.789
+  },
+  {
+   "i": 16,
+   "sec": "rules",
+   "text": "Rule two. Props are read only. A component must never change its own props. If you need a value that changes, that's state, and that's the next episode.",
+   "start": 98.139,
+   "end": 108.657
+  },
+  {
+   "i": 17,
+   "sec": "rules",
+   "text": "Rule three. You can give a prop a default value, in case the parent doesn't pass one. Role equals member, right inside the curly braces.",
+   "start": 109.007,
+   "end": 118.308
+  },
+  {
+   "i": 18,
+   "sec": "rules",
+   "text": "And if you've used the built-in components, you've already used props. Style on a View. Source on an Image. onPress on a Button. They're all props.",
+   "start": 118.658,
+   "end": 128.237
+  },
+  {
+   "i": 19,
+   "sec": "list",
+   "text": "Step four. Putting it to work.",
+   "start": 129.137,
+   "end": 131.099
+  },
+  {
+   "i": 20,
+   "sec": "list",
+   "text": "Here's a list of people, as an array of objects.",
+   "start": 131.449,
+   "end": 134.649
+  },
+  {
+   "i": 21,
+   "sec": "list",
+   "text": "We go through the array with map. And for each person, we return a ProfileCard, passing in their name and role.",
+   "start": 134.999,
+   "end": 141.933
+  },
+  {
+   "i": 22,
+   "sec": "list",
+   "text": "Each card also needs a key prop, something unique like an id, so React can tell the cards apart when the list changes.",
+   "start": 142.283,
+   "end": 150.603
+  },
+  {
+   "i": 23,
+   "sec": "list",
+   "text": "Three people in the array, three cards on screen. Add a fourth person, and a fourth card appears. No new design code.",
+   "start": 150.953,
+   "end": 158.633
+  },
+  {
+   "i": 24,
+   "sec": "payoff",
+   "text": "So let's recap.",
+   "start": 159.533,
+   "end": 160.855
+  },
+  {
+   "i": 25,
+   "sec": "payoff",
+   "text": "Props are the inputs to a component. Passed like attributes, received as one object.",
+   "start": 161.205,
+   "end": 167.008
+  },
+  {
+   "i": 26,
+   "sec": "payoff",
+   "text": "They can be any value, including functions, and children.",
+   "start": 167.358,
+   "end": 170.899
+  },
+  {
+   "i": 27,
+   "sec": "payoff",
+   "text": "They flow down, from parent to child. And a component never changes its own props.",
+   "start": 171.249,
+   "end": 176.86
+  },
+  {
+   "i": 28,
+   "sec": "cta",
+   "text": "That's episode three of React Native, Explained.",
+   "start": 177.76,
+   "end": 180.981
+  },
+  {
+   "i": 29,
+   "sec": "cta",
+   "text": "Props come from outside. But what about values that change inside a component, like a counter, or a text box? Next time: state.",
+   "start": 181.331,
+   "end": 190.291
+  },
+  {
+   "i": 30,
+   "sec": "cta",
+   "text": "Quick question for the comments: what props would you give a product card, in a shopping app? Subscribe, and see you in the next one.",
+   "start": 190.641,
+   "end": 198.492
+  }
+ ],
+ "sections": [
+  {
+   "sec": "hook",
+   "title": "One design, many people",
+   "start": 0.6,
+   "end": 13.46
+  },
+  {
+   "sec": "what",
+   "title": "Step 1 \u00b7 What props are",
+   "start": 15.86,
+   "end": 54.389
+  },
+  {
+   "sec": "types",
+   "title": "Step 2 \u00b7 Any value",
+   "start": 55.289,
+   "end": 90.118
+  },
+  {
+   "sec": "rules",
+   "title": "Step 3 \u00b7 The rules",
+   "start": 91.018,
+   "end": 128.237
+  },
+  {
+   "sec": "list",
+   "title": "Step 4 \u00b7 Many cards",
+   "start": 129.137,
+   "end": 158.633
+  },
+  {
+   "sec": "payoff",
+   "title": "The answer",
+   "start": 159.533,
+   "end": 176.86
+  },
+  {
+   "sec": "cta",
+   "title": "Your turn",
+   "start": 177.76,
+   "end": 198.492
+  }
+ ]
+}

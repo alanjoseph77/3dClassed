@@ -24,6 +24,7 @@ A collection of **single-file web projects, 3D builds and short films made in co
 | `fluffy-bird/` | 16 s vertical short film (pycairo frames + numpy score, `build.sh`), made with `/make-the-film` |
 | `train-stop-video/` | 5½-min 16:9 YouTube explainer on stopping a train (Kokoro TTS `tts.py` → `timeline.json`; `plan.py` shot list drives `render.py` pycairo picture and `score.py` sound; `build.sh [0.5]`) |
 | `how-it-works/` | **How It Works** YouTube explainer series. `kit/` is reusable (tts, core drawing + captions + chips, score, build.sh); each `epNN-*/` has `lines.py` + `episode.py` (SPEC, DRAW, CUES). Ep 1 = UPI, Ep 2 = lift, Ep 3 = traffic lights, Ep 4 = fridge, Ep 5–9 = GPS, microwave, touchscreen, noise cancelling, battery. New episode: see its README |
+| `rn-course/` | **React Native, Explained** YouTube course (eps 1–6 done: intro, components/JSX, props, state, styling, FlatList; 7–12 planned in its README). Reuses `how-it-works/kit` + `rnkit.py` (code panel, phone mock, bullets/diagram/term scenes). Parse-check every snippet with `@babel/parser` (jsx plugin) before rendering |
 | `last-lighthouse-keeper/` | 41 s vertical paper-cut short film for YouTube (built with `/lemo-opuscar`) |
 | `local-ai/` | **Local Coder**: chat app for the owner's PC that runs a free model (Ollama) and uses this repo's skills |
 | `tools/html-anime/` | Library files for the `html-anime-*` skills |
@@ -92,6 +93,7 @@ If nothing fits, do the task directly. If the same kind of task keeps coming bac
 
 - Indian maps: draw land outline only (Natural Earth land via `world-atlas`), never international or state borders, to avoid disputed-border problems. Real place and station names are fine; avoid real railway logos, liveries and train numbers. For Hindi in canvas text, test with `apt-get install fonts-deva` in the container (users' devices have their own fonts).
 
+- Kokoro reads camelCase code names well (useState, FlatList, keyExtractor, onPress); write `props dot name` for `props.name` and map it back with CAPTION_SUBS.
 - How It Works batches: queue Kokoro narration for all episodes in one background loop, draw scenes meanwhile with `how-it-works/kit/preview.py` (stand-in timings), then render each master as its narration lands (~3 min per 5-min episode at 1080p). Repeated sharp `snap` effects push the AAC true peak above −1.5 dB even after the limiter: use `click` or a low gain.
 - Films on this CPU box: pycairo (`pip install pycairo`) draws 1080×1920 frames in ~0.2 s each with 4 processes, so a 16 s film renders in about a minute; much faster to iterate than three.js. Use a workprint at 540 px first.
 
