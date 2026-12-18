@@ -184,7 +184,9 @@ def d_code(c, t, dur, p):
     w = 1120 if has_phone else 1700
     code_panel(c, 100, 270, w, 650, p['code'], t, show_at, stp.get('hl'), p.get('fname', 'App.js'))
     if has_phone:
-        scr = stp.get('screen', p.get('screen'))
+        scr = p.get('screen')
+        for s_ in steps[:k + 1]:
+            if 'screen' in s_: scr = s_['screen']
         if scr is not None: phone(c, 1520, 592, scr, ph(t, 0.3, 0.4), t, 0.85)
     note = stp.get('note')
     if note:

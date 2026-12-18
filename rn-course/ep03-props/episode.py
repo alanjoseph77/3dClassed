@@ -88,11 +88,11 @@ def d_samecards(c, t, dur, p):
     bg(c); b = p['beats'] + [dur] * 4
     a0 = ph(t, 0.2, 0.5)
     same = ('card', 'Asha', 'designer', ORANGE)
-    phone(c, 560, 560, [('header', 'Team'), same, same, same], a0, t, 0.82)
-    text(c, 'always the same', 560, 940 - 40, 36, DIM, a0, 'center', bold=False)
+    phone(c, 560, 530, [('header', 'Team'), same, same, same], a0, t, 0.82)
+    text(c, 'always the same', 560, 905, 36, DIM, a0, 'center', bold=False)
     a1 = ph(t, b[1] + 0.3, 0.5)
-    phone(c, 1360, 560, [('header', 'Team'), ASHA, RAVI, MEERA], a1, t, 0.82)
-    text(c, 'one design, any data', 1360, 940 - 40, 36, AMBER, a1, 'center', bold=False)
+    phone(c, 1360, 530, [('header', 'Team'), ASHA, RAVI, MEERA], a1, t, 0.82)
+    text(c, 'one design, any data', 1360, 905, 36, AMBER, a1, 'center', bold=False)
     a2 = ph(t, b[2] + 0.3, 0.4)
     pill(c, 'props', W / 2, 560, 56, (0.1, 0.07, 0), AMBER, a2, 'center')
 
